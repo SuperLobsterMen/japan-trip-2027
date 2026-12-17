@@ -1,0 +1,2556 @@
+{
+ "Itinerary": {
+  "title": "Itinerary",
+  "headers": [
+   "Day",
+   "Date",
+   "Day-of-week",
+   "Time",
+   "Activity / Venue",
+   "Description",
+   "Must-see highlights",
+   "Address",
+   "Transport (drive time + km)",
+   "Booking / Notes",
+   "Opening hours"
+  ],
+  "rows": [
+   {
+    "Day": "1",
+    "Date": "5 Dec 2027",
+    "Day-of-week": "Sun",
+    "Time": "Morning",
+    "Activity / Venue": "Arrive Tokyo (HND or NRT) → Kichijoji",
+    "Description": "Land, clear immigration and take the train to Kichijoji, the west-side town we use as the base for five nights. Haneda is the easier airport for this side of Tokyo; if you fly into Narita it is a 1h40-1h50 ride.",
+    "Must-see highlights": "—",
+    "Address": "Haneda Airport / Narita Airport",
+    "Transport (drive time + km)": "HND→Kichijoji ~55-65 min by train (~¥600); NRT→Kichijoji ~1h40-1h50 (N'EX + Chuo Line, ~¥3,300)",
+    "Booking / Notes": "Buy Suica/Pasmo (or add to Apple Wallet); child IC card needs the child's passport at the airport counter",
+    "Opening hours": "Airports open 24h"
+   },
+   {
+    "Day": "1",
+    "Date": "5 Dec 2027",
+    "Day-of-week": "Sun",
+    "Time": "14:00",
+    "Activity / Venue": "Check in — Kichijoji (5 nights)",
+    "Description": "Drop bags at the hotel near Kichijoji Station. No car for the Tokyo leg: parking costs more than the train and every stop this week is on the Chuo, Keio or Tozai lines.",
+    "Must-see highlights": "—",
+    "Address": "Kichijoji Station area, Musashino, Tokyo",
+    "Transport (drive time + km)": "Airport train to Kichijoji Station, 2-5 min walk",
+    "Booking / Notes": "Book a family room or connecting rooms; ask for a quiet floor",
+    "Opening hours": "—"
+   },
+   {
+    "Day": "1",
+    "Date": "5 Dec 2027",
+    "Day-of-week": "Sun",
+    "Time": "15:00–16:30",
+    "Activity / Venue": "Inokashira Park & swan boats",
+    "Description": "First stop: the park Tokyo residents pick for themselves. Pond loop, swan boats, and a small zoo (Japanese animals rather than big exotics). Sunset is about 16:27, so do the boats first.",
+    "Must-see highlights": "Swan boats, pond loop, zelkova avenues, Inokashira Park Zoo",
+    "Address": "1-17-6 Gotenyama, Musashino, Tokyo",
+    "Transport (drive time + km)": "5 min walk south from Kichijoji Station",
+    "Booking / Notes": "Zoo ¥400 adult, elementary and under free; zoo tickets sold until 16:00",
+    "Opening hours": "Park 24h; zoo 9:30–17:00 (tickets to 16:00), closed Mon"
+   },
+   {
+    "Day": "1",
+    "Date": "5 Dec 2027",
+    "Day-of-week": "Sun",
+    "Time": "18:00",
+    "Activity / Venue": "Dinner: Harmonica Yokocho & Iseya Sohonten",
+    "Description": "Lantern-lit alley of tiny yakitori counters by the north exit, then Iseya, a smoky yakitori hall that has been feeding Kichijoji since 1928. Arrive at 18:00 with the kids; after 19:00 it is shoulder-to-shoulder.",
+    "Must-see highlights": "Yakitori (tsukune, thigh, skin), taiyaki, gyoza stalls",
+    "Address": "Kichijoji Honcho 1-chome / Kichijoji Minamicho, Musashino, Tokyo",
+    "Transport (drive time + km)": "1 min from Kichijoji Station north exit (alley); Iseya 5 min south exit",
+    "Booking / Notes": "Walk-in; cash is king at the stalls",
+    "Opening hours": "Stalls from ~17:00; Iseya ~12:00–22:00"
+   },
+   {
+    "Day": "2",
+    "Date": "6 Dec 2027",
+    "Day-of-week": "Mon",
+    "Time": "09:30–12:00",
+    "Activity / Venue": "Koenji: shotengai, vintage and curry",
+    "Description": "Ten minutes from Shinjuku on the Chuo Line, Koenji is scruffy, cheap and full of used clothes, live houses and little curry shops. Walk the north and south shotengai, let the kids loose in the arcade toy shops, and stop for coffee.",
+    "Must-see highlights": "Koenji shotengai, vintage shops, Junjo street, live-house posters",
+    "Address": "Koenji, Suginami, Tokyo",
+    "Transport (drive time + km)": "Kichijoji → Koenji: Chuo Line ~8 min, ¥170",
+    "Booking / Notes": "No booking; weekday morning is quiet",
+    "Opening hours": "Shops from ~10:00–20:00"
+   },
+   {
+    "Day": "2",
+    "Date": "6 Dec 2027",
+    "Day-of-week": "Mon",
+    "Time": "12:15",
+    "Activity / Venue": "Lunch: Nakasu Yatai Nagahama Ramen",
+    "Description": "Koenji's top ramen pick: thin noodles in a cloudy tonkotsu broth, ordered from a ticket machine. Quick, cheap and exactly the kind of bowl you do not get at home.",
+    "Must-see highlights": "Tonkotsu ramen, gyoza",
+    "Address": "Koenji, Suginami, Tokyo",
+    "Transport (drive time + km)": "3 min walk from Koenji Station",
+    "Booking / Notes": "Ticket machine at the door; cash",
+    "Opening hours": "Daily ~11:00–23:00 (check Google Maps)"
+   },
+   {
+    "Day": "2",
+    "Date": "6 Dec 2027",
+    "Day-of-week": "Mon",
+    "Time": "14:00–17:00",
+    "Activity / Venue": "Nakano Broadway",
+    "Description": "Four floors of Mandarake stores and small shops selling vintage toys, figures, manga, retro games and capsule machines. This is the toy stop the kids will remember; Monday means the Wednesday closures are not an issue.",
+    "Must-see highlights": "Mandarake floors, capsule machines, retro game shops, Coffee Zingaro",
+    "Address": "5-52-15 Nakano, Nakano, Tokyo",
+    "Transport (drive time + km)": "Koenji → Nakano: Chuo Line ~4 min, ¥150",
+    "Booking / Notes": "Some shops close Wednesdays; most open 11:00–20:00",
+    "Opening hours": "Shops ~11:00–20:00 (varies by shop)"
+   },
+   {
+    "Day": "2",
+    "Date": "6 Dec 2027",
+    "Day-of-week": "Mon",
+    "Time": "18:00",
+    "Activity / Venue": "Dinner: Maguro Mart",
+    "Description": "A tuna-obsessed izakaya that serves every cut of bluefin: sashimi platter, maguro yukke, tuna tempura still rare inside. Reserve about a month ahead.",
+    "Must-see highlights": "Bluefin sashimi platter, maguro yukke, maguro tempura, maguro sake",
+    "Address": "Nakano 5-chome, Nakano, Tokyo",
+    "Transport (drive time + km)": "Walk from Nakano Broadway (~6 min)",
+    "Booking / Notes": "BOOK A MONTH AHEAD — tiny room",
+    "Opening hours": "17:00–23:00 (reservation needed)"
+   },
+   {
+    "Day": "3",
+    "Date": "7 Dec 2027",
+    "Day-of-week": "Tue",
+    "Time": "09:00–10:15",
+    "Activity / Venue": "Kiyosumi Gardens",
+    "Description": "A Meiji-era stroll garden built around a big pond, with stepping stones, koi and a wooden pavilion over the water. Arrive at opening for a quiet loop before the day-trippers.",
+    "Must-see highlights": "Pond pavilion, iso-watari stepping stones, koi, pines",
+    "Address": "3-3-9 Kiyosumi, Koto, Tokyo",
+    "Transport (drive time + km)": "Kichijoji → Kiyosumi-shirakawa: Chuo Line to Shinjuku, Marunouchi to Otemachi, Hanzomon Line ~45 min, ¥400",
+    "Booking / Notes": "¥150; cash or IC",
+    "Opening hours": "9:00–17:00 (last entry 16:30)"
+   },
+   {
+    "Day": "3",
+    "Date": "7 Dec 2027",
+    "Day-of-week": "Tue",
+    "Time": "10:30–11:30",
+    "Activity / Venue": "Coffee stop: Blue Bottle Coffee Kiyosumi-Shirakawa",
+    "Description": "Blue Bottle's first cafe outside the US, in a converted warehouse. Filter coffee for the adults while the kids split a pastry.",
+    "Must-see highlights": "Single-origin pour-over, warehouse roastery",
+    "Address": "Kiyosumi, Koto, Tokyo",
+    "Transport (drive time + km)": "8 min walk from Kiyosumi Gardens",
+    "Booking / Notes": "Walk-in; takeaway cups for the park next door",
+    "Opening hours": "Daily 8:00–19:00"
+   },
+   {
+    "Day": "3",
+    "Date": "7 Dec 2027",
+    "Day-of-week": "Tue",
+    "Time": "11:45–12:45",
+    "Activity / Venue": "Fukagawa Edo Museum & lunch at Fukagawa Kamasho",
+    "Description": "Full-size reconstruction of a late-Edo Fukagawa street inside a sunken hall — you can step into the row houses and handle the objects. Then lunch on the neighbourhood dish: fukagawa-meshi, clams cooked into rice.",
+    "Must-see highlights": "Edo street reconstruction, canal boat, fire tower; clam rice lunch",
+    "Address": "1-3-28 Shirakawa / 2-1-13 Shirakawa, Koto, Tokyo",
+    "Transport (drive time + km)": "5 min walk between museum and restaurant",
+    "Booking / Notes": "Museum ¥400 adult, ¥50 child; Kamasho closed Mon, lunch-only Tue & Thu",
+    "Opening hours": "Museum 9:30–17:00 (last entry 16:30), closed 2nd & 4th Mon; Kamasho 11:00–22:00, Tue/Thu to 15:00"
+   },
+   {
+    "Day": "3",
+    "Date": "7 Dec 2027",
+    "Day-of-week": "Tue",
+    "Time": "14:00–15:30",
+    "Activity / Venue": "Monzen-nakacho: Fukagawa Fudo-do & Tomioka Hachimangu",
+    "Description": "Cross the river to a working-class shitamachi district. Fukagawa Fudo-do runs a loud goma fire ritual several times a day; Tomioka Hachimangu has a monument to every sumo yokozuna.",
+    "Must-see highlights": "Goma fire ritual, sumo monument, shrine grounds",
+    "Address": "1-20-3 Tomioka, Koto, Tokyo",
+    "Transport (drive time + km)": "Kiyosumi-shirakawa → Monzen-nakacho: Oedo Line 1 stop, ¥180",
+    "Booking / Notes": "Free; check the fire ritual times posted at the hall",
+    "Opening hours": "Grounds 24h; hall ~9:00–17:00"
+   },
+   {
+    "Day": "3",
+    "Date": "7 Dec 2027",
+    "Day-of-week": "Tue",
+    "Time": "15:45–17:30",
+    "Activity / Venue": "Sunamachi Ginza snack crawl (early dinner)",
+    "Description": "A 670 m shotengai with about 180 local shops. Get oden at Masuei Kamaboko (daikon, egg, hanpen, chikuwabu), a croquette, dango, then take the bus/train back to Kichijoji. This is dinner, done in snacks.",
+    "Must-see highlights": "Masuei Kamaboko oden, croquettes, dango, fried fish cake",
+    "Address": "Sunamachi Ginza Shopping Street, Kitasuna, Koto, Tokyo",
+    "Transport (drive time + km)": "Monzen-nakacho → Sunamachi Ginza: bus ~10 min or 1 stop + walk; back to Kichijoji ~55 min",
+    "Booking / Notes": "Masuei closed Mondays; snack stalls ~10:30–19:00",
+    "Opening hours": "Shops ~10:00–19:00 (varies)"
+   },
+   {
+    "Day": "4",
+    "Date": "8 Dec 2027",
+    "Day-of-week": "Wed",
+    "Time": "09:30–11:30",
+    "Activity / Venue": "Yanaka Ginza & Yanesen backstreets",
+    "Description": "Old Tokyo on a hill above Nippori: a 170 m shopping street of family shops and snack stalls, the Yuyake Dandan steps, and quiet lanes of temples and grave-yards. Menchi-katsu and croquettes at Niku no Suzuki, tail-shaped dorayaki at Shippoya.",
+    "Must-see highlights": "Niku no Suzuki menchi-katsu, Shippoya dorayaki, Yuyake Dandan steps, Nezu Shrine torii",
+    "Address": "3-chome Yanaka, Taito, Tokyo",
+    "Transport (drive time + km)": "Kichijoji → Nippori: Chuo Line to Shinjuku, Yamanote ~25 min, ¥390",
+    "Booking / Notes": "Most shops 10:00–18:00; cash for stalls",
+    "Opening hours": "Shops ~10:00–18:00"
+   },
+   {
+    "Day": "4",
+    "Date": "8 Dec 2027",
+    "Day-of-week": "Wed",
+    "Time": "12:00–13:15",
+    "Activity / Venue": "Nezu Shrine",
+    "Description": "One of Tokyo's oldest shrines, with a tunnel of vermilion torii up a small hill — the Inari shrine feeling without the Kyoto crowds. Free, and a 10-minute walk from Nezu Station.",
+    "Must-see highlights": "Vermilion torii tunnel, main hall, azalea garden",
+    "Address": "1-28-9 Nezu, Bunkyo, Tokyo",
+    "Transport (drive time + km)": "Yanaka Ginza → Nezu Shrine: 12 min walk",
+    "Booking / Notes": "Free; coin offering for the torii walk",
+    "Opening hours": "Grounds 24h; charm office 9:30–16:45"
+   },
+   {
+    "Day": "4",
+    "Date": "8 Dec 2027",
+    "Day-of-week": "Wed",
+    "Time": "14:00–17:00",
+    "Activity / Venue": "Shimokitazawa vintage & curry streets",
+    "Description": "Tokyo's vintage-clothing capital and the neighbourhood that put soup curry on the map. Wandering the lanes is the point; let each kid pick a shop and stop for curry pan.",
+    "Must-see highlights": "Vintage shops, record stores, curry counters, curry-pan bakeries",
+    "Address": "Kitazawa 2-chome, Setagaya, Tokyo",
+    "Transport (drive time + km)": "Nezu → Shimokitazawa: walk to Nishi-nippori, JR Yamanote to Shinjuku, Odakyu Line ~35 min, ¥390",
+    "Booking / Notes": "Street stalls don't exist here — this is a shopping-and-eating district",
+    "Opening hours": "Shops ~11:00–20:00; curry counters 11:30–22:00"
+   },
+   {
+    "Day": "4",
+    "Date": "8 Dec 2027",
+    "Day-of-week": "Wed",
+    "Time": "18:00",
+    "Activity / Venue": "Dinner: Magic Spice",
+    "Description": "Shimokitazawa's soup-curry landmark: you pick a protein and a heat tier from 'awakening' up to 'paradise'. The lower tiers are mild enough for kids; the rooms are a maze.",
+    "Must-see highlights": "Soup curry, heat tiers, vegetable-loaded bowls",
+    "Address": "Shimokitazawa, Setagaya, Tokyo",
+    "Transport (drive time + km)": "5 min walk from Shimokitazawa Station",
+    "Booking / Notes": "Walk-in; arrive by 18:00 on a weekday",
+    "Opening hours": "11:30–22:00 (check)"
+   },
+   {
+    "Day": "5",
+    "Date": "9 Dec 2027",
+    "Day-of-week": "Thu",
+    "Time": "09:30–11:30",
+    "Activity / Venue": "Inokashira Park Zoo",
+    "Description": "A small zoo inside the park: Japanese animals, a petting corner, and trees that still hold late autumn colour in early December. Cheap and close — a good slow morning.",
+    "Must-see highlights": "Petting corner, squirrel garden, pond-side aviary",
+    "Address": "1-17-6 Gotenyama, Musashino, Tokyo",
+    "Transport (drive time + km)": "10 min walk from Kichijoji Station",
+    "Booking / Notes": "¥400 adult, elementary and under free; tickets until 16:00 — this is a second visit if Day 1 ran out of daylight",
+    "Opening hours": "9:30–17:00 (tickets to 16:00), closed Mon"
+   },
+   {
+    "Day": "5",
+    "Date": "9 Dec 2027",
+    "Day-of-week": "Thu",
+    "Time": "12:00",
+    "Activity / Venue": "Lunch & cake: Little Spice + a tes souhaits!",
+    "Description": "Nine-seat curry counter for lunch (black curry or pork curry, ¥900), then a box of cakes from a tes souhaits!, one of Tokyo's top-ranked patisseries, to eat in the park.",
+    "Must-see highlights": "Black curry, Mont Blanc (¥1,166)",
+    "Address": "Kichijoji Honcho / Kichijoji Higashicho, Musashino, Tokyo",
+    "Transport (drive time + km)": "Both 6–18 min walk from Kichijoji Station",
+    "Booking / Notes": "Little Spice is tiny — arrive at 12:00 opening; patisserie is takeaway",
+    "Opening hours": "Little Spice lunch 11:30–15:00; patisserie ~10:00–19:00 (check)"
+   },
+   {
+    "Day": "5",
+    "Date": "9 Dec 2027",
+    "Day-of-week": "Thu",
+    "Time": "13:00–16:00",
+    "Activity / Venue": "Edo-Tokyo Open Air Architectural Museum (Koganei)",
+    "Description": "An open-air museum of relocated Meiji-to-1950s buildings inside Koganei Park: a photo studio, an old sentō bathhouse, a farmhouse, a streetcar. The Ghibli-adjacent detail is the draw for adults; the space to run is the draw for kids.",
+    "Must-see highlights": "Old sentō, photo studio, Meiji homes, Koganei Park",
+    "Address": "3-7-1 Sakuracho, Koganei, Tokyo",
+    "Transport (drive time + km)": "Kichijoji → Koganei: Chuo Line ~8 min, then bus/walk ~15 min; or taxi ~15 min (~¥1,500)",
+    "Booking / Notes": "Adults ¥400; preschool, elementary and JHS free; last entry 16:00",
+    "Opening hours": "9:30–16:30 (Oct–Mar), closed Mon"
+   },
+   {
+    "Day": "5",
+    "Date": "9 Dec 2027",
+    "Day-of-week": "Thu",
+    "Time": "17:30–18:30",
+    "Activity / Venue": "Ebisu Garden Place illuminations",
+    "Description": "Winter lights around the plaza and the Baccarat chandelier, with a Christmas tree. Dusk is ~16:30; by 17:30 the lights are fully on and it is still early enough for the kids.",
+    "Must-see highlights": "Baccarat chandelier, plaza lights, Christmas tree",
+    "Address": "4-20-3 Ebisu, Shibuya, Tokyo",
+    "Transport (drive time + km)": "Koganei → Higashi-Koganei → Shinjuku (Chuo) → Ebisu (Yamanote) ~35 min, ¥400",
+    "Booking / Notes": "Free; outdoor",
+    "Opening hours": "Lights ~16:00–23:00 (usually mid-Nov to late Dec)"
+   },
+   {
+    "Day": "5",
+    "Date": "9 Dec 2027",
+    "Day-of-week": "Thu",
+    "Time": "19:00",
+    "Activity / Venue": "Dinner: Ebisu Yokocho",
+    "Description": "An indoor alley of about 20 tiny stalls: oden, yakisoba, sashimi, grilled fish, horse-meat nigiri. Lively but easy with kids at 19:00; tight for a stroller.",
+    "Must-see highlights": "Oden, yakisoba, sashimi, uma-nigiri",
+    "Address": "1-7-4 Ebisu, Shibuya, Tokyo",
+    "Transport (drive time + km)": "8 min walk from Ebisu Station",
+    "Booking / Notes": "Walk-in; stalls fill after 20:00",
+    "Opening hours": "17:00–midnight (varies by stall)"
+   },
+   {
+    "Day": "6",
+    "Date": "10 Dec 2027",
+    "Day-of-week": "Fri",
+    "Time": "08:30",
+    "Activity / Venue": "Pick up the car — Kichijoji branch",
+    "Description": "Collect a rental from the Kichijoji branch (Toyota Rent a Car / Nippon Rent-A-Car / Orix — all near the station). Check ETC card, child seat, and that the tank is full. Drive out via Route 16/254; avoid Tokyo expressways at 8:30 if you can leave at 9:15.",
+    "Must-see highlights": "ETC card, child seat (under-6), automatic gearbox",
+    "Address": "Kichijoji Station area, Musashino, Tokyo",
+    "Transport (drive time + km)": "Kichijoji → Kawagoe ~45 min, 20 km (local roads)",
+    "Booking / Notes": "Book 2–3 months ahead; confirm Narita one-way drop fee; child seat ¥1,650 per rental",
+    "Opening hours": "Branch ~8:00–20:00"
+   },
+   {
+    "Day": "6",
+    "Date": "10 Dec 2027",
+    "Day-of-week": "Fri",
+    "Time": "09:30–12:15",
+    "Activity / Venue": "Kawagoe: Kashiya Yokocho, Kurazukuri street, Kita-in",
+    "Description": "Little Edo: clay-walled merchant houses on Kurazukuri street, a penny-candy alley (Kashiya Yokocho) where sweets have been made since the Meiji era, and Kita-in, with the only surviving buildings from Edo Castle. Hikawa Shrine's wooden fish fortune is a hit with kids.",
+    "Must-see highlights": "Kurazukuri warehouses, Kashiya Yokocho sweets, Kita-in, Hikawa Shrine fish omikuji",
+    "Address": "Motomachi, Kawagoe, Saitama",
+    "Transport (drive time + km)": "Park at Kawagoe City Hall or the Motomachi coin lots (~¥300–500/visit), then walk",
+    "Booking / Notes": "Kita-in ¥400 adult; winter closes 16:00 (weekends 16:20)",
+    "Opening hours": "Kita-in 9:00–16:00 (Nov 24–end Feb); shops ~10:00–17:00"
+   },
+   {
+    "Day": "6",
+    "Date": "10 Dec 2027",
+    "Day-of-week": "Fri",
+    "Time": "12:15",
+    "Activity / Venue": "Lunch: Ogakiku (unagi)",
+    "Description": "A seventh-generation unagi house (since 1807) grilling charcoal-eel over rice. Queues build by 11:30 — arrive early or after 14:00; closed Thursdays.",
+    "Must-see highlights": "Unajū, eel liver soup, shirayaki",
+    "Address": "3-3-22 Nakacho, Kawagoe, Saitama",
+    "Transport (drive time + km)": "5 min walk from Kurazukuri street",
+    "Booking / Notes": "Closed Thu; lunch 11:00–14:00, dinner 16:30–19:30 (Sat/Sun 10:50–18:30)",
+    "Opening hours": "11:00–14:00, 16:30–19:30 (LO 19:00); closed Thu"
+   },
+   {
+    "Day": "6",
+    "Date": "10 Dec 2027",
+    "Day-of-week": "Fri",
+    "Time": "14:15–15:45",
+    "Activity / Venue": "Drive to Chichibu",
+    "Description": "Cross Saitama into the mountains via the Kan-etsu Expressway (ETC ~¥700) or Route 140 through Nagatoro. Dec afternoons are short: aim to be in Chichibu before 16:00.",
+    "Must-see highlights": "Chichibu mountains, Arakawa river valley",
+    "Address": "Chichibu, Saitama",
+    "Transport (drive time + km)": "Kawagoe → Chichibu ~50 min, 40 km; toll ~¥700",
+    "Booking / Notes": "ETC only on the Kan-etsu; check the route before leaving Kawagoe",
+    "Opening hours": "—"
+   },
+   {
+    "Day": "6",
+    "Date": "10 Dec 2027",
+    "Day-of-week": "Fri",
+    "Time": "16:00",
+    "Activity / Venue": "Chichibu Shrine & check in",
+    "Description": "Check in at the Route-Inn Grand Chichibu (free parking, onsen bath), then walk to Chichibu Shrine: vermilion beams and carvings, one of the oldest shrines in the Kanto.",
+    "Must-see highlights": "Chichibu Shrine carvings, onsen at the hotel",
+    "Address": "1-3 Banbamachi, Chichibu, Saitama",
+    "Transport (drive time + km)": "Station hotel; 10 min walk to the shrine",
+    "Booking / Notes": "Shrine free; hotel dinner ~19:00",
+    "Opening hours": "Shrine grounds 24h"
+   },
+   {
+    "Day": "7",
+    "Date": "11 Dec 2027",
+    "Day-of-week": "Sat",
+    "Time": "08:30–09:30",
+    "Activity / Venue": "Chichibu morning: shrine & streets",
+    "Description": "A quiet morning in town: the shrine precinct, the covered arcade, and a look at the mountains before the drive. December is Chichibu's off-season — cold, clear, almost no visitors.",
+    "Must-see highlights": "Chichibu Shrine, downtown arcade, mountain backdrop",
+    "Address": "Chichibu, Saitama",
+    "Transport (drive time + km)": "Walk from hotel",
+    "Booking / Notes": "No booking",
+    "Opening hours": "Shrine grounds 24h; shops ~10:00–18:00"
+   },
+   {
+    "Day": "7",
+    "Date": "11 Dec 2027",
+    "Day-of-week": "Sat",
+    "Time": "10:00–11:00",
+    "Activity / Venue": "Chichibu Nishiki Sake-zukuri no Mori",
+    "Description": "A sake brewery museum and shop where Chichibu Nishiki is made — tasting, local products, and a small museum (¥200). Free to browse the brewery and shop; closed Tuesdays (today is Saturday, fine).",
+    "Must-see highlights": "Sake tasting, brewery exhibit, local products",
+    "Address": "Chichibu, Saitama",
+    "Transport (drive time + km)": "5 min drive from Chichibu Shrine",
+    "Booking / Notes": "Designated driver spits; museum ¥200",
+    "Opening hours": "9:00–17:00, closed Tue"
+   },
+   {
+    "Day": "7",
+    "Date": "11 Dec 2027",
+    "Day-of-week": "Sat",
+    "Time": "11:30",
+    "Activity / Venue": "Lunch: Honke Hara (handmade soba)",
+    "Description": "A 140–150-year-old farmhouse serving freshly milled, hand-cut Chichibu soba. Cheap, hearty and exactly the sort of place you cannot book from Singapore.",
+    "Must-see highlights": "Handmade soba, soba-yu",
+    "Address": "1081 Terao, Chichibu, Saitama",
+    "Transport (drive time + km)": "10 min drive from town",
+    "Booking / Notes": "Closed Tue; arrive by 11:30 to beat the weekend queue",
+    "Opening hours": "11:00–18:00 (LO ~17:00), closed Tue"
+   },
+   {
+    "Day": "7",
+    "Date": "11 Dec 2027",
+    "Day-of-week": "Sat",
+    "Time": "12:30–14:45",
+    "Activity / Venue": "Drive Chichibu → Mishima, mikan picking at Izu Fruit Park",
+    "Description": "Take the Chuo/Tomei route to Mishima. Reception for fruit picking closes at 15:00, so leave Chichibu by 12:30. In December the farm runs mikan picking — all-you-can-eat in the grove plus a kilo to take home.",
+    "Must-see highlights": "Mikan picking, Mt Fuji view from the restaurant",
+    "Address": "181-1 Tsukaharashinden, Mishima, Shizuoka",
+    "Transport (drive time + km)": "Chichibu → Mishima ~2h15, 170 km; tolls ~¥3,000–3,600 (ETC)",
+    "Booking / Notes": "Book fruit picking on the official site; reception 9:00–15:00; 70 free parking spaces",
+    "Opening hours": "9:00–16:00 daily; picking reception 9:00–15:00"
+   },
+   {
+    "Day": "7",
+    "Date": "11 Dec 2027",
+    "Day-of-week": "Sat",
+    "Time": "16:15",
+    "Activity / Venue": "Check in — Shuzenji onsen (3 nights)",
+    "Description": "Drive the last 35 minutes up the Shuzenji road to the onsen town. Check in, bath before dinner, and walk the lantern-lit lanes if the kids still have legs.",
+    "Must-see highlights": "Onsen, ryokan dinner",
+    "Address": "Shuzenji, Izu, Shizuoka",
+    "Transport (drive time + km)": "Mishima → Shuzenji ~35 min, 25 km",
+    "Booking / Notes": "Book half-board (dinner + breakfast) for the first night",
+    "Opening hours": "Ryokan dinner ~18:00–19:30"
+   },
+   {
+    "Day": "8",
+    "Date": "12 Dec 2027",
+    "Day-of-week": "Sun",
+    "Time": "09:30–12:30",
+    "Activity / Venue": "Izu Shaboten Zoo — capybara outdoor bath",
+    "Description": "The birthplace of the capybara onsen: capybaras soak in a hot outdoor bath every winter (Nov 21–Apr 4). On Sundays the bathing sessions are 10:30–11:30 and 13:30–14:30; weekdays only 13:30–14:30. Also animal feeding, an animal boat tour, and greenhouses of 1,500 cacti.",
+    "Must-see highlights": "Capybara outdoor bath, animal feeding, llama zipline, cactus greenhouse, Cappy Burger",
+    "Address": "1317-13 Tomito, Ito, Shizuoka",
+    "Transport (drive time + km)": "Shuzenji → zoo ~35 min, 25 km",
+    "Booking / Notes": "Adults ¥2,800 weekday / ¥3,000 weekend; elementary ¥1,400/1,500; child 4+ ¥700/800; last entry 15:30",
+    "Opening hours": "9:30–16:00 (last entry 15:30)"
+   },
+   {
+    "Day": "8",
+    "Date": "12 Dec 2027",
+    "Day-of-week": "Sun",
+    "Time": "12:45",
+    "Activity / Venue": "Lunch: Honke Maguroya Izu Kogen",
+    "Description": "Tuna bowls and set meals in Izu Kogen village — a short drive from the zoo. Expect a queue at 13:00; the tuna is local and the portions are family-sized.",
+    "Must-see highlights": "Maguro donburi, sashimi teishoku",
+    "Address": "Izu Kogen, Ito, Shizuoka",
+    "Transport (drive time + km)": "Zoo → Izu Kogen ~15 min",
+    "Booking / Notes": "Cash and cards; arrive by 13:00",
+    "Opening hours": "11:00–15:00 (check)"
+   },
+   {
+    "Day": "8",
+    "Date": "12 Dec 2027",
+    "Day-of-week": "Sun",
+    "Time": "14:30–16:15",
+    "Activity / Venue": "Jogasaki Coast & Kadowaki Suspension Bridge",
+    "Description": "Lava-rock cliffs, a 48 m suspension bridge over a gorge, and a lighthouse. Walk 20–40 minutes along the coast path; the bridge itself is 3 minutes from the car park. Sunset ~16:30.",
+    "Must-see highlights": "Kadowaki Suspension Bridge, lighthouse, lava cliffs",
+    "Address": "Kadowaki, Ito, Shizuoka",
+    "Transport (drive time + km)": "Izu Kogen → Kadowaki ~15 min",
+    "Booking / Notes": "Kadowaki car park ¥500/day (free first 15 min); 123 spaces",
+    "Opening hours": "Coast path open 24h; bridge walk free"
+   },
+   {
+    "Day": "8",
+    "Date": "12 Dec 2027",
+    "Day-of-week": "Sun",
+    "Time": "17:15",
+    "Activity / Venue": "Dinner: Takamaru Shokudo or ryokan dinner",
+    "Description": "If you want a local dinner out, Takamaru Shokudo at Ito Port is run by fishermen's wives: sashimi, simmered fish, fried fish. Otherwise eat at the ryokan and soak afterwards.",
+    "Must-see highlights": "Sashimi, simmered fish, local set meals",
+    "Address": "Ito Port, Ito, Shizuoka",
+    "Transport (drive time + km)": "Jogasaki → Ito Port ~20 min",
+    "Booking / Notes": "Check hours — often lunch-focused and early close",
+    "Opening hours": "11:00–14:00, 17:00–20:00 (check)"
+   },
+   {
+    "Day": "9",
+    "Date": "13 Dec 2027",
+    "Day-of-week": "Mon",
+    "Time": "09:00–11:00",
+    "Activity / Venue": "Kawazu Seven Waterfalls",
+    "Description": "A gorge walk past seven waterfalls, ending at Odaru, with stairs and wet rock in December. The 2 km round trip takes about an hour of walking; it is the sort of place Japanese families visit rather than tour groups.",
+    "Must-see highlights": "Seven falls, Odaru, gorge trail",
+    "Address": "Kamitaga, Kawazu, Kamo, Shizuoka",
+    "Transport (drive time + km)": "Shuzenji → Kawazu ~50 min, 35 km",
+    "Booking / Notes": "Park at the top or bottom lot (paid, ~¥500); sturdy shoes and grip for kids",
+    "Opening hours": "Trail open 24h; best in daylight"
+   },
+   {
+    "Day": "9",
+    "Date": "13 Dec 2027",
+    "Day-of-week": "Mon",
+    "Time": "11:15–12:00",
+    "Activity / Venue": "Wasabi-dana no Sato (wasabi fields)",
+    "Description": "Beyond Odaru the valley opens into terraced wasabi fields fed by cold spring water. Wasabi ice cream is the kids' reward; the fields are a 5-minute walk from the upper falls car park.",
+    "Must-see highlights": "Terraced wasabi fields, wasabi soft serve",
+    "Address": "Kawazu, Kamo, Shizuoka",
+    "Transport (drive time + km)": "Walk from the upper Kawazu falls parking",
+    "Booking / Notes": "Small entry fee for the field walk",
+    "Opening hours": "Daylight hours; stalls ~9:00–16:00"
+   },
+   {
+    "Day": "9",
+    "Date": "13 Dec 2027",
+    "Day-of-week": "Mon",
+    "Time": "13:30",
+    "Activity / Venue": "Lunch: Zenpuutei Nanaban (Shuzenji soba)",
+    "Description": "A thatched-roof soba shop in Shuzenji with a whole wasabi root on the tray to grate yourself. Queue forms by 11:00 — a 13:30 arrival is the second wave.",
+    "Must-see highlights": "Zenji soba, fresh-grated wasabi",
+    "Address": "761-1-3 Shuzenji, Izu, Shizuoka",
+    "Transport (drive time + km)": "Kawazu → Shuzenji ~45 min",
+    "Booking / Notes": "Cash; arrive off-peak or expect a wait",
+    "Opening hours": "11:00–15:00 (check)"
+   },
+   {
+    "Day": "9",
+    "Date": "13 Dec 2027",
+    "Day-of-week": "Mon",
+    "Time": "15:00–16:30",
+    "Activity / Venue": "Shuzenji Temple, bamboo grove & Tokko-no-yu",
+    "Description": "The town's 1,200-year-old temple, a bamboo path along the Katsura river, and Tokko-no-yu, said to be Izu's oldest hot-spring bath. The temple is free and open until 16:00; the lanes are good for a slow last afternoon.",
+    "Must-see highlights": "Shuzenji Temple, bamboo grove, Katsura bridge, Tokko-no-yu",
+    "Address": "964 Shuzenji, Izu, Shizuoka",
+    "Transport (drive time + km)": "Walk or 5 min drive from ryokan",
+    "Booking / Notes": "Temple free; Tokko-no-yu small fee",
+    "Opening hours": "Temple 8:30–16:00"
+   },
+   {
+    "Day": "9",
+    "Date": "13 Dec 2027",
+    "Day-of-week": "Mon",
+    "Time": "18:00",
+    "Activity / Venue": "Dinner at the ryokan",
+    "Description": "Kaiseki-style dinner in the ryokan — the one meal where the kids get their own little dishes and you get to sit down after a walking day.",
+    "Must-see highlights": "Seasonal kaiseki, local fish",
+    "Address": "Shuzenji, Izu, Shizuoka",
+    "Transport (drive time + km)": "At the hotel",
+    "Booking / Notes": "Confirm the kids' meal when booking",
+    "Opening hours": "~18:00–19:30"
+   },
+   {
+    "Day": "10",
+    "Date": "14 Dec 2027",
+    "Day-of-week": "Tue",
+    "Time": "08:30–10:45",
+    "Activity / Venue": "Drive Shuzenji → Misaki (Miura Peninsula)",
+    "Description": "Cross the Ikawa valley to Numazu and take the Tomei/Shin-Tomei east, then south down Miura. Leave by 08:30 to beat the Ishihara coast traffic.",
+    "Must-see highlights": "Mt Fuji views across Suruga Bay on a clear morning",
+    "Address": "Misaki, Miura, Kanagawa",
+    "Transport (drive time + km)": "Shuzenji → Misaki ~2h15, 165 km; tolls ~¥2,000–2,500",
+    "Booking / Notes": "Top up petrol before leaving Izu; ETC only on expressways",
+    "Opening hours": "—"
+   },
+   {
+    "Day": "10",
+    "Date": "14 Dec 2027",
+    "Day-of-week": "Tue",
+    "Time": "11:15",
+    "Activity / Venue": "Lunch: Maguro Shokudo Shichibeimaru",
+    "Description": "Misaki is one of Japan's big tuna ports. Shichibeimaru is a no-frills canteen near Urari serving tuna bowls, sashimi and grilled kama at local prices. Open 9:00–17:00.",
+    "Must-see highlights": "Maguro donburi, tuna sashimi, grilled tuna jaw, kama",
+    "Address": "5-5-4 Misaki, Miura, Kanagawa",
+    "Transport (drive time + km)": "Park at Urari (paid lot) and walk 1 min",
+    "Booking / Notes": "Cash; arrive before noon on a weekday",
+    "Opening hours": "9:00–17:00"
+   },
+   {
+    "Day": "10",
+    "Date": "14 Dec 2027",
+    "Day-of-week": "Tue",
+    "Time": "12:30–13:30",
+    "Activity / Venue": "Urari Marche & Misaki Port",
+    "Description": "A waterfront market selling just-landed tuna, dried fish, Miura vegetables and souvenirs. Buy a pack of dried fish for the car and let the kids look at the boats.",
+    "Must-see highlights": "Tuna, dried fish, Miura vegetables",
+    "Address": "5-5-4 Misaki, Miura, Kanagawa",
+    "Transport (drive time + km)": "Same car park",
+    "Booking / Notes": "Closes 17:00",
+    "Opening hours": "9:00–17:00"
+   },
+   {
+    "Day": "10",
+    "Date": "14 Dec 2027",
+    "Day-of-week": "Tue",
+    "Time": "13:45–15:15",
+    "Activity / Venue": "Jogashima Island",
+    "Description": "Cross the short bridge to a grassy, cliff-edged island park with a lighthouse and views back to Mt Fuji on clear days. A 30-minute loop or a longer walk; a good leg-stretch before the Aqua-Line.",
+    "Must-see highlights": "Jogashima lighthouse, clifftop lawns, Umanose sea arch",
+    "Address": "Misakimachi, Miura, Kanagawa",
+    "Transport (drive time + km)": "Misaki → Jogashima ~10 min; bridge toll for cars (~¥150)",
+    "Booking / Notes": "Free parking at the island; bring coins for the bridge toll if no ETC",
+    "Opening hours": "Park 24h"
+   },
+   {
+    "Day": "10",
+    "Date": "14 Dec 2027",
+    "Day-of-week": "Tue",
+    "Time": "15:30–16:45",
+    "Activity / Venue": "Aqua-Line → Kisarazu → Kujukuri",
+    "Description": "Drive the Tokyo Bay Aqua-Line: 9.6 km under the bay, surfacing at Umihotaru — a rest stop on the water with clam-yaki and fried sardines (parking is free for a quick stop). Continue to Kisarazu and up the coast to Kujukuri.",
+    "Must-see highlights": "Umihotaru rest stop, Tokyo Bay views, Aqua-Line tunnel",
+    "Address": "Kisarazu, Chiba → Kujukuri, Chiba",
+    "Transport (drive time + km)": "Jogashima → Kujukuri ~1h30, 85 km; Aqua-Line ETC ~¥2,320",
+    "Booking / Notes": "Umihotaru parking free; Aqua-Line is ETC-priced (cash ~¥3,140)",
+    "Opening hours": "Umihotaru 24h; shops 9:00–20:00"
+   },
+   {
+    "Day": "10",
+    "Date": "14 Dec 2027",
+    "Day-of-week": "Tue",
+    "Time": "17:15",
+    "Activity / Venue": "Check in — Kamenoi Hotel Kujukuri",
+    "Description": "A family onsen hotel five minutes from the beach: 200 free parking spaces, a kids' park, ocean-view baths. Dinner at the hotel and an early night after a long driving day.",
+    "Must-see highlights": "Ocean-view onsen, kids' play space",
+    "Address": "Kujukuri, Sanbu, Chiba",
+    "Transport (drive time + km)": "Kisarazu → Kujukuri ~30 min",
+    "Booking / Notes": "Book half-board; request a family room",
+    "Opening hours": "Check-in from 15:00"
+   },
+   {
+    "Day": "11",
+    "Date": "15 Dec 2027",
+    "Day-of-week": "Wed",
+    "Time": "08:30–09:15",
+    "Activity / Venue": "Kujukuri Beach walk",
+    "Description": "Nine kilometres of flat sand before breakfast. In December it is empty — windbreakers on, look for shells, then back for the car.",
+    "Must-see highlights": "Empty beach, shells, Pacific horizon",
+    "Address": "Kujukuri, Sanbu, Chiba",
+    "Transport (drive time + km)": "5 min drive from hotel",
+    "Booking / Notes": "Free parking at the beach access points",
+    "Opening hours": "24h"
+   },
+   {
+    "Day": "11",
+    "Date": "15 Dec 2027",
+    "Day-of-week": "Wed",
+    "Time": "09:45–14:00",
+    "Activity / Venue": "Kamogawa Sea World",
+    "Description": "Orca and beluga shows, dolphins, sea lions and a big aquarium, mostly under cover — a strong rainy-day or cold-day option for the kids. Check the December calendar: Sea World closes on a few weekdays in December for maintenance.",
+    "Must-see highlights": "Orca performance, beluga show, dolphin stadium, penguins",
+    "Address": "1464-18 Higashicho, Kamogawa, Chiba",
+    "Transport (drive time + km)": "Kujukuri → Kamogawa ~50 min, 40 km",
+    "Booking / Notes": "Check the opening calendar for your date before locking this day; buy tickets online",
+    "Opening hours": "9:00–16:00/16:30 (winter); ticket sales end 1h before close"
+   },
+   {
+    "Day": "11",
+    "Date": "15 Dec 2027",
+    "Day-of-week": "Wed",
+    "Time": "14:30–15:45",
+    "Activity / Venue": "Drive Kamogawa → Sawara",
+    "Description": "Head north on the Ken-O Expressway to Sawara, the canal town in Katori. Check in at the Route-Inn Katori Sawara Ekimae (free parking, 67 spaces) and walk to the canal at dusk.",
+    "Must-see highlights": "Boso countryside, Ken-O Expressway",
+    "Address": "Sawara, Katori, Chiba",
+    "Transport (drive time + km)": "Kamogawa → Sawara ~1h20, 85 km; tolls ~¥1,500–2,000",
+    "Booking / Notes": "Top up petrol; ETC required on Ken-O",
+    "Opening hours": "—"
+   },
+   {
+    "Day": "11",
+    "Date": "15 Dec 2027",
+    "Day-of-week": "Wed",
+    "Time": "16:15–17:15",
+    "Activity / Venue": "Sawara canal at dusk & dinner in town",
+    "Description": "The Ono river is lined with Edo and Meiji merchant houses and willow trees. Walk the canal, cross the low red bridges at the heart of town, then have dinner near the station.",
+    "Must-see highlights": "Ono river canal, merchant houses, low bridges",
+    "Address": "Sawara, Katori, Chiba",
+    "Transport (drive time + km)": "Walk from hotel",
+    "Booking / Notes": "Dinner at the hotel or a local izakaya; options are limited after 20:00",
+    "Opening hours": "Canal walk 24h"
+   },
+   {
+    "Day": "12",
+    "Date": "16 Dec 2027",
+    "Day-of-week": "Thu",
+    "Time": "10:00–11:00",
+    "Activity / Venue": "Sawara canal boat (Suigo Sawara)",
+    "Description": "A 30-minute punt through the low bridges and merchant houses — the boatman points out storehouses and sake shops. Winter runs 10:00–15:00 only, so this is the first stop.",
+    "Must-see highlights": "Ono river boat ride, merchant storehouses",
+    "Address": "Sawara, Katori, Chiba",
+    "Transport (drive time + km)": "Park at Sawara tourist lot (~¥500/day); 5 min walk to the boat dock",
+    "Booking / Notes": "Adults ¥1,300, primary school children ¥700; 30 min; cash",
+    "Opening hours": "10:00–15:00 (Dec–Feb)"
+   },
+   {
+    "Day": "12",
+    "Date": "16 Dec 2027",
+    "Day-of-week": "Thu",
+    "Time": "11:30",
+    "Activity / Venue": "Lunch: Hasegawa (unagi)",
+    "Description": "An unagi house dating to 1831 in the backstreets of Sawara, grilling eel over charcoal. Queue before noon; Yamada on the main street is the backup.",
+    "Must-see highlights": "Unaju, eel liver soup, shirayaki",
+    "Address": "Sawara, Katori, Chiba",
+    "Transport (drive time + km)": "5 min walk from the canal",
+    "Booking / Notes": "Arrive 11:30; cash-friendly",
+    "Opening hours": "11:00–14:00, 17:00–19:00 (check)"
+   },
+   {
+    "Day": "12",
+    "Date": "16 Dec 2027",
+    "Day-of-week": "Thu",
+    "Time": "13:00–15:15",
+    "Activity / Venue": "Boso no Mura open-air museum",
+    "Description": "Chiba Prefecture's open-air museum: an Edo-Meiji merchant street, farmhouses and a samurai house, with costume rental (ninja, samurai, kimono) and hands-on craft sheds. Kids love renting the costumes and walking the street in them.",
+    "Must-see highlights": "Edo merchant street, costume rental, farmhouses, craft workshops",
+    "Address": "1028-3 Ryukakuji, Sakae, Inba, Chiba",
+    "Transport (drive time + km)": "Sawara → Boso no Mura ~30 min, 20 km",
+    "Booking / Notes": "Adults ¥300; JHS and under free; costume rental ~¥1,000–3,000; closed Mon (Thu is open)",
+    "Opening hours": "9:00–16:30 (last entry 16:00), closed Mon"
+   },
+   {
+    "Day": "12",
+    "Date": "16 Dec 2027",
+    "Day-of-week": "Thu",
+    "Time": "15:45–17:15",
+    "Activity / Venue": "Naritasan Shinshoji & Omotesando",
+    "Description": "Drive 25 minutes to Narita and walk through the great temple's gate to the main hall — one of Kanto's biggest temple complexes, with an avenue of eel restaurants leading up to it.",
+    "Must-see highlights": "Great Gate, Niomon gate, three-storied pagoda, main hall",
+    "Address": "1 Narita, Narita, Chiba",
+    "Transport (drive time + km)": "Boso no Mura → Narita ~25 min; park near Naritasan (~paid lot)",
+    "Booking / Notes": "Free grounds; evening light is low after 16:30",
+    "Opening hours": "Grounds 24h; hall ~9:00–16:00"
+   },
+   {
+    "Day": "12",
+    "Date": "16 Dec 2027",
+    "Day-of-week": "Thu",
+    "Time": "17:45",
+    "Activity / Venue": "Dinner: Kawatoyo (unagi)",
+    "Description": "A Narita institution on the temple approach: eels grilled over charcoal in the open frontage, unaju boxes upstairs. Open 10:00–17:00 — arrive before the eel runs out; the Nishiguchi branch is the quieter fallback.",
+    "Must-see highlights": "Unaju, grilled eel, eel liver soup",
+    "Address": "386 Nakamachi, Narita, Chiba",
+    "Transport (drive time + km)": "Walk from Naritasan; 10 min walk from Narita Station hotels",
+    "Booking / Notes": "Arrive early; eel sells out; check hours",
+    "Opening hours": "10:00–17:00 (or until eel runs out)"
+   },
+   {
+    "Day": "12",
+    "Date": "16 Dec 2027",
+    "Day-of-week": "Thu",
+    "Time": "19:30",
+    "Activity / Venue": "Check in — Hotel Nikko Narita",
+    "Description": "Airport hotel with ¥500/24h self-parking and a free shuttle to both terminals every 20–30 minutes. Pack the car, fill the tank at a station in Narita, and leave the drop-off for the morning.",
+    "Must-see highlights": "Airport shuttle, family rooms",
+    "Address": "Narita, Chiba",
+    "Transport (drive time + km)": "Narita town → hotel ~10 min",
+    "Booking / Notes": "Book family room; confirm shuttle times for the morning",
+    "Opening hours": "Shuttle 10–15 min to T1/T2"
+   },
+   {
+    "Day": "13",
+    "Date": "17 Dec 2027",
+    "Day-of-week": "Fri",
+    "Time": "08:30",
+    "Activity / Venue": "Final tank & return the car at Narita",
+    "Description": "Fill up at a Narita service station (regular), then return the car to the rental branch at Narita Airport or the Narita city office — whichever the booking specifies. Check the fuel receipt into the glovebox and get a signed return sheet.",
+    "Must-see highlights": "—",
+    "Address": "Narita International Airport",
+    "Transport (drive time + km)": "Hotel → Narita Airport ~15 min; free hotel shuttle",
+    "Booking / Notes": "Allow 40 min for the drop-off and shuttle; one-way fee was paid at booking",
+    "Opening hours": "Branches ~8:00–20:00"
+   },
+   {
+    "Day": "13",
+    "Date": "17 Dec 2027",
+    "Day-of-week": "Fri",
+    "Time": "10:00",
+    "Activity / Venue": "Fly home",
+    "Description": "Narita to Singapore, non-stop (about 7 hours). If the flight is late afternoon, add a last walk through Naritasan's grounds instead of the airport gift shop.",
+    "Must-see highlights": "—",
+    "Address": "Narita International Airport",
+    "Transport (drive time + km)": "Airport shuttle from hotel",
+    "Booking / Notes": "Check in 3h before departure; no tax-free purchases without the passport",
+    "Opening hours": "Airport 24h"
+   }
+  ]
+ },
+ "Kid-Friendly Guide": {
+  "title": "Kid-Friendly Guide",
+  "headers": [
+   "#",
+   "Slot",
+   "Activity",
+   "Japanese",
+   "Type",
+   "What it is",
+   "Kids 5 & 8?",
+   "Why this slot"
+  ],
+  "rows": [
+   {
+    "#": "1",
+    "Slot": "Day 1 afternoon",
+    "Activity": "Inokashira Park swan boats",
+    "Japanese": "井の頭恩賜公園 スワンボート",
+    "Type": "Boats",
+    "What it is": "Paddle boats and swan boats on the pond; a flat 20-minute loop of the park.",
+    "Kids 5 & 8?": "Yes (life jackets on request, calm water)",
+    "Why this slot": "Arrival day is a write-off for focused sightseeing. Boats burn off flight energy and the park is five minutes from the hotel."
+   },
+   {
+    "#": "2",
+    "Slot": "Day 1 afternoon",
+    "Activity": "Inokashira Park Zoo",
+    "Japanese": "井の頭自然文化園",
+    "Type": "Small zoo",
+    "What it is": "Japanese animals rather than big exotics, a petting corner and a squirrel garden, inside the park.",
+    "Kids 5 & 8?": "Yes — the petting corner is the draw",
+    "Why this slot": "Adults ¥400, elementary and under free; last tickets 16:00, so do it before the boats if you land early."
+   },
+   {
+    "#": "3",
+    "Slot": "Day 2 afternoon",
+    "Activity": "Nakano Broadway",
+    "Japanese": "中野ブロードウェイ",
+    "Type": "Toy & anime mall",
+    "What it is": "Four floors of Mandarake vintage toys, figures, gacha capsule machines and retro games.",
+    "Kids 5 & 8?": "Yes — capsule machines are the highlight",
+    "Why this slot": "Indoor, cheap to browse, and Monday avoids the shops that close Wednesdays. Ten minutes from Kichijoji on the Chuo Line."
+   },
+   {
+    "#": "4",
+    "Slot": "Day 3 afternoon",
+    "Activity": "Monzen-nakacho fire ritual",
+    "Japanese": "深川不動堂 護摩行",
+    "Type": "Temple ritual",
+    "What it is": "Loud, drumming goma fire ritual at Fukagawa Fudo-do, several times a day.",
+    "Kids 5 & 8?": "Yes — loud but short (10-15 min)",
+    "Why this slot": "A five-minute stop that feels like nothing else in Tokyo; check the posted ritual times when you arrive."
+   },
+   {
+    "#": "5",
+    "Slot": "Day 4 morning",
+    "Activity": "Yanaka Ginza snacks & Yuyake Dandan",
+    "Japanese": "谷中ぎんざ",
+    "Type": "Street-food street",
+    "What it is": "170 m of family shops: menchi-katsu and croquettes at Niku no Suzuki, tail-shaped dorayaki at Shippoya, sunset steps with a view.",
+    "Kids 5 & 8?": "Yes — small portions, low prices",
+    "Why this slot": "Snacks do double duty as lunch and keep the pace slow between temples."
+   },
+   {
+    "#": "6",
+    "Slot": "Day 4 afternoon",
+    "Activity": "Shimokitazawa vintage lanes",
+    "Japanese": "下北沢",
+    "Type": "Neighbourhood walk",
+    "What it is": "Used-clothing shops, record stores, curry counters down side streets.",
+    "Kids 5 & 8?": "Yes, but let each kid choose a shop",
+    "Why this slot": "Short legs do better when they get a vote. Finish at the soup-curry dinner."
+   },
+   {
+    "#": "7",
+    "Slot": "Day 5 morning",
+    "Activity": "Inokashira Park Zoo (second visit)",
+    "Japanese": "井の頭自然文化園",
+    "Type": "Small zoo",
+    "What it is": "The other half of the zoo: aviary, zoo-side pond path, playground nearby.",
+    "Kids 5 & 8?": "Yes",
+    "Why this slot": "Cheap repeat visit if Day 1 ran out of daylight; closes Mondays so Thursday is safe."
+   },
+   {
+    "#": "8",
+    "Slot": "Day 5 afternoon",
+    "Activity": "Edo-Tokyo Open Air Architectural Museum",
+    "Japanese": "江戸東京たてもの園",
+    "Type": "Open-air museum",
+    "What it is": "Relocated Meiji-to-1950s buildings in Koganei Park: a sentō bathhouse, a photo studio, an old tram, farmhouses.",
+    "Kids 5 & 8?": "Yes — big park to run in after the houses",
+    "Why this slot": "Adults ¥400; preschool, elementary and JHS free. Allow two hours; last entry 16:00."
+   },
+   {
+    "#": "9",
+    "Slot": "Day 5 evening",
+    "Activity": "Ebisu Garden Place illuminations",
+    "Japanese": "恵比寿ガーデンプレイス",
+    "Type": "Winter lights",
+    "What it is": "Plaza lights, a Baccarat chandelier and a Christmas tree — free and outdoors.",
+    "Kids 5 & 8?": "Yes — best at 17:30, before dinner",
+    "Why this slot": "It is dark by 16:45; the lights give the evening a purpose without a late night."
+   },
+   {
+    "#": "10",
+    "Slot": "Day 6 morning",
+    "Activity": "Kawagoe Kashiya Yokocho candy alley",
+    "Japanese": "菓子屋横丁",
+    "Type": "Sweet shops",
+    "What it is": "About 30 old-fashioned confectioners; fugashi, dagashi penny sweets, fresh-made treats.",
+    "Kids 5 & 8?": "Yes — give each kid ¥500 to spend",
+    "Why this slot": "Cheap, quick and away from the temple queues; pairs with Kita-in."
+   },
+   {
+    "#": "11",
+    "Slot": "Day 7 afternoon",
+    "Activity": "Izu Fruit Park mikan picking",
+    "Japanese": "伊豆フルーツパーク みかん狩り",
+    "Type": "Fruit picking",
+    "What it is": "Pick-your-own mandarins in the grove (Oct–Dec), all-you-can-eat plus a kilo to take home.",
+    "Kids 5 & 8?": "Yes — the top kid activity of the trip",
+    "Why this slot": "Reception closes at 15:00, so leave Chichibu by 12:30-12:45. Mikan season is Oct–Dec only."
+   },
+   {
+    "#": "12",
+    "Slot": "Day 8 morning",
+    "Activity": "Izu Shaboten Zoo capybara bath",
+    "Japanese": "伊豆シャボテン動物公園 カピバラの露天風呂",
+    "Type": "Activity zoo",
+    "What it is": "Capybaras soak in a hot outdoor bath (Nov 21–Apr 4); feeding, llama zipline, animal boat tour, cactus greenhouse.",
+    "Kids 5 & 8?": "Yes — capybaras + feeding + Cappy Burger",
+    "Why this slot": "Sunday baths: 10:30–11:30 and 13:30–14:30 (weekdays only 13:30–14:30). Last entry 15:30."
+   },
+   {
+    "#": "13",
+    "Slot": "Day 8 afternoon",
+    "Activity": "Jogasaki Coast Kadowaki Suspension Bridge",
+    "Japanese": "城ヶ崎海岸 門脇つり橋",
+    "Type": "Coast walk",
+    "What it is": "A 48 m suspension bridge over a lava gorge, lighthouse, cliff path.",
+    "Kids 5 & 8?": "Yes — 20 min is enough for small legs",
+    "Why this slot": "Car park ¥500/day; the bridge is 3 minutes' walk. Sunset ~16:30, so go before 16:00."
+   },
+   {
+    "#": "14",
+    "Slot": "Day 9 morning",
+    "Activity": "Kawazu Seven Waterfalls",
+    "Japanese": "河津七滝",
+    "Type": "Waterfall walk",
+    "What it is": "Seven waterfalls along a 2 km gorge trail with stairs; wasabi fields beyond the top fall.",
+    "Kids 5 & 8?": "Yes — for confident walkers; hold hands on wet steps",
+    "Why this slot": "December is quiet; wear grippy shoes. Shorter option: walk from the central car park to Shokeidaru and back."
+   },
+   {
+    "#": "15",
+    "Slot": "Day 10 afternoon",
+    "Activity": "Jogashima Island",
+    "Japanese": "城ヶ島",
+    "Type": "Island park",
+    "What it is": "Grass, lighthouse, sea arch and clifftop views after the tuna lunch.",
+    "Kids 5 & 8?": "Yes — room to run before the Aqua-Line",
+    "Why this slot": "Cheap and quick; 30-minute loop is plenty."
+   },
+   {
+    "#": "16",
+    "Slot": "Day 11 morning",
+    "Activity": "Kamogawa Sea World",
+    "Japanese": "鴨川シーワールド",
+    "Type": "Aquarium",
+    "What it is": "Orca show, beluga, dolphin stadium, sea lions, big tanks — mostly under cover.",
+    "Kids 5 & 8?": "Yes — the orca show is the big hit",
+    "Why this slot": "Check the December calendar: Sea World closes on a few weekdays for maintenance. Mother Farm or Mt Nokogiri are the alternates."
+   },
+   {
+    "#": "17",
+    "Slot": "Day 12 morning",
+    "Activity": "Sawara canal boat",
+    "Japanese": "佐原 小野川 舟めぐり",
+    "Type": "Boat ride",
+    "What it is": "A 30-minute punt under low bridges past Edo storehouses.",
+    "Kids 5 & 8?": "Yes — 30 minutes, no walking",
+    "Why this slot": "Dec–Feb boats run 10:00–15:00 only; adults ¥1,300, primary children ¥700."
+   },
+   {
+    "#": "18",
+    "Slot": "Day 12 afternoon",
+    "Activity": "Boso no Mura costume rental",
+    "Japanese": "房総のむら",
+    "Type": "Open-air museum",
+    "What it is": "Edo-Meiji street with samurai, ninja and kimono costumes for rent; craft workshops; old farmhouses.",
+    "Kids 5 & 8?": "Yes — costume rental is the reason to go",
+    "Why this slot": "Closed Mondays; JHS and under free; costumes ~¥1,000–3,000. Allow two hours."
+   },
+   {
+    "#": "19",
+    "Slot": "Backup",
+    "Activity": "Mother Farm",
+    "Japanese": "マザー牧場",
+    "Type": "Farm park",
+    "What it is": "Sheep, cows, animal shows and big bay views over Futtsu.",
+    "Kids 5 & 8?": "Yes",
+    "Why this slot": "Strawberry picking here is mid-Jan to May, NOT December. Dec hours 10:00–16:00 weekdays, 9:30–16:00 weekends; check closure days."
+   },
+   {
+    "#": "20",
+    "Slot": "Backup",
+    "Activity": "Mt Nokogiri Ropeway & Nihonji Temple",
+    "Japanese": "鋸山ロープウェー 日本寺",
+    "Type": "Ropeway + cliff temple",
+    "What it is": "Ropeway up a quarry mountain to Japan's tallest stone Buddha and the Jigoku Nozoki cliff platform.",
+    "Kids 5 & 8?": "Yes — older kids for the cliff platform",
+    "Why this slot": "Winter ropeway 9:00–16:00; return adult ¥1,200 / child ¥600. Pairs with the Hota Elementary School roadside station."
+   },
+   {
+    "#": "21",
+    "Slot": "Backup",
+    "Activity": "Cup Noodles Museum Yokohama",
+    "Japanese": "カップヌードルミュージアム 横浜",
+    "Type": "Indoor workshop",
+    "What it is": "Design your own cup noodle, noodle history exhibits, Chicken Ramen Factory (booked separately).",
+    "Kids 5 & 8?": "Yes",
+    "Why this slot": "10:00–18:00 (last entry 17:30), closed Tuesdays; My Cup Noodles ¥500 a cup. Best rainy-day option from Tokyo."
+   },
+   {
+    "#": "22",
+    "Slot": "Backup",
+    "Activity": "Tokyo Toy Museum",
+    "Japanese": "東京おもちゃ美術館",
+    "Type": "Indoor play",
+    "What it is": "Wooden toys and play rooms in a 1930s school building in Yotsuya.",
+    "Kids 5 & 8?": "Yes",
+    "Why this slot": "10:00–16:00, closed Thursdays. Small and close to the Chuo Line."
+   },
+   {
+    "#": "23",
+    "Slot": "Backup",
+    "Activity": "Hota Elementary School roadside station",
+    "Japanese": "道の駅 保田小学校",
+    "Type": "Repurposed school",
+    "What it is": "A closed elementary school turned market, canteen and day onsen.",
+    "Kids 5 & 8?": "Yes",
+    "Why this slot": "Day-visitor bath ends 15:00; next to the Nokogiri turn-off."
+   }
+  ]
+ },
+ "Must-See Attractions": {
+  "title": "Must-See Attractions",
+  "headers": [
+   "Day",
+   "Venue",
+   "Category",
+   "Must-see highlights",
+   "Practical notes",
+   "Description",
+   "In Itinerary?",
+   "Opening hours"
+  ],
+  "rows": [
+   {
+    "Day": "1, 5",
+    "Venue": "Inokashira Park & Zoo (井の頭恩賜公園・井の頭自然文化園)",
+    "Category": "Park + small zoo",
+    "Must-see highlights": "Swan boats, pond loop, petting zoo, squirrel garden, late autumn colour",
+    "Practical notes": "5 min south of Kichijoji Station; zoo ¥400 adult, elementary and under free, last tickets 16:00",
+    "Description": "Japan's first suburban park (1917), 5 minutes from Kichijoji Station. The zoo keeps Japanese animals and a petting corner.",
+    "In Itinerary?": "Yes — Day 1 & 5",
+    "Opening hours": "Park 24h; zoo 9:30–17:00, closed Mon"
+   },
+   {
+    "Day": "1",
+    "Venue": "Harmonica Yokocho (ハモニカ横丁)",
+    "Category": "Food alley",
+    "Must-see highlights": "Yakitori counters, taiyaki, gyoza stalls, lantern-lit lanes",
+    "Practical notes": "1 min from Kichijoji Station north exit; stalls open from ~17:00; go at 18:00 with kids",
+    "Description": "A postwar market alley of about 100 tiny bars and food stalls beside the station.",
+    "In Itinerary?": "Yes — Day 1 dinner",
+    "Opening hours": "Day market ~10:00; bars 17:00–23:00"
+   },
+   {
+    "Day": "2",
+    "Venue": "Koenji shotengai (高円寺)",
+    "Category": "Neighbourhood",
+    "Must-see highlights": "Shotengai arcades, vintage clothes, live houses, cheap curry",
+    "Practical notes": "8 min from Kichijoji on the Chuo Line; weekday morning is quiet",
+    "Description": "Scruffy, friendly west-side town that Tokyo students and musicians live in.",
+    "In Itinerary?": "Yes — Day 2 morning",
+    "Opening hours": "Shops ~10:00–20:00"
+   },
+   {
+    "Day": "2",
+    "Venue": "Nakano Broadway (中野ブロードウェイ)",
+    "Category": "Toy & anime mall",
+    "Must-see highlights": "Mandarake floors, capsule machines, retro games, Coffee Zingaro",
+    "Practical notes": "5-52-15 Nakano; some shops close Wednesdays; most open 11:00–20:00",
+    "Description": "Four floors of vintage toys, figures, manga and collectibles — the stop kids remember.",
+    "In Itinerary?": "Yes — Day 2 afternoon",
+    "Opening hours": "Shops ~11:00–20:00 (varies)"
+   },
+   {
+    "Day": "3",
+    "Venue": "Kiyosumi Gardens (清澄庭園)",
+    "Category": "Edo stroll garden",
+    "Must-see highlights": "Pond pavilion, stepping stones, koi, pines",
+    "Practical notes": "3-3-9 Kiyosumi, Koto; ¥150; 9:00–17:00 (last entry 16:30)",
+    "Description": "A Meiji-era stroll garden built around a large pond by the Mitsubishi founder.",
+    "In Itinerary?": "Yes — Day 3 morning",
+    "Opening hours": "9:00–17:00 (last entry 16:30)"
+   },
+   {
+    "Day": "3",
+    "Venue": "Fukagawa Edo Museum (深川江戸資料館)",
+    "Category": "Museum",
+    "Must-see highlights": "Full-size Edo street, canal boat, row houses, fire tower",
+    "Practical notes": "1-3-28 Shirakawa, Koto; ¥400 adult / ¥50 child; closed 2nd & 4th Mon",
+    "Description": "A life-size reconstruction of a late-Edo Fukagawa street inside a sunken hall; you can step into the houses.",
+    "In Itinerary?": "Yes — Day 3",
+    "Opening hours": "9:30–17:00 (last entry 16:30)"
+   },
+   {
+    "Day": "3",
+    "Venue": "Monzen-nakacho (門前仲町)",
+    "Category": "Temples & shitamachi",
+    "Must-see highlights": "Fukagawa Fudo-do goma fire ritual, Tomioka Hachimangu sumo monument",
+    "Practical notes": "One stop from Kiyosumi-shirakawa on the Oedo Line",
+    "Description": "Old working-class east Tokyo, anchored by two big shrines.",
+    "In Itinerary?": "Yes — Day 3",
+    "Opening hours": "Grounds 24h; halls ~9:00–17:00"
+   },
+   {
+    "Day": "3",
+    "Venue": "Sunamachi Ginza (砂町銀座商店街)",
+    "Category": "Shotengai",
+    "Must-see highlights": "670 m of about 180 local shops; oden, croquettes, dango, fish cake",
+    "Practical notes": "Kitasuna, Koto; Masuei Kamaboko closed Mondays",
+    "Description": "The local shopping street that has not been turned into a tourist attraction — cheap snacks and daily shopping.",
+    "In Itinerary?": "Yes — Day 3 early dinner",
+    "Opening hours": "Shops ~10:00–19:00"
+   },
+   {
+    "Day": "4",
+    "Venue": "Yanaka Ginza & Yanesen (谷中ぎんざ)",
+    "Category": "Old Tokyo street",
+    "Must-see highlights": "Niku no Suzuki menchi-katsu, Shippoya dorayaki, Yuyake Dandan steps, temple lanes",
+    "Practical notes": "5 min from Nippori Station; shops 10:00–18:00",
+    "Description": "A 170 m shopping street of family shops on a hill above Nippori, surrounded by quiet temple lanes.",
+    "In Itinerary?": "Yes — Day 4 morning",
+    "Opening hours": "Shops ~10:00–18:00"
+   },
+   {
+    "Day": "4",
+    "Venue": "Nezu Shrine (根津神社)",
+    "Category": "Shrine",
+    "Must-see highlights": "Vermilion torii tunnel, main hall, azalea garden",
+    "Practical notes": "1-28-9 Nezu, Bunkyo; 10 min walk from Nezu Station; free",
+    "Description": "One of Tokyo's oldest shrines, with its own small torii tunnel.",
+    "In Itinerary?": "Yes — Day 4",
+    "Opening hours": "Grounds 24h"
+   },
+   {
+    "Day": "4",
+    "Venue": "Shimokitazawa (下北沢)",
+    "Category": "Vintage & curry district",
+    "Must-see highlights": "Vintage shops, record stores, curry counters, curry-pan bakeries",
+    "Practical notes": "Kitazawa 2-chome, Setagaya; 20 min from Shinjuku on the Odakyu Line",
+    "Description": "Tokyo's vintage-clothing capital and the birthplace of the city's soup-curry scene.",
+    "In Itinerary?": "Yes — Day 4 afternoon",
+    "Opening hours": "Shops ~11:00–20:00"
+   },
+   {
+    "Day": "5",
+    "Venue": "Edo-Tokyo Open Air Architectural Museum (江戸東京たてもの園)",
+    "Category": "Open-air museum",
+    "Must-see highlights": "Old sentō, photo studio, Meiji homes, tram, Koganei Park",
+    "Practical notes": "3-7-1 Sakuracho, Koganei; adults ¥400, kids free; last entry 16:00; closed Mon",
+    "Description": "Relocated buildings from the Meiji era to the 1950s, set inside a big park.",
+    "In Itinerary?": "Yes — Day 5",
+    "Opening hours": "9:30–16:30 (Oct–Mar), closed Mon"
+   },
+   {
+    "Day": "5",
+    "Venue": "Ebisu Garden Place (恵比寿ガーデンプレイス)",
+    "Category": "Illumination",
+    "Must-see highlights": "Baccarat chandelier, plaza lights, Christmas tree",
+    "Practical notes": "4-20-3 Ebisu, Shibuya; free; best after 17:00",
+    "Description": "Winter illumination that locals go to rather than coach groups.",
+    "In Itinerary?": "Yes — Day 5 evening",
+    "Opening hours": "Lights ~16:00–23:00 (mid-Nov to late Dec)"
+   },
+   {
+    "Day": "6",
+    "Venue": "Kawagoe: Kurazukuri & Kashiya Yokocho (川越 蔵造りの町並み・菓子屋横丁)",
+    "Category": "Edo merchant town",
+    "Must-see highlights": "Kurazukuri clay warehouses, penny-candy alley, Hikawa Shrine fish omikuji, Kita-in",
+    "Practical notes": "Motomachi, Kawagoe; ~45 min by car from Kichijoji; coin lots ~¥300–500",
+    "Description": "The best-preserved merchant town near Tokyo, nicknamed Little Edo.",
+    "In Itinerary?": "Yes — Day 6",
+    "Opening hours": "Streets 24h; Kita-in 9:00–16:00 (winter)"
+   },
+   {
+    "Day": "6",
+    "Venue": "Kita-in (川越大師 喜多院)",
+    "Category": "Temple",
+    "Must-see highlights": "Only surviving Edo Castle buildings, 500 statues, garden",
+    "Practical notes": "1-20-1 Kosenbamachi, Kawagoe; ¥400 adult",
+    "Description": "Part of the former Edo Castle moved here; winter closes at 16:00.",
+    "In Itinerary?": "Yes — Day 6",
+    "Opening hours": "9:00–16:00 (Nov 24–end Feb)"
+   },
+   {
+    "Day": "6",
+    "Venue": "Chichibu Shrine (秩父神社)",
+    "Category": "Shrine",
+    "Must-see highlights": "Ornate vermilion carvings, Yatsusa-style hall",
+    "Practical notes": "1-3 Banbamachi, Chichibu; free",
+    "Description": "One of the oldest shrines in the Kanto, in the middle of Chichibu town.",
+    "In Itinerary?": "Yes — Day 6 evening",
+    "Opening hours": "Grounds 24h"
+   },
+   {
+    "Day": "7",
+    "Venue": "Chichibu Nishiki Sake-zukuri no Mori (秩父錦 酒づくりの森)",
+    "Category": "Sake brewery",
+    "Must-see highlights": "Brewery exhibit, tasting, local products",
+    "Practical notes": "Chichibu, Saitama; museum ¥200; closed Tue",
+    "Description": "Working sake brewery museum and shop.",
+    "In Itinerary?": "Yes — Day 7",
+    "Opening hours": "9:00–17:00, closed Tue"
+   },
+   {
+    "Day": "7",
+    "Venue": "Izu Fruit Park (伊豆フルーツパーク)",
+    "Category": "Fruit picking",
+    "Must-see highlights": "Mikan picking (Oct–Dec), restaurant with Mt Fuji view, 70 free parking spaces",
+    "Practical notes": "181-1 Tsukaharashinden, Mishima, Shizuoka; picking reception until 15:00",
+    "Description": "Year-round fruit farm at the Mishima-Tsukahara IC — the easiest fruit stop on the Izu road in.",
+    "In Itinerary?": "Yes — Day 7",
+    "Opening hours": "9:00–16:00; picking reception 9:00–15:00"
+   },
+   {
+    "Day": "8",
+    "Venue": "Izu Shaboten Zoo (伊豆シャボテン動物公園)",
+    "Category": "Activity zoo",
+    "Must-see highlights": "Capybara outdoor bath, animal feeding, llama zipline, animal boat tour, cactus greenhouse",
+    "Practical notes": "1317-13 Tomito, Ito; last entry 15:30; adults ¥2,800/3,000",
+    "Description": "The zoo that invented the capybara winter bath in 1982; 1,500 cacti varieties and 150 animal species.",
+    "In Itinerary?": "Yes — Day 8",
+    "Opening hours": "9:30–16:00 (last entry 15:30)"
+   },
+   {
+    "Day": "8",
+    "Venue": "Jogasaki Coast & Kadowaki Suspension Bridge (城ヶ崎海岸・門脇つり橋)",
+    "Category": "Coast walk",
+    "Must-see highlights": "48 m suspension bridge, lighthouse, lava-rock cliffs",
+    "Practical notes": "Kadowaki, Ito; car park ¥500/day, 123 spaces",
+    "Description": "Lava cliffs and a suspension bridge on the Izu east coast.",
+    "In Itinerary?": "Yes — Day 8",
+    "Opening hours": "Open 24h"
+   },
+   {
+    "Day": "9",
+    "Venue": "Shuzenji Temple & bamboo grove (修禅寺)",
+    "Category": "Onsen town temple",
+    "Must-see highlights": "1,200-year-old temple, bamboo path, Katsura bridge, Tokko-no-yu bath",
+    "Practical notes": "964 Shuzenji, Izu; free",
+    "Description": "The temple at the heart of the Shuzenji hot-spring town.",
+    "In Itinerary?": "Yes — Day 9",
+    "Opening hours": "8:30–16:00"
+   },
+   {
+    "Day": "9",
+    "Venue": "Kawazu Seven Waterfalls (河津七滝)",
+    "Category": "Nature walk",
+    "Must-see highlights": "Seven falls, Odaru, wasabi fields beyond",
+    "Practical notes": "Kamitaga, Kawazu; paid parking top or bottom",
+    "Description": "A 2 km gorge trail past seven waterfalls in southern Izu.",
+    "In Itinerary?": "Yes — Day 9",
+    "Opening hours": "Daylight hours"
+   },
+   {
+    "Day": "10",
+    "Venue": "Misaki Port & Urari Marche (三崎港・うらり)",
+    "Category": "Working tuna port",
+    "Must-see highlights": "Tuna market, seafood stalls, maguro restaurants, Misaki tuna",
+    "Practical notes": "5-5-4 Misaki, Miura; Urari 9:00–17:00",
+    "Description": "One of Japan's main tuna landing ports, with a waterfront market.",
+    "In Itinerary?": "Yes — Day 10 lunch",
+    "Opening hours": "9:00–17:00"
+   },
+   {
+    "Day": "10",
+    "Venue": "Jogashima Island (城ヶ島)",
+    "Category": "Island park",
+    "Must-see highlights": "Lighthouse, clifftop lawns, Umanose sea arch",
+    "Practical notes": "Misakimachi, Miura; short bridge from Misaki",
+    "Description": "Grassy island park across a short bridge from Misaki.",
+    "In Itinerary?": "Yes — Day 10",
+    "Opening hours": "Open 24h"
+   },
+   {
+    "Day": "11",
+    "Venue": "Kamogawa Sea World (鴨川シーワールド)",
+    "Category": "Aquarium",
+    "Must-see highlights": "Orca show, beluga, dolphins, sea lions, penguins",
+    "Practical notes": "1464-18 Higashicho, Kamogawa; check December closure days",
+    "Description": "Boso's big marine park; orca show is the draw.",
+    "In Itinerary?": "Yes — Day 11",
+    "Opening hours": "9:00–16:00/16:30 (winter)"
+   },
+   {
+    "Day": "12",
+    "Venue": "Sawara Old Town & canal boat (佐原 小野川)",
+    "Category": "Canal town",
+    "Must-see highlights": "Ono river storehouses, low bridges, 30-minute punt",
+    "Practical notes": "Sawara, Katori; boat adults ¥1,300, primary children ¥700",
+    "Description": "Edo-Meiji merchant town on the Ono river, 30 minutes on foot end to end.",
+    "In Itinerary?": "Yes — Day 12",
+    "Opening hours": "Boats 10:00–15:00 (Dec–Feb)"
+   },
+   {
+    "Day": "12",
+    "Venue": "Boso no Mura (房総のむら)",
+    "Category": "Open-air museum",
+    "Must-see highlights": "Edo-Meiji merchant street, costume rental, farmhouses, craft sheds",
+    "Practical notes": "1028-3 Ryukakuji, Sakae, Inba; adults ¥300, JHS and under free; closed Mon",
+    "Description": "Chiba's open-air museum of relocated farmhouses and merchant buildings.",
+    "In Itinerary?": "Yes — Day 12",
+    "Opening hours": "9:00–16:30, closed Mon"
+   },
+   {
+    "Day": "12",
+    "Venue": "Naritasan Shinshoji (成田山新勝寺)",
+    "Category": "Temple",
+    "Must-see highlights": "Great Gate, Niomon gate, three-storied pagoda, main hall, eel street",
+    "Practical notes": "1 Narita, Narita; free",
+    "Description": "One of Kanto's largest temple complexes, with an eel-restaurant approach.",
+    "In Itinerary?": "Yes — Day 12",
+    "Opening hours": "Grounds 24h"
+   },
+   {
+    "Day": "—",
+    "Venue": "Mother Farm (マザー牧場)",
+    "Category": "Farm park",
+    "Must-see highlights": "Sheep, animal shows, bay views",
+    "Practical notes": "940-3 Tagura, Futtsu; Dec weekday 10:00–16:00, weekends 9:30–16:00",
+    "Description": "Big farm park on the Futtsu hills; strawberry picking is mid-Jan to May, not December.",
+    "In Itinerary?": "NO — backup for Day 11",
+    "Opening hours": "10:00–16:00 weekdays (Dec)"
+   },
+   {
+    "Day": "—",
+    "Venue": "Mt Nokogiri Ropeway & Nihonji (鋸山)",
+    "Category": "Ropeway + cliff temple",
+    "Must-see highlights": "Ropeway, 31 m stone Buddha, Jigoku Nozoki cliff",
+    "Practical notes": "Motona, Kyonan; return adult ¥1,200 / child ¥600; winter 9:00–16:00",
+    "Description": "Quarry mountain turned temple park with Japan's tallest stone Buddha.",
+    "In Itinerary?": "NO — backup for Day 11",
+    "Opening hours": "Ropeway 9:00–16:00 (Nov 16–Feb 15)"
+   },
+   {
+    "Day": "—",
+    "Venue": "Cup Noodles Museum Yokohama (カップヌードルミュージアム 横浜)",
+    "Category": "Indoor kid museum",
+    "Must-see highlights": "My Cup Noodles Factory, noodle history",
+    "Practical notes": "2-3-4 Shinko, Naka, Yokohama; closed Tue; ¥500 a cup",
+    "Description": "Indoor workshop museum where kids decorate their own instant noodle cup.",
+    "In Itinerary?": "NO — rainy-day backup",
+    "Opening hours": "10:00–18:00 (last entry 17:30), closed Tue"
+   },
+   {
+    "Day": "—",
+    "Venue": "Tokyo Toy Museum (東京おもちゃ美術館)",
+    "Category": "Indoor play",
+    "Must-see highlights": "Wooden toy rooms, craft room, 1930s school building",
+    "Practical notes": "4-20 Yotsuya, Shinjuku; closed Thu",
+    "Description": "Quiet indoor toy museum near Yotsuya.",
+    "In Itinerary?": "NO — rainy-day backup",
+    "Opening hours": "10:00–16:00, closed Thu"
+   }
+  ]
+ },
+ "Food & Restaurants": {
+  "title": "Food & Restaurants",
+  "headers": [
+   "Day",
+   "Meal",
+   "Restaurant",
+   "Japanese name",
+   "Address",
+   "Must-eat",
+   "Booking / Notes",
+   "Description",
+   "Alternative (Top-ranked)",
+   "In Itinerary?",
+   "Opening hours"
+  ],
+  "rows": [
+   {
+    "Day": "1",
+    "Meal": "Lunch",
+    "Restaurant": "Little Spice",
+    "Japanese name": "カレー食堂 リトルスパイス",
+    "Address": "Kichijoji Honcho, Musashino, Tokyo",
+    "Must-eat": "Black curry or pork curry (¥900)",
+    "Booking / Notes": "Nine-seat counter; arrive at 12:00 opening; cash",
+    "Description": "A nine-seat curry counter that has sat on Tokyo's top-100 curry lists for years.",
+    "Alternative (Top-ranked)": "Rojiura Curry SAMURAI — vegetable-loaded soup curry with adjustable heat, Shimokitazawa",
+    "In Itinerary?": "Yes — Day 5 lunch",
+    "Opening hours": "Lunch 11:30–15:00, dinner 18:00–22:00 (check)"
+   },
+   {
+    "Day": "1",
+    "Meal": "Dinner",
+    "Restaurant": "Iseya Sohonten",
+    "Japanese name": "いせや 総本店",
+    "Address": "Kichijoji Minamicho, Musashino, Tokyo",
+    "Must-eat": "Yakitori (tsukune, thigh, skin), highball",
+    "Booking / Notes": "Smoky yakitori hall since 1928; cash; arrive 18:00",
+    "Description": "A Kichijoji landmark: charcoal yakitori in a ramshackle hall near Inokashira Park.",
+    "Alternative (Top-ranked)": "Harmonica Yokocho stalls — tiny yakitori and gyoza counters 1 min from the north exit",
+    "In Itinerary?": "Yes — Day 1 dinner",
+    "Opening hours": "~12:00–22:00 daily (check)"
+   },
+   {
+    "Day": "2",
+    "Meal": "Lunch",
+    "Restaurant": "Nakasu Yatai Nagahama Ramen",
+    "Japanese name": "中洲屋台長浜ラーメン",
+    "Address": "Koenji, Suginami, Tokyo",
+    "Must-eat": "Tonkotsu ramen",
+    "Booking / Notes": "Ticket machine at the door; cash",
+    "Description": "Koenji's top-rated ramen: thin noodles in a cloudy pork-bone broth.",
+    "Alternative (Top-ranked)": "Chuka Soba Aoba Nakano — rich chicken-and-pork chuka soba, ¥830, near Nakano Station",
+    "In Itinerary?": "Yes — Day 2 lunch",
+    "Opening hours": "~11:00–23:00 daily (check)"
+   },
+   {
+    "Day": "2",
+    "Meal": "Dinner",
+    "Restaurant": "Maguro Mart",
+    "Japanese name": "まぐろマート",
+    "Address": "Nakano 5-chome, Nakano, Tokyo",
+    "Must-eat": "Bluefin sashimi platter, maguro yukke, maguro tempura, maguro sake",
+    "Booking / Notes": "BOOK A MONTH AHEAD; tiny room; 17:00–23:00",
+    "Description": "A tuna-obsessed izakaya serving every cut of bluefin, raw and barely cooked.",
+    "Alternative (Top-ranked)": "Saigyo no Bansan — sushi, oysters and sake 4 min from Nakano Station",
+    "In Itinerary?": "Yes — Day 2 dinner",
+    "Opening hours": "17:00–23:00 (reservation needed)"
+   },
+   {
+    "Day": "2",
+    "Meal": "Dinner alt",
+    "Restaurant": "Gyokai Nonobu",
+    "Japanese name": "魚介 ののぶ",
+    "Address": "Koenji, Suginami, Tokyo",
+    "Must-eat": "Sashimi platter, seasonal fish small plates",
+    "Booking / Notes": "Koenji izakaya counter; arrive at opening",
+    "Description": "Koenji's top-rated izakaya for seafood small plates.",
+    "Alternative (Top-ranked)": "Shimonya Honten — yakiton and yakitori from ¥110 a skewer, Araiyakushi-mae",
+    "In Itinerary?": "NO — backup (Koenji izakaya)",
+    "Opening hours": "17:00–23:00 (check)"
+   },
+   {
+    "Day": "3",
+    "Meal": "Lunch",
+    "Restaurant": "Fukagawa Kamasho",
+    "Japanese name": "深川釜匠",
+    "Address": "2-1-13 Shirakawa, Koto, Tokyo",
+    "Must-eat": "Fukagawa-meshi (clam rice), ~¥1,050 lunch set",
+    "Booking / Notes": "Closed Mon; Tue & Thu 11:00–15:00 only; English menu",
+    "Description": "The place for Fukagawa-meshi — clams cooked into rice with miso broth, the old east-Tokyo fishermen's dish.",
+    "Alternative (Top-ranked)": "iki ESPRESSO — New Zealand-style brunch and coffee, 6 min from the station",
+    "In Itinerary?": "Yes — Day 3 lunch",
+    "Opening hours": "11:00–22:00 (LO 21:00); Tue/Thu to 15:00; closed Mon"
+   },
+   {
+    "Day": "3",
+    "Meal": "Coffee",
+    "Restaurant": "Blue Bottle Coffee Kiyosumi-Shirakawa",
+    "Japanese name": "ブルーボトルコーヒー 清澄白河フラッグシップ",
+    "Address": "Kiyosumi, Koto, Tokyo",
+    "Must-eat": "Single-origin pour-over, pastry",
+    "Booking / Notes": "Daily 8:00–19:00; converted warehouse",
+    "Description": "Blue Bottle's first cafe outside the US, in a high-ceilinged Kiyosumi warehouse.",
+    "Alternative (Top-ranked)": "ARiSE Coffee Roasters — tiny hand-pour bar, 10:00–17:00, closed Mon",
+    "In Itinerary?": "Yes — Day 3 coffee",
+    "Opening hours": "Daily 8:00–19:00"
+   },
+   {
+    "Day": "3",
+    "Meal": "Dinner",
+    "Restaurant": "Masuei Kamaboko",
+    "Japanese name": "マスエイかまぼこ",
+    "Address": "Sunamachi Ginza, Kitasuna, Koto, Tokyo",
+    "Must-eat": "Oden (daikon, egg, hanpen, chikuwabu) ~¥200 a piece, fish cake",
+    "Booking / Notes": "Closed Mon; stand-and-eat counter",
+    "Description": "The oden counter that turns a shopping-street walk into dinner.",
+    "Alternative (Top-ranked)": "Goto Kamaboko — oden and croquettes on Togoshi Ginza, Shinagawa",
+    "In Itinerary?": "Yes — Day 3 dinner",
+    "Opening hours": "10:30–19:00, closed Mon"
+   },
+   {
+    "Day": "4",
+    "Meal": "Dinner",
+    "Restaurant": "Magic Spice",
+    "Japanese name": "マジックスパイス 下北沢店",
+    "Address": "Shimokitazawa, Setagaya, Tokyo",
+    "Must-eat": "Soup curry; build your own heat tier",
+    "Booking / Notes": "Lower tiers are kid-mild; arrive by 18:00",
+    "Description": "The Shimokitazawa soup-curry landmark from Sapporo, credited with popularising the dish.",
+    "Alternative (Top-ranked)": "Rojiura Curry SAMURAI — vegetable-loaded soup curry, easiest for kids",
+    "In Itinerary?": "Yes — Day 4 dinner",
+    "Opening hours": "11:30–22:00 (check)"
+   },
+   {
+    "Day": "5",
+    "Meal": "Lunch",
+    "Restaurant": "Little Spice",
+    "Japanese name": "カレー食堂 リトルスパイス",
+    "Address": "Kichijoji Honcho, Musashino, Tokyo",
+    "Must-eat": "Black curry or pork curry (¥900)",
+    "Booking / Notes": "Arrive at opening; cash",
+    "Description": "Nine-seat neighbourhood curry counter.",
+    "Alternative (Top-ranked)": "Rojiura Curry SAMURAI — vegetable-loaded soup curry with adjustable heat, Shimokitazawa",
+    "In Itinerary?": "Yes — Day 5 lunch",
+    "Opening hours": "Lunch 11:30–15:00, dinner 18:00–22:00 (check)"
+   },
+   {
+    "Day": "5",
+    "Meal": "Tea",
+    "Restaurant": "a tes souhaits!",
+    "Japanese name": "アテスウェイ",
+    "Address": "Kichijoji Higashicho, Musashino, Tokyo",
+    "Must-eat": "Mont Blanc (¥1,166), takeaway cakes",
+    "Booking / Notes": "Takeaway; 18 min walk from the station",
+    "Description": "One of Tokyo's highest-rated patisseries, on a quiet Kichijoji back street.",
+    "Alternative (Top-ranked)": "Coffee Zingaro — Murakami art cafe with pancakes inside Nakano Broadway",
+    "In Itinerary?": "Yes — Day 5 tea",
+    "Opening hours": "~10:00–19:00 (check)"
+   },
+   {
+    "Day": "5",
+    "Meal": "Dinner",
+    "Restaurant": "Ebisu Yokocho",
+    "Japanese name": "恵比寿横丁",
+    "Address": "1-7-4 Ebisu, Shibuya, Tokyo",
+    "Must-eat": "Oden, yakisoba, sashimi, uma-nigiri",
+    "Booking / Notes": "Indoor yokocho; easy with kids at 19:00",
+    "Description": "An indoor alley of about 20 tiny stalls under one roof.",
+    "Alternative (Top-ranked)": "Kadouchi Kappo Sanzai — sake pairings and kappo small plates in Nakano",
+    "In Itinerary?": "Yes — Day 5 dinner",
+    "Opening hours": "17:00–midnight (varies by stall)"
+   },
+   {
+    "Day": "6",
+    "Meal": "Lunch",
+    "Restaurant": "Ogakiku",
+    "Japanese name": "小川菊",
+    "Address": "3-3-22 Nakacho, Kawagoe, Saitama",
+    "Must-eat": "Unajū, eel liver soup",
+    "Booking / Notes": "Closed Thu; arrive before 11:30 or after 14:00",
+    "Description": "A seventh-generation unagi house (since 1807) on Kawagoe's old merchant street.",
+    "Alternative (Top-ranked)": "Unagi Kohinata — newer Kawagoe unagi specialist with a shorter queue",
+    "In Itinerary?": "Yes — Day 6 lunch",
+    "Opening hours": "11:00–14:00, 16:30–19:30; Sat/Sun 10:50–18:30; closed Thu"
+   },
+   {
+    "Day": "7",
+    "Meal": "Lunch",
+    "Restaurant": "Honke Hara",
+    "Japanese name": "本格手打そば 本家 原",
+    "Address": "1081 Terao, Chichibu, Saitama",
+    "Must-eat": "Handmade soba",
+    "Booking / Notes": "Closed Tue; arrive by 11:30 on a Saturday",
+    "Description": "Hand-cut Chichibu soba in a 140–150-year-old farmhouse.",
+    "Alternative (Top-ranked)": "Arakawatei — Chichibu soba house that also runs soba-making sessions",
+    "In Itinerary?": "Yes — Day 7 lunch",
+    "Opening hours": "11:00–18:00 (LO ~17:00), closed Tue"
+   },
+   {
+    "Day": "8",
+    "Meal": "Lunch",
+    "Restaurant": "Honke Maguroya Izu Kogen",
+    "Japanese name": "本家まぐろ家 伊豆高原店",
+    "Address": "Izu Kogen, Ito, Shizuoka",
+    "Must-eat": "Maguro donburi, sashimi teishoku",
+    "Booking / Notes": "Arrive by 13:00; queue at lunch",
+    "Description": "Tuna bowls and set meals in Izu Kogen village.",
+    "Alternative (Top-ranked)": "Marutaka Seafood — local seafood teishoku in Ito town",
+    "In Itinerary?": "Yes — Day 8 lunch",
+    "Opening hours": "11:00–15:00 (check)"
+   },
+   {
+    "Day": "8",
+    "Meal": "Dinner",
+    "Restaurant": "Takamaru Shokudo",
+    "Japanese name": "高丸食堂",
+    "Address": "Ito Port, Ito, Shizuoka",
+    "Must-eat": "Sashimi, simmered fish, local set meals",
+    "Booking / Notes": "Run by fishermen's wives; check hours, early close",
+    "Description": "A port diner serving what came off the boats that morning.",
+    "Alternative (Top-ranked)": "Bora Naya — seaside restaurant at the Kadowaki bridge; parking refunded with a meal",
+    "In Itinerary?": "Yes — Day 8 dinner",
+    "Opening hours": "11:00–14:00, 17:00–20:00 (check)"
+   },
+   {
+    "Day": "9",
+    "Meal": "Lunch",
+    "Restaurant": "Zenpuutei Nanaban",
+    "Japanese name": "善風亭 七番",
+    "Address": "761-1-3 Shuzenji, Izu, Shizuoka",
+    "Must-eat": "Zenji soba with a whole wasabi root to grate at the table",
+    "Booking / Notes": "Queue forms by 11:00; cash",
+    "Description": "A thatched-roof soba shop in Shuzenji known for serving fresh wasabi on the tray.",
+    "Alternative (Top-ranked)": "Soba and Fish Hiroshige — soba plus local fish in a quiet Shuzenji lane",
+    "In Itinerary?": "Yes — Day 9 lunch",
+    "Opening hours": "11:00–15:00 (check)"
+   },
+   {
+    "Day": "10",
+    "Meal": "Lunch",
+    "Restaurant": "Maguro Shokudo Shichibeimaru",
+    "Japanese name": "まぐろ食堂 七兵衛丸",
+    "Address": "5-5-4 Misaki, Miura, Kanagawa",
+    "Must-eat": "Maguro donburi, sashimi, grilled kama",
+    "Booking / Notes": "Arrive before noon; cash; 9:00–17:00",
+    "Description": "No-frills canteen at Misaki's tuna port, next to Urari market.",
+    "Alternative (Top-ranked)": "Watatsumi — tuna and seasonal fish on a lane behind Urari",
+    "In Itinerary?": "Yes — Day 10 lunch",
+    "Opening hours": "9:00–17:00"
+   },
+   {
+    "Day": "11",
+    "Meal": "Dinner",
+    "Restaurant": "Sawara local dinner",
+    "Japanese name": "佐原 郷土料理",
+    "Address": "Sawara, Katori, Chiba",
+    "Must-eat": "Local fish, unagi, rice sets",
+    "Booking / Notes": "Limited options after 20:00 — eat at the hotel or near Sawara Station",
+    "Description": "Sawara is a small town: dinner is the hotel restaurant or one of a few local diners by the canal.",
+    "Alternative (Top-ranked)": "Unagi Kappo Yamada — 300-year-old unagi house on Sawara's main street",
+    "In Itinerary?": "Yes — Day 11 dinner",
+    "Opening hours": "Most kitchens close ~20:00"
+   },
+   {
+    "Day": "12",
+    "Meal": "Lunch",
+    "Restaurant": "Hasegawa",
+    "Japanese name": "長谷川",
+    "Address": "Sawara, Katori, Chiba",
+    "Must-eat": "Unajū, eel liver soup, shirayaki",
+    "Booking / Notes": "Queue before 12:00; cash-friendly",
+    "Description": "A Sawara unagi house dating to 1831, in the backstreets off the canal.",
+    "Alternative (Top-ranked)": "Unagi Kappo Yamada — 300-year-old unagi house on Sawara's main street",
+    "In Itinerary?": "Yes — Day 12 lunch",
+    "Opening hours": "11:00–14:00, 17:00–19:00 (check)"
+   },
+   {
+    "Day": "12",
+    "Meal": "Dinner",
+    "Restaurant": "Kawatoyo",
+    "Japanese name": "川豊",
+    "Address": "386 Nakamachi, Narita, Chiba",
+    "Must-eat": "Unajū, charcoal-grilled eel, eel liver soup",
+    "Booking / Notes": "Eel sells out; arrive early; Nishiguchi branch is quieter",
+    "Description": "The famous Narita eel restaurant on the temple approach, grilling over charcoal at the frontage.",
+    "Alternative (Top-ranked)": "Kawatoyo Nishiguchi-kan — second dining room near Narita Station, shorter queue",
+    "In Itinerary?": "Yes — Day 12 dinner",
+    "Opening hours": "10:00–17:00 (or until eel runs out)"
+   }
+  ]
+ },
+ "Eat Local": {
+  "title": "Eat Local",
+  "headers": [
+   "Dish / Cuisine",
+   "Japanese",
+   "What it is",
+   "Where to eat it",
+   "In Plan?",
+   "Day",
+   "Notes"
+  ],
+  "rows": [
+   {
+    "Dish / Cuisine": "Tokyo shoyu / chuka soba",
+    "Japanese": "中華そば・醤油ラーメン",
+    "What it is": "Clear soy-and-dashi broth, chicken and pork base, straight noodles",
+    "Where to eat it": "Chuka Soba Aoba (Nakano); Tombo (Mitakadai)",
+    "In Plan?": "Yes",
+    "Day": "Day 2",
+    "Notes": "Order from the ticket machine"
+   },
+   {
+    "Dish / Cuisine": "Tonkotsu ramen",
+    "Japanese": "豚骨ラーメン",
+    "What it is": "Cloudy pork-bone broth, thin noodles",
+    "Where to eat it": "Nakasu Yatai Nagahama Ramen (Koenji)",
+    "In Plan?": "Yes",
+    "Day": "Day 2",
+    "Notes": "Rich but mild enough for kids"
+   },
+   {
+    "Dish / Cuisine": "Soup curry",
+    "Japanese": "スープカレー",
+    "What it is": "Thin, aromatic spiced broth with rice on the side and big vegetables",
+    "Where to eat it": "Magic Spice (Shimokitazawa)",
+    "In Plan?": "Yes",
+    "Day": "Day 4",
+    "Notes": "Pick a low heat tier for the kids"
+   },
+   {
+    "Dish / Cuisine": "Spice curry",
+    "Japanese": "スパイスカレー",
+    "What it is": "Drier whole-spice curry over rice, often served aigake (two curries)",
+    "Where to eat it": "Shiva Curry Wara (Shimokitazawa)",
+    "In Plan?": "No — backup",
+    "Day": "—",
+    "Notes": "Vegan-friendly"
+   },
+   {
+    "Dish / Cuisine": "Yakitori / yakiton",
+    "Japanese": "やきとり・やきとん",
+    "What it is": "Charcoal-grilled chicken or pork skewers; tsukune with egg yolk",
+    "Where to eat it": "Iseya Sohonten; Harmonica Yokocho; Shimonya Honten",
+    "In Plan?": "Yes",
+    "Day": "Day 1",
+    "Notes": "Smoky; cash"
+   },
+   {
+    "Dish / Cuisine": "Izakaya small plates",
+    "Japanese": "居酒屋",
+    "What it is": "Oden, sashimi, fried chicken, grilled fish with drinks",
+    "Where to eat it": "Ebisu Yokocho; Gyokai Nonobu",
+    "In Plan?": "Yes",
+    "Day": "Day 5",
+    "Notes": "Go early with kids"
+   },
+   {
+    "Dish / Cuisine": "Oden",
+    "Japanese": "おでん",
+    "What it is": "Simmered daikon, egg, fishcake, konnyaku in dashi",
+    "Where to eat it": "Masuei Kamaboko (Sunamachi Ginza)",
+    "In Plan?": "Yes",
+    "Day": "Day 3",
+    "Notes": "Winter favourite"
+   },
+   {
+    "Dish / Cuisine": "Fukagawa-meshi",
+    "Japanese": "深川めし",
+    "What it is": "Clams cooked with rice in miso or soy broth",
+    "Where to eat it": "Fukagawa Kamasho (Kiyosumi)",
+    "In Plan?": "Yes",
+    "Day": "Day 3",
+    "Notes": "East Tokyo fishermen's dish"
+   },
+   {
+    "Dish / Cuisine": "Monjayaki",
+    "Japanese": "もんじゃ焼き",
+    "What it is": "Runny griddled batter with cabbage and toppings; you cook it at the table",
+    "Where to eat it": "Tsukishima (Monja Street)",
+    "In Plan?": "No — rainy option",
+    "Day": "—",
+    "Notes": "Fun for kids, but the street is touristy"
+   },
+   {
+    "Dish / Cuisine": "Handmade soba",
+    "Japanese": "手打ちそば",
+    "What it is": "Buckwheat noodles made from local flour; served cold with dipping sauce",
+    "Where to eat it": "Honke Hara (Chichibu); Zenpuutei Nanaban (Shuzenji)",
+    "In Plan?": "Yes",
+    "Day": "Days 7 & 9",
+    "Notes": "Chichibu soba is the local pride"
+   },
+   {
+    "Dish / Cuisine": "Unagi",
+    "Japanese": "うなぎ",
+    "What it is": "Charcoal-grilled eel basted with sweet soy tare over rice",
+    "Where to eat it": "Ogakiku (Kawagoe); Hasegawa (Sawara); Kawatoyo (Narita)",
+    "In Plan?": "Yes",
+    "Day": "Days 6 & 12",
+    "Notes": "Expect ¥3,000–5,000 a person"
+   },
+   {
+    "Dish / Cuisine": "Tuna (maguro)",
+    "Japanese": "まぐろ",
+    "What it is": "Every cut: akami, chutoro, kama; donburi and sashimi",
+    "Where to eat it": "Maguro Mart (Nakano); Shichibeimaru (Misaki)",
+    "In Plan?": "Yes",
+    "Day": "Days 2 & 10",
+    "Notes": "Book Maguro Mart a month ahead"
+   },
+   {
+    "Dish / Cuisine": "Shirasu",
+    "Japanese": "しらす",
+    "What it is": "Whitebait, boiled or raw, over rice or as a croquette/senbei",
+    "Where to eat it": "Izu coast and Mishima restaurants",
+    "In Plan?": "Yes",
+    "Day": "Day 7–8",
+    "Notes": "Suruga Bay specialty"
+   },
+   {
+    "Dish / Cuisine": "Wasabi",
+    "Japanese": "わさび",
+    "What it is": "Fresh-grated Izu wasabi over soba or rice",
+    "Where to eat it": "Zenpuutei Nanaban (Shuzenji); Kawazu wasabi fields",
+    "In Plan?": "Yes",
+    "Day": "Day 9",
+    "Notes": "Izu is Japan's wasabi heartland"
+   },
+   {
+    "Dish / Cuisine": "Sushi",
+    "Japanese": "寿司",
+    "What it is": "Edomae or casual counter sushi",
+    "Where to eat it": "Saigyo no Bansan (Nakano)",
+    "In Plan?": "No — backup",
+    "Day": "—",
+    "Notes": "Skip the kaiten chains"
+   },
+   {
+    "Dish / Cuisine": "Tonkatsu",
+    "Japanese": "とんかつ",
+    "What it is": "Deep-fried breaded pork cutlet with shredded cabbage",
+    "Where to eat it": "Any neighbourhood tonkatsu shop",
+    "In Plan?": "No",
+    "Day": "—",
+    "Notes": "Good safe bet with kids"
+   },
+   {
+    "Dish / Cuisine": "Yakiniku",
+    "Japanese": "焼肉",
+    "What it is": "Table-grilled beef and pork",
+    "Where to eat it": "Koenji Yakiniku Kokochi",
+    "In Plan?": "No — backup",
+    "Day": "—",
+    "Notes": "Chef's selection ¥8,000"
+   },
+   {
+    "Dish / Cuisine": "Kappo",
+    "Japanese": "割烹",
+    "What it is": "Counter tasting plates, seasonal, paired with sake",
+    "Where to eat it": "Kadouchi Kappo Sanzai (Nakano)",
+    "In Plan?": "No — grown-up option",
+    "Day": "—",
+    "Notes": "40 sakes by the glass"
+   },
+   {
+    "Dish / Cuisine": "Miso potato",
+    "Japanese": "みそポテト",
+    "What it is": "Fried potato pieces glazed with sweet miso sauce",
+    "Where to eat it": "Chichibu roadside stations and shops",
+    "In Plan?": "Yes",
+    "Day": "Day 7",
+    "Notes": "Chichibu's classic snack"
+   },
+   {
+    "Dish / Cuisine": "Waraji-katsu",
+    "Japanese": "わらじかつ",
+    "What it is": "Big breaded pork cutlet on rice with sauce",
+    "Where to eat it": "Chichibu diners and roadside stations",
+    "In Plan?": "Yes",
+    "Day": "Day 7",
+    "Notes": "Fills a hungry kid"
+   },
+   {
+    "Dish / Cuisine": "Fugashi",
+    "Japanese": "麩菓子",
+    "What it is": "Wheat-gluten confection baked into sweet sticks",
+    "Where to eat it": "Kashiya Yokocho (Kawagoe)",
+    "In Plan?": "Yes",
+    "Day": "Day 6",
+    "Notes": "A penny sweet from the Meiji era"
+   },
+   {
+    "Dish / Cuisine": "Beni-imo",
+    "Japanese": "べにいも",
+    "What it is": "Purple sweet potato: soft serve, chips, baked",
+    "Where to eat it": "Kawagoe sweets shops",
+    "In Plan?": "Yes",
+    "Day": "Day 6",
+    "Notes": "Kawagoe's other signature"
+   },
+   {
+    "Dish / Cuisine": "Mikan",
+    "Japanese": "みかん",
+    "What it is": "Mandarin oranges, picked in the grove Oct–Dec",
+    "Where to eat it": "Izu Fruit Park (Mishima)",
+    "In Plan?": "Yes",
+    "Day": "Day 7",
+    "Notes": "All-you-can-eat plus 1 kg to take"
+   },
+   {
+    "Dish / Cuisine": "Hamaguri",
+    "Japanese": "はまぐり",
+    "What it is": "Clams from the Kujukuri sand, grilled or in miso soup",
+    "Where to eat it": "Kujukuri coast restaurants and markets",
+    "In Plan?": "Yes",
+    "Day": "Day 10–11",
+    "Notes": "Season is winter"
+   },
+   {
+    "Dish / Cuisine": "Namero",
+    "Japanese": "なめろう",
+    "What it is": "Chopped raw fish with miso, ginger and herbs",
+    "Where to eat it": "Boso fishing towns",
+    "In Plan?": "Yes",
+    "Day": "Day 11",
+    "Notes": "Boso fisherman's dish"
+   },
+   {
+    "Dish / Cuisine": "Yude rakkasei",
+    "Japanese": "ゆで落花生",
+    "What it is": "Boiled peanuts, soft and salty",
+    "Where to eat it": "Chiba roadside stations",
+    "In Plan?": "Yes",
+    "Day": "Day 10–11",
+    "Notes": "Chiba is Japan's peanut capital"
+   },
+   {
+    "Dish / Cuisine": "Chichibu sake",
+    "Japanese": "秩父錦",
+    "What it is": "Local sake from Chichibu's water and rice",
+    "Where to eat it": "Chichibu Nishiki Sake-zukuri no Mori",
+    "In Plan?": "Yes",
+    "Day": "Day 7",
+    "Notes": "Buy a small bottle to take home"
+   }
+  ]
+ },
+ "Snacks & Street Food": {
+  "title": "Snacks & Street Food",
+  "headers": [
+   "#",
+   "Item",
+   "Japanese",
+   "Where to find",
+   "Price (¥)",
+   "Description",
+   "Best for",
+   "In Itinerary?"
+  ],
+  "rows": [
+   {
+    "#": "1",
+    "Item": "Satou menchi-katsu",
+    "Japanese": "さとう メンチカツ",
+    "Where to find": "Satou, Sun Road arcade, Kichijoji",
+    "Price (¥)": "250–300",
+    "Description": "Deep-fried minced-beef cutlet from a butcher shop; crisp shell, juicy centre. Queue moves fast.",
+    "Best for": "Day 1 / Day 5",
+    "In Itinerary?": "Yes — Kichijoji"
+   },
+   {
+    "#": "2",
+    "Item": "Taiyaki",
+    "Japanese": "たい焼き",
+    "Where to find": "Harmonica Yokocho stalls, Kichijoji",
+    "Price (¥)": "200–300",
+    "Description": "Grilled fish-shaped cake with red bean or custard filling.",
+    "Best for": "Day 1",
+    "In Itinerary?": "Yes — Harmonica Yokocho"
+   },
+   {
+    "#": "3",
+    "Item": "Niku no Suzuki menchi-katsu & croquette",
+    "Japanese": "肉のすずき メンチカツ・コロッケ",
+    "Where to find": "Yanaka Ginza, Taito",
+    "Price (¥)": "150–300",
+    "Description": "Butcher-shop croquettes that have drawn queues for 80 years.",
+    "Best for": "Day 4",
+    "In Itinerary?": "Yes — Yanaka Ginza"
+   },
+   {
+    "#": "4",
+    "Item": "Yanaka Shippoya dorayaki",
+    "Japanese": "谷中しっぽや どら焼き",
+    "Where to find": "Yanaka Ginza, Taito",
+    "Price (¥)": "200–350",
+    "Description": "Dorayaki baked in the shape of a cat's tail; kids pick the filling.",
+    "Best for": "Day 4",
+    "In Itinerary?": "Yes — Yanaka Ginza"
+   },
+   {
+    "#": "5",
+    "Item": "Sunamachi oden",
+    "Japanese": "おでん (マスエイかまぼこ)",
+    "Where to find": "Sunamachi Ginza, Koto",
+    "Price (¥)": "~200 a piece",
+    "Description": "Simmered daikon, egg, hanpen and chikuwabu at a stand-and-eat fish-cake shop.",
+    "Best for": "Day 3",
+    "In Itinerary?": "Yes — Sunamachi Ginza"
+   },
+   {
+    "#": "6",
+    "Item": "Dango & onigiri",
+    "Japanese": "だんご・おにぎり",
+    "Where to find": "Sunamachi Ginza, Koto",
+    "Price (¥)": "80–200",
+    "Description": "Cheap skewered dumplings and hand-pressed rice balls from the shotengai stalls.",
+    "Best for": "Day 3",
+    "In Itinerary?": "Yes — Sunamachi Ginza"
+   },
+   {
+    "#": "7",
+    "Item": "Oyaki",
+    "Japanese": "おやき (れふ亭)",
+    "Where to find": "Nakano Station north exit, Nakano",
+    "Price (¥)": "150–250",
+    "Description": "Griddled round bun with red bean, mochi or chocolate filling.",
+    "Best for": "Day 2",
+    "In Itinerary?": "Yes — Nakano"
+   },
+   {
+    "#": "8",
+    "Item": "Togoshi Ginza croquette",
+    "Japanese": "戸越銀座コロッケ",
+    "Where to find": "Togoshi Ginza, Shinagawa",
+    "Price (¥)": "150–250",
+    "Description": "Each butcher shop makes its own; Goto Kamaboko and 355 are the names to look for.",
+    "Best for": "Backup",
+    "In Itinerary?": "NO — backup"
+   },
+   {
+    "#": "9",
+    "Item": "Curry pan",
+    "Japanese": "カレーパン",
+    "Where to find": "Shimokitazawa bakeries",
+    "Price (¥)": "250–400",
+    "Description": "Deep-fried bread roll stuffed with curry; the classic Shimokitazawa walking snack.",
+    "Best for": "Day 4",
+    "In Itinerary?": "Yes — Shimokitazawa"
+   },
+   {
+    "#": "10",
+    "Item": "Kawagoe fugashi",
+    "Japanese": "麩菓子",
+    "Where to find": "Kashiya Yokocho, Kawagoe",
+    "Price (¥)": "100–300",
+    "Description": "Sweet baked wheat-gluten sticks, a Meiji-era penny sweet.",
+    "Best for": "Day 6",
+    "In Itinerary?": "Yes — Kawagoe"
+   },
+   {
+    "#": "11",
+    "Item": "Kawagoe beni-imo soft serve",
+    "Japanese": "べにいもソフトクリーム",
+    "Where to find": "Kawagoe sweet shops",
+    "Price (¥)": "300–450",
+    "Description": "Purple sweet-potato soft serve, the local flavour.",
+    "Best for": "Day 6",
+    "In Itinerary?": "Yes — Kawagoe"
+   },
+   {
+    "#": "12",
+    "Item": "Kawagoe dagashi",
+    "Japanese": "駄菓子",
+    "Where to find": "Kashiya Yokocho, Kawagoe",
+    "Price (¥)": "10–100 per item",
+    "Description": "Penny sweets sold by the piece in old-fashioned shops; give each kid ¥500.",
+    "Best for": "Day 6",
+    "In Itinerary?": "Yes — Kawagoe"
+   },
+   {
+    "#": "13",
+    "Item": "Chichibu miso potato",
+    "Japanese": "みそポテト",
+    "Where to find": "Roadside Station Chichibu and town shops",
+    "Price (¥)": "200–400",
+    "Description": "Fried potatoes glazed with sweet miso sauce.",
+    "Best for": "Day 7",
+    "In Itinerary?": "Yes — Chichibu"
+   },
+   {
+    "#": "14",
+    "Item": "Chichibu waraji-katsu",
+    "Japanese": "わらじかつ",
+    "Where to find": "Chichibu diners and roadside stations",
+    "Price (¥)": "500–900",
+    "Description": "Oversized breaded pork cutlet on rice — snack for an adult, meal for a kid.",
+    "Best for": "Day 7",
+    "In Itinerary?": "Yes — Chichibu"
+   },
+   {
+    "#": "15",
+    "Item": "Izu mikan (picked)",
+    "Japanese": "みかん",
+    "Where to find": "Izu Fruit Park, Mishima",
+    "Price (¥)": "Picking fee incl. 1 kg takeaway",
+    "Description": "Mandarin oranges picked straight from the tree, Oct–Dec.",
+    "Best for": "Day 7",
+    "In Itinerary?": "Yes — Izu Fruit Park"
+   },
+   {
+    "#": "16",
+    "Item": "Shirasu",
+    "Japanese": "しらす",
+    "Where to find": "Izu coast restaurants and Mishima",
+    "Price (¥)": "300–1,200",
+    "Description": "Whitebait over rice, as a croquette or pressed into senbei.",
+    "Best for": "Day 7–8",
+    "In Itinerary?": "Yes — Izu"
+   },
+   {
+    "#": "17",
+    "Item": "Wasabi soft serve",
+    "Japanese": "わさびソフトクリーム",
+    "Where to find": "Shuzenji and Kawazu",
+    "Price (¥)": "300–400",
+    "Description": "Sweet vanilla ice cream with a wasabi kick; milder than it sounds.",
+    "Best for": "Day 9",
+    "In Itinerary?": "Yes — Kawazu/Shuzenji"
+   },
+   {
+    "#": "18",
+    "Item": "Wasabi croquette",
+    "Japanese": "わさびコロッケ",
+    "Where to find": "Kawazu wasabi fields and roadside stalls",
+    "Price (¥)": "250–400",
+    "Description": "Potato croquette with a wasabi centre.",
+    "Best for": "Day 9",
+    "In Itinerary?": "Yes — Kawazu"
+   },
+   {
+    "#": "19",
+    "Item": "Maguro skewers & karaage",
+    "Japanese": "まぐろ串・まぐろ唐揚げ",
+    "Where to find": "Urari Marche, Misaki",
+    "Price (¥)": "300–600",
+    "Description": "Grilled tuna skewers and fried tuna at the port market.",
+    "Best for": "Day 10",
+    "In Itinerary?": "Yes — Misaki"
+   },
+   {
+    "#": "20",
+    "Item": "Kujukuri hamaguri",
+    "Japanese": "はまぐり",
+    "Where to find": "Kujukuri coast restaurants and markets",
+    "Price (¥)": "Market price",
+    "Description": "Salt-grilled clams from the Kujukuri sands; sweet and briny.",
+    "Best for": "Day 10–11",
+    "In Itinerary?": "Yes — Kujukuri"
+   },
+   {
+    "#": "21",
+    "Item": "Boiled peanuts",
+    "Japanese": "ゆで落花生",
+    "Where to find": "Chiba roadside stations",
+    "Price (¥)": "300–500",
+    "Description": "Soft, salty boiled peanuts; Chiba grows most of Japan's peanuts.",
+    "Best for": "Day 10–11",
+    "In Itinerary?": "Yes — Boso"
+   },
+   {
+    "#": "22",
+    "Item": "Sardine (iwashi)",
+    "Japanese": "いわし",
+    "Where to find": "Boso coast restaurants and markets",
+    "Price (¥)": "400–900",
+    "Description": "Grilled or dried sardines, a Boso staple.",
+    "Best for": "Day 11",
+    "In Itinerary?": "Yes — Kamogawa/Sawara"
+   },
+   {
+    "#": "23",
+    "Item": "Namero",
+    "Japanese": "なめろう",
+    "Where to find": "Boso fishing towns",
+    "Price (¥)": "400–800",
+    "Description": "Chopped raw fish with miso, ginger and herbs — spread on rice or eat with sake.",
+    "Best for": "Day 11",
+    "In Itinerary?": "Yes — Boso"
+   },
+   {
+    "#": "24",
+    "Item": "Senbei",
+    "Japanese": "煎餅",
+    "Where to find": "Sawara and Narita shops",
+    "Price (¥)": "100–300",
+    "Description": "Grilled rice crackers, some brushed with soy and wrapped in seaweed.",
+    "Best for": "Day 12",
+    "In Itinerary?": "Yes — Sawara/Narita"
+   }
+  ]
+ },
+ "Drive & Park Guide": {
+  "title": "Drive & Park Guide",
+  "headers": [
+   "Topic",
+   "Detail",
+   "Rule / tip",
+   "Cost (¥)",
+   "Where / when it matters"
+  ],
+  "rows": [
+   {
+    "Topic": "International Driving Permit",
+    "Detail": "AA Singapore issues the 1949 Geneva-format IDP for Singapore licence holders",
+    "Rule / tip": "Japan recognises only the 1949-format paper IDP, carried with your original licence — not a digital or photocopied one",
+    "Cost (¥)": "AA fee (check aas.com.sg)",
+    "Where / when it matters": "Apply at AA 1–2 weeks before flying"
+   },
+   {
+    "Topic": "Car pick-up & drop-off",
+    "Detail": "Pick up at a Kichijoji branch on Day 6 morning; drop at Narita on Day 13",
+    "Rule / tip": "Book 2–3 months ahead (December is peak); ask for an automatic with ETC and confirm the one-way drop fee in writing",
+    "Cost (¥)": "¥9,000–14,000/day compact-SUV + one-way fee",
+    "Where / when it matters": "Days 6–13"
+   },
+   {
+    "Topic": "Child seats",
+    "Detail": "Compulsory for children under 6 — the younger child needs one",
+    "Rule / tip": "Reserve with the car: child seat ~¥1,650 per rental, junior seat ~¥1,100; stock is limited",
+    "Cost (¥)": "1,650 (child seat, per rental)",
+    "Where / when it matters": "At booking"
+   },
+   {
+    "Topic": "ETC card",
+    "Detail": "Rent the ETC card with the car",
+    "Rule / tip": "Some toll gates are ETC-only; without a card you cannot pay at those gates. Use the purple ETC lanes",
+    "Cost (¥)": "~550 per rental",
+    "Where / when it matters": "Every expressway day"
+   },
+   {
+    "Topic": "Toll budget",
+    "Detail": "Rough ETC total for the whole loop: ~¥9,000–12,000",
+    "Rule / tip": "Check each leg on the NEXCO toll search before driving; Tomei, Kan-etsu and Ken-O are all tolled",
+    "Cost (¥)": "~10,000 total",
+    "Where / when it matters": "Days 6–13"
+   },
+   {
+    "Topic": "Tokyo Bay Aqua-Line",
+    "Detail": "Kawasaki ↔ Kisarazu across the bay (9.6 km tunnel + bridge)",
+    "Rule / tip": "ETC ~¥2,320 (cash ~¥3,140); time-of-day weekend pricing changes from April 2027 — check before Day 10",
+    "Cost (¥)": "2,320 ETC",
+    "Where / when it matters": "Day 10: Miura → Kisarazu"
+   },
+   {
+    "Topic": "Parking in Tokyo",
+    "Detail": "No car during the 5 Tokyo nights — pick the car up after the city stay",
+    "Rule / tip": "Hotel parking runs ¥1,500–3,500/night and coin lots ¥400–600 per 30 min daytime; trains are cheaper and faster in town",
+    "Cost (¥)": "0 in Tokyo (trains ~¥400–800/day)",
+    "Where / when it matters": "Days 1–5"
+   },
+   {
+    "Topic": "Parking outside Tokyo",
+    "Detail": "Most rural stops are free or flat day rates",
+    "Rule / tip": "Kadowaki (Jogasaki) ¥500/day; Izu Fruit Park free; Shuzenji town lots ~¥500/day; Sawara tourist lot ~¥300–500; keep coins",
+    "Cost (¥)": "0–500",
+    "Where / when it matters": "Days 6–12"
+   },
+   {
+    "Topic": "Petrol",
+    "Detail": "Rental cars almost always run on regular (レギュラー)",
+    "Rule / tip": "Self-service: press レギュラー, pay at the machine or counter; return the car full with the receipt",
+    "Cost (¥)": "~¥175–185/L; ~700–850 km total",
+    "Where / when it matters": "Fill before Izu and before Narita"
+   },
+   {
+    "Topic": "Driving side & key rules",
+    "Detail": "Drive on the left — same as Singapore",
+    "Rule / tip": "Stop for pedestrians; no drink-driving (zero tolerance); phone use while driving is fined; all occupants wear seatbelts",
+    "Cost (¥)": "—",
+    "Where / when it matters": "Every day"
+   },
+   {
+    "Topic": "Winter tyres & snow",
+    "Detail": "Normal tyres are fine for Tokyo, Izu and Boso; Chichibu mountain roads can ice up",
+    "Rule / tip": "If snow or ice is forecast for Day 6–7, skip the Nagatoro/Chichibu mountain stretch; snow tyres must be booked with the car in advance",
+    "Cost (¥)": "—",
+    "Where / when it matters": "Days 6–7"
+   },
+   {
+    "Topic": "Sunset & short days",
+    "Detail": "Sunset ~16:27–16:30; dark by 17:00",
+    "Rule / tip": "Plan drives to finish before 16:30 and eat dinner early with the kids; attractions close at 16:00–16:30 in winter",
+    "Cost (¥)": "—",
+    "Where / when it matters": "Every day"
+   },
+   {
+    "Topic": "Weather & packing",
+    "Detail": "Tokyo Dec averages 12.9°C high / 4.2°C low; Izu coast milder, Chichibu colder",
+    "Rule / tip": "Layers, gloves and warm hats for the kids; Izu can be 3–4°C warmer; the coast is windy",
+    "Cost (¥)": "—",
+    "Where / when it matters": "Pack"
+   },
+   {
+    "Topic": "Expressway rest stops",
+    "Detail": "SA/PA rest areas are food stops in their own right",
+    "Rule / tip": "Umihotaru (Aqua-Line) for clam-yaki and sardines; Roadside Station Chichibu for miso potato; Hota Elementary School for a school-canteen lunch",
+    "Cost (¥)": "¥500–1,500 per stop",
+    "Where / when it matters": "Days 6–12"
+   },
+   {
+    "Topic": "Onsen etiquette",
+    "Detail": "Wash first, no swimwear, small towel kept out of the water",
+    "Rule / tip": "Kids are welcome in most baths; check tattoo policy at the hotel; bring a tenugui each",
+    "Cost (¥)": "—",
+    "Where / when it matters": "Shuzenji & Kujukuri"
+   },
+   {
+    "Topic": "Roadside station Hota Elementary School",
+    "Detail": "A closed school turned market, canteen and day bath",
+    "Rule / tip": "Day-visitor bath until 15:00; free parking; good rainy-weather backup with Nokogiri",
+    "Cost (¥)": "—",
+    "Where / when it matters": "Day 11 backup"
+   }
+  ]
+ },
+ "Money & Cards": {
+  "title": "Money & Cards",
+  "headers": [
+   "RANK",
+   "Card",
+   "Last 4",
+   "Bonus rate",
+   "Best for in Japan",
+   "Cap / limit",
+   "Notes / watch-outs"
+  ],
+  "rows": [
+   {
+    "RANK": "1",
+    "Card": "HSBC Revolution",
+    "Last 4": "—",
+    "Bonus rate": "4 mpd",
+    "Best for in Japan": "Tap-to-pay (contactless) and online — Japan is contactless-friendly",
+    "Cap / limit": "S$1,000/month bonus cap (check 2027 T&Cs)",
+    "Notes / watch-outs": "Earn blocks and exclusions change — confirm in the app before the trip"
+   },
+   {
+    "RANK": "2",
+    "Card": "UOB Preferred Platinum Visa",
+    "Last 4": "9356",
+    "Bonus rate": "4 mpd",
+    "Best for in Japan": "Mobile contactless (Apple Pay) and online",
+    "Cap / limit": "~S$1,080/month (S$600 online + S$600 contactless)",
+    "Notes / watch-outs": "Earns in S$5 blocks; top up Suica by card only if it codes as online"
+   },
+   {
+    "RANK": "3",
+    "Card": "UOB Lady's Solitaire",
+    "Last 4": "9851",
+    "Bonus rate": "4 mpd",
+    "Best for in Japan": "If Food or Transport is one of your chosen categories",
+    "Cap / limit": "S$1,500/month across your two categories",
+    "Notes / watch-outs": "Check the MCC picked up in the app after the first meal"
+   },
+   {
+    "RANK": "4",
+    "Card": "Citi Rewards Mastercard",
+    "Last 4": "0856",
+    "Bonus rate": "4 mpd",
+    "Best for in Japan": "Online and contactless spend",
+    "Cap / limit": "S$1,000/month",
+    "Notes / watch-outs": "Statement-date cap reset; check whether the JP merchant codes as retail"
+   },
+   {
+    "RANK": "5",
+    "Card": "UOB PRVI Miles",
+    "Last 4": "7136",
+    "Bonus rate": "2.4 mpd",
+    "Best for in Japan": "Foreign-currency spend, uncapped baseline",
+    "Cap / limit": "8,000 bonus miles/quarter if the promo is active",
+    "Notes / watch-outs": "Good fallback when the 4-mpd caps are full"
+   },
+   {
+    "RANK": "6",
+    "Card": "Citi PremierMiles",
+    "Last 4": "6721",
+    "Bonus rate": "2.2 mpd",
+    "Best for in Japan": "Everything overseas, uncapped",
+    "Cap / limit": "None",
+    "Notes / watch-outs": "No categories to chase — the default after the capped cards"
+   },
+   {
+    "RANK": "7",
+    "Card": "OCBC Rewards",
+    "Last 4": "1388",
+    "Bonus rate": "4 mpd",
+    "Best for in Japan": "Whitelisted MCCs only",
+    "Cap / limit": "S$1,110/month",
+    "Notes / watch-outs": "Random Japan merchants often will not trigger the bonus"
+   },
+   {
+    "RANK": "8",
+    "Card": "Cash & IC cards",
+    "Last 4": "—",
+    "Bonus rate": "—",
+    "Best for in Japan": "Small counters, ramen ticket machines, shrine shops, rural bus/train",
+    "Cap / limit": "—",
+    "Notes / watch-outs": "Carry ¥20,000–30,000 cash; 7-Eleven ATMs take foreign cards; buy IC cards at the airport"
+   },
+   {
+    "RANK": "9",
+    "Card": "Tax-free shopping",
+    "Last 4": "—",
+    "Bonus rate": "—",
+    "Best for in Japan": "Department stores and electronics",
+    "Cap / limit": "—",
+    "Notes / watch-outs": "Passport required; ¥5,000 minimum per shop; consumables are sealed"
+   }
+  ]
+ },
+ "Booking Checklist": {
+  "title": "Booking Checklist",
+  "headers": [
+   "#",
+   "Item",
+   "Where to book",
+   "When to book",
+   "Status",
+   "Cost estimate",
+   "Notes"
+  ],
+  "rows": [
+   {
+    "#": "1",
+    "Item": "Flights SIN→HND (Sun 5 Dec) and NRT→SIN (Fri 17 Dec), 4 pax",
+    "Where to book": "Singapore Airlines / Scoot / JAL",
+    "When to book": "By Jan–Feb 2027 (Dec school holidays sell out)",
+    "Status": "To book",
+    "Cost estimate": "S$2,800–4,200 (4 pax)",
+    "Notes": "Open-jaw: arrive Haneda, leave Narita — saves a drive back across Tokyo"
+   },
+   {
+    "#": "2",
+    "Item": "International Driving Permit (1949 Geneva)",
+    "Where to book": "AA Singapore (aas.com.sg)",
+    "When to book": "1–2 weeks before flying",
+    "Status": "To apply",
+    "Cost estimate": "AA fee",
+    "Notes": "Bring licence, passport, photo; valid 1 year"
+   },
+   {
+    "#": "3",
+    "Item": "Rental car 10–17 Dec: Kichijoji pick-up, Narita drop-off",
+    "Where to book": "Toyota Rent a Car / Nippon Rent-A-Car / Orix",
+    "When to book": "2–3 months ahead",
+    "Status": "To book",
+    "Cost estimate": "¥70,000–100,000 (incl. ETC + child seat + one-way fee)",
+    "Notes": "Automatic, ETC card, child seat for the under-6; check Narita drop fee"
+   },
+   {
+    "#": "4",
+    "Item": "Kichijoji hotel — 5 nights (5–10 Dec)",
+    "Where to book": "Kichijoji Tokyu REI / Kichijoji Excel Hotel Tokyu",
+    "When to book": "3–6 months ahead",
+    "Status": "To book",
+    "Cost estimate": "¥18,000–30,000/night family room",
+    "Notes": "Near the station; no car during the Tokyo stay"
+   },
+   {
+    "#": "5",
+    "Item": "Chichibu hotel — 1 night (10–11 Dec)",
+    "Where to book": "Hotel Route-Inn Grand Chichibu",
+    "When to book": "2–3 months ahead",
+    "Status": "To book",
+    "Cost estimate": "¥12,000–18,000 family",
+    "Notes": "Free parking (135 cars); onsen bath"
+   },
+   {
+    "#": "6",
+    "Item": "Shuzenji onsen — 3 nights (11–14 Dec)",
+    "Where to book": "Izu Marriott Hotel Shuzenji / Shuzenji Onsen Katsuragawa",
+    "When to book": "3–6 months ahead",
+    "Status": "To book",
+    "Cost estimate": "¥25,000–45,000/night half-board",
+    "Notes": "Free parking; book dinner + breakfast; kids' meals on request"
+   },
+   {
+    "#": "7",
+    "Item": "Kujukuri hotel — 1 night (14–15 Dec)",
+    "Where to book": "Kamenoi Hotel Kujukuri",
+    "When to book": "2–3 months ahead",
+    "Status": "To book",
+    "Cost estimate": "¥18,000–28,000 family half-board",
+    "Notes": "200 free parking spaces; kids' park; ocean-view onsen"
+   },
+   {
+    "#": "8",
+    "Item": "Sawara/Katori hotel — 1 night (15–16 Dec)",
+    "Where to book": "Hotel Route-Inn Katori Sawara Ekimae (or NIPPONIA Sawara)",
+    "When to book": "2–3 months ahead",
+    "Status": "To book",
+    "Cost estimate": "¥12,000–18,000 (NIPPONIA ¥40,000+)",
+    "Notes": "Free parking 67 cars; NIPPONIA is a machiya stay in the old town"
+   },
+   {
+    "#": "9",
+    "Item": "Narita hotel — 1 night (16–17 Dec)",
+    "Where to book": "Hotel Nikko Narita",
+    "When to book": "2–3 months ahead",
+    "Status": "To book",
+    "Cost estimate": "¥20,000–30,000 family",
+    "Notes": "Parking ¥500/24h; free shuttle to T1/T2 every 20–30 min"
+   },
+   {
+    "#": "10",
+    "Item": "Maguro Mart, Nakano (Day 2 dinner)",
+    "Where to book": "Phone / Tabelog",
+    "When to book": "1 month ahead",
+    "Status": "To reserve",
+    "Cost estimate": "¥4,000–6,000 pp",
+    "Notes": "Tiny room; book as soon as dates are firm"
+   },
+   {
+    "#": "11",
+    "Item": "Izu Fruit Park mikan picking (Day 7)",
+    "Where to book": "Official site / phone",
+    "When to book": "1–2 weeks ahead",
+    "Status": "To reserve",
+    "Cost estimate": "From ¥600 pp (plus 1 kg takeaway)",
+    "Notes": "Reception 9:00–15:00; arrive by 14:30"
+   },
+   {
+    "#": "12",
+    "Item": "Kamogawa Sea World (Day 11)",
+    "Where to book": "Official online tickets",
+    "When to book": "Check December closure calendar first",
+    "Status": "To book",
+    "Cost estimate": "Check official site",
+    "Notes": "Sea World closes a few weekdays in December for maintenance"
+   },
+   {
+    "#": "13",
+    "Item": "Shuzenji ryokan half-board (3 nights)",
+    "Where to book": "Hotel direct or Booking.com",
+    "When to book": "With the room",
+    "Status": "To book",
+    "Cost estimate": "Included in room rate",
+    "Notes": "Confirm the kids' dinner and a private bath if wanted"
+   },
+   {
+    "#": "14",
+    "Item": "Sawara canal boat (Day 12)",
+    "Where to book": "On the day at the dock",
+    "When to book": "Day 12, 10:00",
+    "Status": "Walk-in",
+    "Cost estimate": "¥1,300 adult / ¥700 primary child",
+    "Notes": "Dec–Feb boats 10:00–15:00 only"
+   },
+   {
+    "#": "15",
+    "Item": "Suica/Pasmo IC cards (2 adults + 2 kids)",
+    "Where to book": "Airport station machines / service counter",
+    "When to book": "Day 1 at the airport",
+    "Status": "Buy on arrival",
+    "Cost estimate": "¥2,000 deposit + top-up",
+    "Notes": "Child IC card needs passport — kids pay half fare"
+   },
+   {
+    "#": "16",
+    "Item": "eSIM or pocket Wi-Fi",
+    "Where to book": "Airalo / eSIM provider or airport rental",
+    "When to book": "2 weeks ahead",
+    "Status": "To buy",
+    "Cost estimate": "S$20–40",
+    "Notes": "Google Maps is the navigation — the rental car's Navi may be Japanese-only"
+   },
+   {
+    "#": "17",
+    "Item": "Travel insurance incl. car excess cover",
+    "Where to book": "Insurer",
+    "When to book": "2 weeks ahead",
+    "Status": "To buy",
+    "Cost estimate": "~S$150–250 (4 pax)",
+    "Notes": "Check the rental insurance excess and whether an IDP is a condition"
+   }
+  ]
+ }
+}
