@@ -724,6 +724,567 @@
    "note": "Indoor backup for a wet Tokyo day.",
    "lat": 35.69376,
    "lng": 139.70363
+  },
+  {
+   "name": "ALT: Tombo",
+   "en": "Tombo",
+   "jp": "とんぼ",
+   "addr": "4-16-12 Kichijoji Minamicho, Musashino, Tokyo",
+   "day": "1",
+   "altReason": "TRY shoyu-ramen prize winner — Tabelog's top ramen in Kichijoji",
+   "must": "Shoyu soba, tsukemen",
+   "hours": "Check hours; closed Fri",
+   "note": "13 min walk from the south exit."
+  },
+  {
+   "name": "ALT: Mamezo",
+   "en": "Mamezo",
+   "jp": "まめ蔵",
+   "addr": "2-18-15 Kichijoji Honcho, Musashino, Tokyo",
+   "day": "1",
+   "altReason": "Kichijoji curry since 1978, one of the town's classic curry shops",
+   "must": "Chicken curry",
+   "hours": "11:00-21:00 (LO 20:30), open daily",
+   "note": "24 seats; 6 min north exit."
+  },
+  {
+   "name": "ALT: Chai Break",
+   "en": "Chai Break",
+   "jp": "チャイブレイク",
+   "addr": "1-3-2 Gotenyama, Musashino, Tokyo",
+   "day": "1",
+   "altReason": "Chai and Indian snacks by Inokashira Park",
+   "must": "Spiced chai, samosa",
+   "hours": "9:00-19:00 (weekends from 8:00), closed Tue",
+   "note": "Child-friendly; near the park."
+  },
+  {
+   "name": "ALT: Dans Dix ans",
+   "en": "Dans Dix ans",
+   "jp": "ダンディゾン",
+   "addr": "Kichijoji Honcho, Musashino, Tokyo",
+   "day": "1",
+   "altReason": "Tabelog Bread Tokyo top-100 bakery in a basement near the station",
+   "must": "BE20 loaf, anpan",
+   "hours": "Check hours; sells out by afternoon",
+   "note": "Queue, tell staff what you want."
+  },
+  {
+   "name": "ALT: Ozasa",
+   "en": "Ozasa",
+   "jp": "小ざさ",
+   "addr": "Sun Road, Kichijoji Honcho, Musashino, Tokyo",
+   "day": "1",
+   "altReason": "Wagashi shop since 1951 selling only monaka and yōkan",
+   "must": "Monaka ¥67 each",
+   "hours": "Check hours; yōkan sells out early",
+   "note": "In Sun Road arcade."
+  },
+  {
+   "name": "ALT: Kuguruso",
+   "en": "COFFEE HALL Kuguruso",
+   "jp": "COFFEE HALL くぐつ草",
+   "addr": "Kichijoji Honcho, Musashino, Tokyo",
+   "day": "1",
+   "altReason": "Old-school coffee hall for curry lunch and siphon coffee",
+   "must": "Curry lunch",
+   "hours": "Check hours",
+   "note": "Basement room; no reservations."
+  },
+  {
+   "name": "ALT: Minmin",
+   "en": "Minmin",
+   "jp": "ミンミン",
+   "addr": "Kichijoji Station, Musashino, Tokyo",
+   "day": "1",
+   "altReason": "Dumpling and ramen shop 1 min from the station — quick fix with kids",
+   "must": "Gyoza, ramen",
+   "hours": "Check hours",
+   "note": "Very central; busy at meal times."
+  },
+  {
+   "name": "ALT: Un'yo",
+   "en": "Chinese Ryori Un'yo",
+   "jp": "中國菜 雲蓉",
+   "addr": "Kichijoji, Musashino, Tokyo",
+   "day": "1",
+   "altReason": "No.2 on Tabelog's Kichijoji lunch ranking",
+   "must": "Chinese lunch plates",
+   "hours": "Check hours",
+   "note": "Small; go early."
+  },
+  {
+   "name": "ALT: Sakita",
+   "en": "Sakita",
+   "jp": "さき田",
+   "addr": "Mitaka, Tokyo",
+   "day": "1",
+   "altReason": "Kyubey-trained sushi counter, No.3 on Tabelog's Kichijoji popular ranking",
+   "must": "Omakase sushi",
+   "hours": "Reservation only",
+   "note": "Adults' dinner; book well ahead."
+  },
+  {
+   "name": "ALT: Zenpukuji Park",
+   "en": "Zenpukuji Park",
+   "jp": "善福寺公園",
+   "addr": "Zenpukujiminamicho, Suginami, Tokyo",
+   "day": "1",
+   "altReason": "Quiet pond park with swan boats — the local backup when Inokashira is packed",
+   "must": "Pond loop, boats",
+   "hours": "24h",
+   "note": "20 min walk from Kichijoji."
+  },
+  {
+   "name": "ALT: Tama Zoological Park",
+   "en": "Tama Zoological Park",
+   "jp": "多摩動物公園",
+   "addr": "7-1-1 Hodokubo, Hino, Tokyo",
+   "day": "5",
+   "altReason": "Big hilltop zoo with lions, koalas and a mono-rail station — upgrade on Inokashira Zoo",
+   "must": "Lion bus view, insect house",
+   "hours": "9:30-17:00, closed Wed",
+   "note": "Train to Tama-Dobutsu-koen, 30 min from Kichijoji."
+  },
+  {
+   "name": "ALT: Kitchen Nankai",
+   "en": "Kitchen Nankai (Koenji)",
+   "jp": "キッチン 南海 高円寺店",
+   "addr": "Koenji, Suginami, Tokyo",
+   "day": "2",
+   "altReason": "Koenji's classic diner — 4,400+ Tabelog reviews",
+   "must": "Croquette, curry, cutlet set",
+   "hours": "Check hours",
+   "note": "Counter seats; fast and cheap."
+  },
+  {
+   "name": "ALT: Agemonya",
+   "en": "Agemonya",
+   "jp": "あげもんや",
+   "addr": "4-29-9 Koenji Minami, Suginami, Tokyo",
+   "day": "2",
+   "altReason": "Tabelog Teishoku Hyakumeiten; fried-food specialist",
+   "must": "Katsudon, fried chicken set",
+   "hours": "Lunch from 11:30; check hours",
+   "note": "2 min from Koenji south exit, B1."
+  },
+  {
+   "name": "ALT: Shichimencho",
+   "en": "Shichimencho",
+   "jp": "中華料理 七面鳥",
+   "addr": "Koenji, Suginami, Tokyo",
+   "day": "2",
+   "altReason": "No.1 on Tabelog's Koenji lunch ranking",
+   "must": "Chinese plates, gyoza",
+   "hours": "Check hours",
+   "note": "Lunch queue."
+  },
+  {
+   "name": "ALT: Asagaya shotengai",
+   "en": "Asagaya Shopping Street",
+   "jp": "阿佐ヶ谷パール商店街",
+   "addr": "Asagaya, Suginami, Tokyo",
+   "day": "2",
+   "altReason": "Next-stop neighbourhood arcade if Koenji feels too busy",
+   "must": "Pearl Centre arcade, coffee",
+   "hours": "Shops ~10:00-20:00",
+   "note": "1 stop from Koenji on the Chuo Line."
+  },
+  {
+   "name": "ALT: Menya Hashimoto",
+   "en": "Menya Hashimoto",
+   "jp": "麺屋 はし本",
+   "addr": "Nakano, Tokyo",
+   "day": "2",
+   "altReason": "No.1 on Tabelog's Nakano popular ranking",
+   "must": "Ramen, tsukemen",
+   "hours": "Check hours",
+   "note": "Queue at lunch."
+  },
+  {
+   "name": "ALT: Daily Chico",
+   "en": "Daily Chico",
+   "jp": "デイリーチコ",
+   "addr": "Nakano Broadway B1F, 5-52-15 Nakano, Tokyo",
+   "day": "2",
+   "altReason": "Famous 8-tier soft serve in Nakano Broadway's basement — share one cup",
+   "must": "Giant soft serve",
+   "hours": "10:00-20:30",
+   "note": "Kid highlight; cold hands."
+  },
+  {
+   "name": "ALT: Fukuro Chashu",
+   "en": "Fukuro Chashu",
+   "jp": "福籠叉焼",
+   "addr": "Nakano, Tokyo",
+   "day": "2",
+   "altReason": "Popular char-siu bowl on Tabelog's Nakano lunch ranking",
+   "must": "Char siu bowl",
+   "hours": "Check hours",
+   "note": "Quick lunch before Broadway."
+  },
+  {
+   "name": "ALT: KALPASI",
+   "en": "Curry Spice Gelateria KALPASI",
+   "jp": "カリースパイスジェラテリア カルパシ",
+   "addr": "Shimokitazawa, Setagaya, Tokyo",
+   "day": "4",
+   "altReason": "Tabelog Curry Tokyo Hyakumeiten 2024-2026; No.1 Shimokitazawa curry",
+   "must": "Spice curry plate + gelato",
+   "hours": "Lunch from 11:30; check hours",
+   "note": "105 m from the station; queue."
+  },
+  {
+   "name": "ALT: Kyu Yamutei",
+   "en": "Kyu Yamutei Shimokita-so",
+   "jp": "旧ヤム邸 シモキタ荘",
+   "addr": "Shimokitazawa, Setagaya, Tokyo",
+   "day": "4",
+   "altReason": "Curry Hyakumeiten regular; aigake two-curry plates",
+   "must": "Aigake curry",
+   "hours": "Check hours",
+   "note": "Ticket at the door."
+  },
+  {
+   "name": "ALT: Hachigatsu",
+   "en": "Curry no Mise Hachigatsu",
+   "jp": "カレーの店 八月",
+   "addr": "Shimokitazawa, Setagaya, Tokyo",
+   "day": "4",
+   "altReason": "Shimokitazawa curry institution, No.4 local ranking",
+   "must": "Keema curry",
+   "hours": "Check hours",
+   "note": "228 m from the station."
+  },
+  {
+   "name": "ALT: il tram",
+   "en": "il tram",
+   "jp": "イルトラム",
+   "addr": "Kiyosumi, Koto, Tokyo",
+   "day": "3",
+   "altReason": "Neighbourhood Italian lunch between Kiyosumi and Monzen-nakacho",
+   "must": "Lunch course",
+   "hours": "Check hours",
+   "note": "1-2 diners sit at the counter."
+  },
+  {
+   "name": "ALT: Fujimaru Brewery",
+   "en": "Fujimaru Brewery",
+   "jp": "清澄白河 フジマル醸造所",
+   "addr": "Kiyosumi, Koto, Tokyo",
+   "day": "3",
+   "altReason": "Urban winery and restaurant in Kiyosumi-Shirakawa",
+   "must": "Winery lunch",
+   "hours": "Closed Mon",
+   "note": "Book for weekends."
+  },
+  {
+   "name": "ALT: Togoshi Ginza",
+   "en": "Togoshi Ginza Shopping Street",
+   "jp": "戸越銀座商店街",
+   "addr": "Togoshi, Shinagawa, Tokyo",
+   "day": "3",
+   "altReason": "Tokyo's longest shotengai — the swap if Sunamachi shops are shutting",
+   "must": "Oden at Goto Kamaboko, croquettes",
+   "hours": "Shops ~10:00-20:00",
+   "note": "On the Toei Asakusa Line."
+  },
+  {
+   "name": "ALT: Sarue Onshi Park",
+   "en": "Sarue Onshi Park",
+   "jp": "猿江恩賜公園",
+   "addr": "Sarue, Koto, Tokyo",
+   "day": "3",
+   "altReason": "Big former-garden park with playground — Kiyosumi swap for restless kids",
+   "must": "Playground, pond",
+   "hours": "24h",
+   "note": "15 min walk from Kiyosumi-Shirakawa."
+  },
+  {
+   "name": "ALT: Izuei Honten",
+   "en": "Unagi Kappo Izuei Honten",
+   "jp": "鰻割烹 伊豆栄 本店",
+   "addr": "Ueno, Taito, Tokyo",
+   "day": "4",
+   "altReason": "Edo-period unagi house by Shinobazu Pond — east-Tokyo unagi alternative",
+   "must": "Unaju, umaki",
+   "hours": "Check hours",
+   "note": "Reservations possible; near Keisei-Ueno."
+  },
+  {
+   "name": "ALT: Kayaba Bakery",
+   "en": "Kayaba Bakery",
+   "jp": "カヤバベーカリー",
+   "addr": "Yanaka, Taito, Tokyo",
+   "day": "4",
+   "altReason": "Tiny Yanaka bakery; bread for the walk",
+   "must": "Shokupan, curry pan",
+   "hours": "Mornings; closes when sold out",
+   "note": "Cash."
+  },
+  {
+   "name": "ALT: Museum of Yebisu Beer",
+   "en": "Museum of Yebisu Beer",
+   "jp": "ヱビスビール記念館",
+   "addr": "Ebisu Garden Place, Shibuya, Tokyo",
+   "day": "5",
+   "altReason": "Indoor beer museum and tasting at Ebisu Garden Place — warm-up if the lights are rained off",
+   "must": "Tasting flight",
+   "hours": "10:00-18:00, closed Mon",
+   "note": "Kids allowed in the museum, not the tasting."
+  },
+  {
+   "name": "ALT: Ichinoya",
+   "en": "Ichinoya",
+   "jp": "いちのや",
+   "addr": "Matsuecho, Kawagoe, Saitama",
+   "day": "6",
+   "altReason": "Large historic unagi house, several dining rooms, good for a family",
+   "must": "Unaju",
+   "hours": "11:00-15:00, 16:30-20:30 (check)",
+   "note": "8 min from Hon-Kawagoe; online booking."
+  },
+  {
+   "name": "ALT: Kawagoe Hikawa Shrine",
+   "en": "Kawagoe Hikawa Shrine",
+   "jp": "川越氷川神社",
+   "addr": "2-11-3 Miyashitacho, Kawagoe, Saitama",
+   "day": "6",
+   "altReason": "Shrine famous for the wooden fish omikuji — the kids' swap if Kita-in is full",
+   "must": "Fish omikuji, torii lane",
+   "hours": "Grounds 24h",
+   "note": "10 min walk from Kurazukuri street."
+  },
+  {
+   "name": "ALT: Yamaju",
+   "en": "Yamaju",
+   "jp": "元祖 秩父肉汁そば 山寿",
+   "addr": "14-11 Kumakicho, Chichibu, Saitama",
+   "day": "7",
+   "altReason": "Home of Chichibu's nikujiru soba (pork-dipping noodles)",
+   "must": "Nikujiru soba",
+   "hours": "10:30-16:00 (check)",
+   "note": "Near Chichibu Station."
+  },
+  {
+   "name": "ALT: Irifune",
+   "en": "Sobadokoro Irifune",
+   "jp": "そば処 入船",
+   "addr": "11-5 Banbamachi, Chichibu, Saitama",
+   "day": "7",
+   "altReason": "Old-house soba near Chichibu Shrine known for walnut dipping sauce",
+   "must": "Kurumi-tsuyu soba",
+   "hours": "Lunch + evening; check",
+   "note": "371 m from the shrine."
+  },
+  {
+   "name": "ALT: Musashiya",
+   "en": "Teuchi Soba Musashiya",
+   "jp": "手打そば 武蔵屋",
+   "addr": "Chichibu, Saitama",
+   "day": "7",
+   "altReason": "Local soba favourite if Honke Hara is closed or full",
+   "must": "Soba",
+   "hours": "Check hours",
+   "note": "Check the day's opening before driving."
+  },
+  {
+   "name": "ALT: Roadside Station Chichibu",
+   "en": "Roadside Station Chichibu",
+   "jp": "道の駅ちちぶ",
+   "addr": "Chichibu, Saitama",
+   "day": "7",
+   "altReason": "Farm shop and food stalls — miso potato, waraji-katsu, local sake without a queue",
+   "must": "Miso potato, waraji-katsu",
+   "hours": "9:00-18:00 (check)",
+   "note": "Free parking; good rain stop."
+  },
+  {
+   "name": "ALT: Gomiya",
+   "en": "Aji no Mise Gomiya",
+   "jp": "味の店 五味屋",
+   "addr": "Shuzenji, Izu, Shizuoka",
+   "day": "9",
+   "altReason": "Shuzenji seafood and wasabi-don local favourite",
+   "must": "Wasabi-don, kinmedai",
+   "hours": "11:30-14:00, 18:00-21:30; closed 3rd Wed",
+   "note": "Lunch or dinner in town."
+  },
+  {
+   "name": "ALT: Tokujosoba Oto",
+   "en": "Tokujosoba Oto",
+   "jp": "独鈷そば大戸",
+   "addr": "Shuzenji, Izu, Shizuoka",
+   "day": "9",
+   "altReason": "Soba on the stone steps beside Shuzenji Temple",
+   "must": "Tokujo soba",
+   "hours": "Lunch till sold out",
+   "note": "Pairs with the temple visit."
+  },
+  {
+   "name": "ALT: Bokunenjin",
+   "en": "Bokunenjin",
+   "jp": "朴念仁",
+   "addr": "Shuzenji, Izu, Shizuoka",
+   "day": "9",
+   "altReason": "Quiet Shuzenji soba shop from the local top ranking",
+   "must": "Soba set",
+   "hours": "Check hours",
+   "note": "Backup when Nanaban's queue is long."
+  },
+  {
+   "name": "ALT: Joren Falls",
+   "en": "Joren Falls",
+   "jp": "浄蓮の滝",
+   "addr": "Yugashima, Izu, Shizuoka",
+   "day": "9",
+   "altReason": "Big roadside waterfall and wasabi country on the Izu east route — swap for Kawazu if it rains",
+   "must": "Falls view, wasabi soft serve",
+   "hours": "24h; shops daytime",
+   "note": "25 min north of Shuzenji."
+  },
+  {
+   "name": "ALT: Izu Animal Kingdom",
+   "en": "Izu Animal Kingdom",
+   "jp": "伊豆アニマルキングダム",
+   "addr": "Higashiizu, Kamo, Shizuoka",
+   "day": "8",
+   "altReason": "Safari-style animal park — swap if the capybara zoo is rammed",
+   "must": "Safari bus, lion feeding",
+   "hours": "Check hours; closed some Wed",
+   "note": "25 min south of Shuzenji."
+  },
+  {
+   "name": "ALT: Marugen",
+   "en": "Rakumiya Marugen",
+   "jp": "楽味家まるげん",
+   "addr": "1-16-6 Yugawa, Ito, Shizuoka",
+   "day": "8",
+   "altReason": "Ito Station seafood izakaya with 840 Tabelog reviews",
+   "must": "Sashimi, namero",
+   "hours": "Check hours",
+   "note": "No reservations — go at opening."
+  },
+  {
+   "name": "ALT: Gyorakutei",
+   "en": "Gyorakutei",
+   "jp": "魚楽亭",
+   "addr": "Ito, Shizuoka",
+   "day": "8",
+   "altReason": "No.1 seafood lunch on Tabelog's Ito ranking",
+   "must": "Sashimi teishoku",
+   "hours": "Lunch only; closes when fish runs out",
+   "note": "Arrive at opening."
+  },
+  {
+   "name": "ALT: Uoiso",
+   "en": "Uoiso",
+   "jp": "魚磯",
+   "addr": "Ito, Shizuoka",
+   "day": "8",
+   "altReason": "Local seafood restaurant on Ito dining lists",
+   "must": "Sashimi, cooked fish sets",
+   "hours": "Check hours",
+   "note": "Backup if Marugen is full."
+  },
+  {
+   "name": "ALT: Kurobatei",
+   "en": "Kurobatei",
+   "jp": "くろば亭",
+   "addr": "1-9-11 Misaki, Miura, Kanagawa",
+   "day": "10",
+   "altReason": "Misaki's best-known tuna specialist — 1,095 reviews, rare cuts",
+   "must": "Sashimi platter, maguro kama, rare cuts",
+   "hours": "Check hours; closed Wed",
+   "note": "Queue at lunch."
+  },
+  {
+   "name": "ALT: Uoichiba Shokudo",
+   "en": "Uoichiba Shokudo",
+   "jp": "魚市場食堂",
+   "addr": "Misaki, Miura, Kanagawa",
+   "day": "10",
+   "altReason": "Market canteen for tuna and local fish rice bowls",
+   "must": "Kaisendon, maguro zuke-don",
+   "hours": "Check hours",
+   "note": "Inside the Misaki market area."
+  },
+  {
+   "name": "ALT: Shirahama Beach & Nojimazaki",
+   "en": "Shirahama Beach & Nojimazaki Lighthouse",
+   "jp": "白浜海岸・野島崎灯台",
+   "addr": "Shirahama, Minamiboso, Chiba",
+   "day": "10",
+   "altReason": "Long beach and Japan's oldest lighthouse — Boso coast swap if Kujukuri is wind-blown",
+   "must": "Lighthouse, beach walk",
+   "hours": "Lighthouse daytime",
+   "note": "45 min south of Kujukuri."
+  },
+  {
+   "name": "ALT: Hamachaya Mukoujima",
+   "en": "Hamachaya Mukoujima",
+   "jp": "浜茶屋 向島",
+   "addr": "Kujukuri, Sanbu, Chiba",
+   "day": "10",
+   "altReason": "Said to be the originator of grilled hamaguri on Kujukuri beach",
+   "must": "Grilled clams, iwashi",
+   "hours": "Seasonal; check before driving",
+   "note": "On the beach."
+  },
+  {
+   "name": "ALT: Hamachaya Kyouei",
+   "en": "Hamachaya Kyouei",
+   "jp": "浜茶屋 協栄",
+   "addr": "Shirako, Kujukuri, Chiba",
+   "day": "10",
+   "altReason": "Seaside hamaguri and net-grilled seafood",
+   "must": "Grilled clams, seafood nets",
+   "hours": "Seasonal; book weekends",
+   "note": "Shirako coast."
+  },
+  {
+   "name": "ALT: Kujukuri Mochizuki",
+   "en": "Kominka Shokudo Mochizuki",
+   "jp": "古民家食堂 もちづき",
+   "addr": "Kujukuri, Sanbu, Chiba",
+   "day": "10",
+   "altReason": "Old-house diner grilling clams at the table on a shichirin",
+   "must": "Yaki-hamaguri, dried fish",
+   "hours": "Check hours",
+   "note": "Good rainy-day sit-down."
+  },
+  {
+   "name": "ALT: Katoriya Honten",
+   "en": "Katoriya Honten",
+   "jp": "香取屋本店",
+   "addr": "525 Sawara-i, Katori, Chiba",
+   "day": "12",
+   "altReason": "Sawara shop known for sasa-maki unagi (eel wrapped in bamboo leaf)",
+   "must": "Sasa-maki unagi",
+   "hours": "11:00-14:00 (check)",
+   "note": "Third Sawara unagi option."
+  },
+  {
+   "name": "ALT: Surugaya",
+   "en": "Surugaya",
+   "jp": "駿河屋",
+   "addr": "Naritasan Omotesando, Narita, Chiba",
+   "day": "12",
+   "altReason": "Narita unagi house named alongside Kawatoyo",
+   "must": "Unaju",
+   "hours": "Check hours",
+   "note": "Temple approach; queue at midday."
+  },
+  {
+   "name": "ALT: Kikuya",
+   "en": "Kikuya",
+   "jp": "菊屋",
+   "addr": "Narita, Chiba",
+   "day": "12",
+   "altReason": "Long-standing unagi house 200 m from the temple gate",
+   "must": "Unaju",
+   "hours": "Check hours",
+   "note": "Opens earlier than Kawatoyo."
   }
  ],
  "days": {
@@ -857,6 +1418,651 @@
    ]
   }
  },
+ "altRules": [
+  {
+   "k": [
+    "inokashira"
+   ],
+   "a": [
+    "Tama Zoological Park",
+    "Zenpukuji Park",
+    "Inokashira Park Zoo"
+   ]
+  },
+  {
+   "k": [
+    "harmonica yokocho"
+   ],
+   "a": [
+    "Iseya Sohonten",
+    "Little Spice",
+    "Koenji",
+    "Kitchen Nankai"
+   ]
+  },
+  {
+   "k": [
+    "iseya sohonten"
+   ],
+   "a": [
+    "Tombo",
+    "Mamezo",
+    "Little Spice",
+    "Koenji"
+   ]
+  },
+  {
+   "k": [
+    "koenji"
+   ],
+   "a": [
+    "Kitchen Nankai",
+    "Agemonya",
+    "Shichimencho",
+    "Asagaya shotengai"
+   ]
+  },
+  {
+   "k": [
+    "nakasu yatai",
+    "nagahama ramen"
+   ],
+   "a": [
+    "Kitchen Nankai",
+    "Menya Hashimoto",
+    "Tombo",
+    "Mamezo"
+   ]
+  },
+  {
+   "k": [
+    "nakano broadway"
+   ],
+   "a": [
+    "Daily Chico",
+    "Menya Hashimoto",
+    "Fukuro Chashu",
+    "Asagaya shotengai"
+   ]
+  },
+  {
+   "k": [
+    "maguro mart"
+   ],
+   "a": [
+    "Saigyo no Bansan",
+    "Fukuro Chashu",
+    "Gyokai Nonobu",
+    "Kadouchi Kappo Sanzai"
+   ]
+  },
+  {
+   "k": [
+    "kiyosumi gardens"
+   ],
+   "a": [
+    "Sarue Onshi Park",
+    "Togoshi Ginza",
+    "il tram",
+    "Fujimaru Brewery"
+   ]
+  },
+  {
+   "k": [
+    "blue bottle"
+   ],
+   "a": [
+    "ARiSE Coffee Roasters",
+    "iki ESPRESSO",
+    "il tram"
+   ]
+  },
+  {
+   "k": [
+    "fukagawa edo museum",
+    "fukagawa kamasho"
+   ],
+   "a": [
+    "Monzen-nakacho",
+    "il tram",
+    "Fujimaru Brewery",
+    "Togoshi Ginza"
+   ]
+  },
+  {
+   "k": [
+    "monzen-nakacho"
+   ],
+   "a": [
+    "Fukagawa Edo Museum",
+    "Togoshi Ginza",
+    "Sunamachi Ginza",
+    "il tram"
+   ]
+  },
+  {
+   "k": [
+    "sunamachi ginza",
+    "masuei kamaboko"
+   ],
+   "a": [
+    "Togoshi Ginza",
+    "Goto Kamaboko",
+    "Monzen-nakacho",
+    "Sarue Onshi Park"
+   ]
+  },
+  {
+   "k": [
+    "yanaka ginza",
+    "yanaka"
+   ],
+   "a": [
+    "Kayaba Bakery",
+    "Nezu Shrine",
+    "Izuei Honten",
+    "Togoshi Ginza"
+   ]
+  },
+  {
+   "k": [
+    "nezu shrine"
+   ],
+   "a": [
+    "Yanaka Ginza",
+    "Kayaba Bakery",
+    "Izuei Honten"
+   ]
+  },
+  {
+   "k": [
+    "shimokitazawa"
+   ],
+   "a": [
+    "KALPASI",
+    "Kyu Yamutei",
+    "Hachigatsu",
+    "Koenji"
+   ]
+  },
+  {
+   "k": [
+    "magic spice"
+   ],
+   "a": [
+    "KALPASI",
+    "Kyu Yamutei",
+    "Hachigatsu",
+    "Rojiura Curry SAMURAI"
+   ]
+  },
+  {
+   "k": [
+    "edo-tokyo open air",
+    "edo-tokyo tatemonoen"
+   ],
+   "a": [
+    "Tama Zoological Park",
+    "Tokyo Toy Museum",
+    "Inokashira Park Zoo",
+    "Zenpukuji Park"
+   ]
+  },
+  {
+   "k": [
+    "lunch & cake",
+    "little spice",
+    "a tes souhaits"
+   ],
+   "a": [
+    "Mamezo",
+    "Chai Break",
+    "Tombo",
+    "Ozasa",
+    "Coffee Zingaro",
+    "Dans Dix ans"
+   ]
+  },
+  {
+   "k": [
+    "ebisu garden place"
+   ],
+   "a": [
+    "Museum of Yebisu Beer",
+    "Ebisu Yokocho",
+    "Coffee Zingaro"
+   ]
+  },
+  {
+   "k": [
+    "ebisu yokocho"
+   ],
+   "a": [
+    "Museum of Yebisu Beer",
+    "Kadouchi Kappo Sanzai",
+    "Ebisu Garden Place",
+    "Little Spice"
+   ]
+  },
+  {
+   "k": [
+    "kawagoe",
+    "kashiya yokocho",
+    "kita-in",
+    "chichibu shrine"
+   ],
+   "a": [
+    "Kawagoe Hikawa Shrine",
+    "Ichinoya",
+    "Kohinata",
+    "Chichibu Shrine",
+    "Chichibu Nishiki Sake-zukuri no Mori"
+   ]
+  },
+  {
+   "k": [
+    "ogakiku"
+   ],
+   "a": [
+    "Ichinoya",
+    "Kohinata",
+    "Kawagoe Hikawa Shrine"
+   ]
+  },
+  {
+   "k": [
+    "chichibu morning",
+    "chichibu shrine & check in"
+   ],
+   "a": [
+    "Chichibu Nishiki Sake-zukuri no Mori",
+    "Irifune",
+    "Roadside Station Chichibu",
+    "Kawagoe Hikawa Shrine"
+   ]
+  },
+  {
+   "k": [
+    "chichibu nishiki"
+   ],
+   "a": [
+    "Chichibu Shrine",
+    "Roadside Station Chichibu",
+    "Irifune",
+    "Yamaju"
+   ]
+  },
+  {
+   "k": [
+    "honke hara"
+   ],
+   "a": [
+    "Yamaju",
+    "Irifune",
+    "Musashiya",
+    "Arakawatei",
+    "Roadside Station Chichibu"
+   ]
+  },
+  {
+   "k": [
+    "izu fruit park",
+    "mikan picking"
+   ],
+   "a": [
+    "Izu Shaboten Zoo",
+    "Joren Falls",
+    "Roadside Station Chichibu",
+    "Izu Animal Kingdom"
+   ]
+  },
+  {
+   "k": [
+    "check in — shuzenji",
+    "shuzenji onsen"
+   ],
+   "a": [
+    "Shuzenji Temple",
+    "Tokujosoba Oto",
+    "Gomiya",
+    "Bokunenjin"
+   ]
+  },
+  {
+   "k": [
+    "izu shaboten"
+   ],
+   "a": [
+    "Izu Animal Kingdom",
+    "Joren Falls",
+    "Kawazu Seven Waterfalls",
+    "Jogasaki Coast & Kadowaki"
+   ]
+  },
+  {
+   "k": [
+    "honke maguroya",
+    "izukogen"
+   ],
+   "a": [
+    "Marugen",
+    "Gyorakutei",
+    "Uoiso",
+    "Marutaka Seafood"
+   ]
+  },
+  {
+   "k": [
+    "jogasaki"
+   ],
+   "a": [
+    "Joren Falls",
+    "Izu Animal Kingdom",
+    "Bora Naya",
+    "Marugen"
+   ]
+  },
+  {
+   "k": [
+    "takamaru"
+   ],
+   "a": [
+    "Marugen",
+    "Gyorakutei",
+    "Uoiso",
+    "Bora Naya"
+   ]
+  },
+  {
+   "k": [
+    "kawazu seven",
+    "kawazu falls"
+   ],
+   "a": [
+    "Joren Falls",
+    "Izu Animal Kingdom",
+    "Kawazu Seven Waterfalls",
+    "Shuzenji Temple"
+   ]
+  },
+  {
+   "k": [
+    "wasabi-dana"
+   ],
+   "a": [
+    "Kawazu Seven Waterfalls",
+    "Gomiya",
+    "Tokujosoba Oto",
+    "Joren Falls"
+   ]
+  },
+  {
+   "k": [
+    "zenpuutei",
+    "nanaban"
+   ],
+   "a": [
+    "Tokujosoba Oto",
+    "Bokunenjin",
+    "Gomiya",
+    "Soba and Fish Hiroshige",
+    "Yamaju"
+   ]
+  },
+  {
+   "k": [
+    "shuzenji temple",
+    "tokko-no-yu"
+   ],
+   "a": [
+    "Gomiya",
+    "Tokujosoba Oto",
+    "Bokunenjin",
+    "Joren Falls"
+   ]
+  },
+  {
+   "k": [
+    "dinner at the ryokan",
+    "ryokan"
+   ],
+   "a": [
+    "Gomiya",
+    "Tokujosoba Oto",
+    "Soba and Fish Hiroshige",
+    "Bokunenjin"
+   ]
+  },
+  {
+   "k": [
+    "shichibeimaru"
+   ],
+   "a": [
+    "Kurobatei",
+    "Uoichiba Shokudo",
+    "Watatsumi",
+    "Urari Marche"
+   ]
+  },
+  {
+   "k": [
+    "urari marche",
+    "misaki port"
+   ],
+   "a": [
+    "Jogashima Island",
+    "Kurobatei",
+    "Uoichiba Shokudo",
+    "Kujukuri Beach"
+   ]
+  },
+  {
+   "k": [
+    "jogashima"
+   ],
+   "a": [
+    "Urari Marche",
+    "Jogasaki Coast & Kadowaki",
+    "Kujukuri Beach",
+    "Shirahama Beach & Nojimazaki"
+   ]
+  },
+  {
+   "k": [
+    "kujukuri beach",
+    "kamenoi"
+   ],
+   "a": [
+    "Shirahama Beach & Nojimazaki",
+    "Hamachaya Mukoujima",
+    "Hamachaya Kyouei",
+    "Kujukuri Mochizuki"
+   ]
+  },
+  {
+   "k": [
+    "kamogawa sea world"
+   ],
+   "a": [
+    "Mother Farm",
+    "Mt Nokogiri Ropeway & Nihonji",
+    "Hota Elementary School roadside station",
+    "Shirahama Beach & Nojimazaki"
+   ]
+  },
+  {
+   "k": [
+    "sawara canal at dusk",
+    "sawara local dinner"
+   ],
+   "a": [
+    "Katoriya Honten",
+    "Unagi Kappo Yamada",
+    "Hasegawa",
+    "Hamachaya Mukoujima"
+   ]
+  },
+  {
+   "k": [
+    "sawara canal boat",
+    "sawara old town"
+   ],
+   "a": [
+    "Boso no Mura",
+    "Katoriya Honten",
+    "Unagi Kappo Yamada",
+    "Kawagoe Hikawa Shrine"
+   ]
+  },
+  {
+   "k": [
+    "hasegawa"
+   ],
+   "a": [
+    "Unagi Kappo Yamada",
+    "Katoriya Honten",
+    "Boso no Mura",
+    "Ichinoya"
+   ]
+  },
+  {
+   "k": [
+    "boso no mura"
+   ],
+   "a": [
+    "Hota Elementary School roadside station",
+    "Mother Farm",
+    "Katoriya Honten",
+    "Sawara Old Town"
+   ]
+  },
+  {
+   "k": [
+    "naritasan"
+   ],
+   "a": [
+    "Kikuya",
+    "Surugaya",
+    "Kawatoyo Nishiguchi-kan",
+    "Boso no Mura"
+   ]
+  },
+  {
+   "k": [
+    "kawatoyo"
+   ],
+   "a": [
+    "Kawatoyo Nishiguchi-kan",
+    "Surugaya",
+    "Kikuya",
+    "Naritasan Shinshoji"
+   ]
+  },
+  {
+   "k": [
+    "hotel nikko narita"
+   ],
+   "a": [
+    "Kawatoyo",
+    "Surugaya",
+    "Kikuya",
+    "Naritasan Shinshoji"
+   ]
+  },
+  {
+   "k": [
+    "gyokai nonobu"
+   ],
+   "a": [
+    "Shimonya Honten",
+    "Kitchen Nankai",
+    "Agemonya",
+    "Menya Hashimoto",
+    "Unatoto Nakano"
+   ]
+  },
+  {
+   "k": [
+    "monzen-nakacho fire",
+    "fukagawa fudo"
+   ],
+   "a": [
+    "Fukagawa Edo Museum",
+    "Sunamachi Ginza",
+    "Togoshi Ginza",
+    "il tram"
+   ]
+  },
+  {
+   "k": [
+    "kawagoe kashiya",
+    "kawagoe kurazukuri",
+    "kashiya yokocho"
+   ],
+   "a": [
+    "Kawagoe Hikawa Shrine",
+    "Kita-in",
+    "Ichinoya",
+    "Ozasa"
+   ]
+  },
+  {
+   "k": [
+    "mother farm"
+   ],
+   "a": [
+    "Kamogawa Sea World",
+    "Mt Nokogiri Ropeway & Nihonji",
+    "Hota Elementary School roadside station",
+    "Shirahama Beach & Nojimazaki"
+   ]
+  },
+  {
+   "k": [
+    "nokogiri"
+   ],
+   "a": [
+    "Hota Elementary School roadside station",
+    "Mother Farm",
+    "Kamogawa Sea World",
+    "Izuei Honten"
+   ]
+  },
+  {
+   "k": [
+    "cup noodles museum"
+   ],
+   "a": [
+    "Tokyo Toy Museum",
+    "Museum of Yebisu Beer",
+    "Tama Zoological Park",
+    "Inokashira Park Zoo"
+   ]
+  },
+  {
+   "k": [
+    "tokyo toy museum"
+   ],
+   "a": [
+    "Cup Noodles Museum Yokohama",
+    "Tama Zoological Park",
+    "Inokashira Park Zoo",
+    "Zenpukuji Park"
+   ]
+  },
+  {
+   "k": [
+    "hota elementary",
+    "hota school"
+   ],
+   "a": [
+    "Mt Nokogiri Ropeway & Nihonji",
+    "Mother Farm",
+    "Kamogawa Sea World",
+    "Boso no Mura"
+   ]
+  }
+ ],
  "aliases": {},
  "locate": [],
  "tabDefaults": {}

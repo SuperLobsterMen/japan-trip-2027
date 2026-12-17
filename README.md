@@ -13,9 +13,10 @@ Sawara (1 night) → Boso no Mura → Narita (1 night)**.
 | File | What it is |
 |---|---|
 | `Japan_Trip_Map.html` | Self-contained list page (open in any browser, works offline, ~2 MB with photos inlined) |
-| `Japan_Trip_Itinerary_Dec5-17_2027.xlsx` | 9-sheet workbook — the master plan |
+| `Japan_Trip_Itinerary_Dec5-17_2027.xlsx` | 10-sheet workbook — the master plan |
 | `trip_content.py` | Days, day route waypoints, venue/JP-name index, itinerary rows, alt venues |
 | `sheets_content.py` | The other 8 sheets as plain tuples |
+| `extras_content.py` | **Most Popular Eats** sheet (42 researched places), 51 extra alt venues, and `ALT_RULES` per-card alternative map |
 | `build_data.py` | Writes `trip_data.json`, `venues.json` and the workbook |
 | `build_map.py` | Writes the HTML page |
 | `deploy.sh` | Atomic copy to the personal Funnel host (`funnel-ttpl`) |
@@ -30,11 +31,12 @@ Sawara (1 night) → Boso no Mura → Narita (1 night)**.
 2. **Kid-Friendly Guide** — every kid stop in the order reached, plus 5 rainy-day / closure backups
 3. **Must-See Attractions** — 32 places with highlights, practical notes, opening hours and "In Itinerary?"
 4. **Food & Restaurants** — 21 meals, each with a top-ranked alternative
-5. **Eat Local** — 27 dishes and local food types, with where to eat them
-6. **Snacks & Street Food** — 24 items with where-to-find and price
-7. **Drive & Park Guide** — IDP, ETC, tolls, child seats, parking, winter tyres, sunset, onsen etiquette
-8. **Money & Cards** — card ranking for Japan spend and cash/IC-card rules (2027 T&Cs to confirm)
-9. **Booking Checklist** — 17 items, when to book, cost estimates
+5. **Most Popular Eats** — 42 Tabelog-ranking / review-count leaders per area along the route (why known, what to order, queue strategy)
+6. **Eat Local** — 27 dishes and local food types, with where to eat them
+7. **Snacks & Street Food** — 24 items with where-to-find and price
+8. **Drive & Park Guide** — IDP, ETC, tolls, child seats, parking, winter tyres, sunset, onsen etiquette
+9. **Money & Cards** — card ranking for Japan spend and cash/IC-card rules (2027 T&Cs to confirm)
+10. **Booking Checklist** — 17 items, when to book, cost estimates
 
 ## Build
 
@@ -87,6 +89,37 @@ map was removed.
 - Page weight: ~2.6 MB with 26 photos inlined. Tile requests go through the portal
   password (same origin), so nothing third-party is fetched from the user's browser.
 
+## Backups, alternatives and popular eats
+
+- **Every place card has alternatives.** 121 place cards (Plan 45, Kids 23, Places 32,
+  Food 21) all render 3-8 swap-ins behind *Suggest alternatives*; the verification script
+  asserts zero uncovered cards.
+- **Rules engine**: `ALT_RULES` in `extras_content.py` maps card-name keywords to
+  alternative names. `ruleAlts()` in `build_map.py` resolves a name to an `altVenue` or, if
+  it is a main venue, to that venue record (so a plan stop can be suggested for another
+  slot). `altsFor()` unions rule hits with the legacy Food-sheet alternative column and
+  category backups, deduped by `aid`, capped at 14.
+- **Where alternatives come from**: 77 alt venues (26 existing + 51 added) across 56 rules. Food swaps are
+  real restaurants; place swaps are zoos/parks/shrines/museums or neighbouring districts
+  (Tama Zoological Park, Zenpukuji Park, Asagaya, Kawagoe Hikawa Shrine, Joren Falls, Izu
+  Animal Kingdom, Shirahama & Nojimazaki, Roadside Station Chichibu, etc.).
+- **Reference tabs have no map/alt clutter**: Eat, Snacks, Drive, Money, Book suppress the
+  Maps buttons; Popular suppresses alternatives (it is itself the alternatives list);
+  logistics rows (Arrive, Check in, Drive, Pick up, Final tank, Fly home, Aqua-Line) get
+  no Maps button even though a naive name match would resolve them.
+- **Most Popular Eats** (42 rows) was built from Tabelog area rankings and review counts
+  taken Dec 2026: Kichijoji (a tes souhaits!, Dans Dix ans, Ozasa, Mamezo, Chai Break,
+  Tombo, Sakita, Kuguruso, Minmin, Un'yo), Koenji (Kitchen Nankai 4,400+ reviews,
+  Agemonya, Shichimencho), Nakano (Menya Hashimoto, Daily Chico, Fukuro Chashu),
+  Shimokitazawa (KALPASI, Kyu Yamutei, Hachigatsu), Kiyosumi (Fukagawa Kamasho, il tram,
+  Fujimaru Brewery), Ueno/Yanaka (Niku no Suzuki, Izuei Honten), Kawagoe (Ogakiku,
+  Ichinoya), Chichibu (Yamaju, Honke Hara, Irifune), Shuzenji (Nanaban, Gomiya, Tokujosoba
+  Oto), Ito (Marugen 840 reviews, Gyorakutei), Misaki (Kurobatei 1,095 reviews),
+  Kujukuri (Hamachaya Mukoujima, Kyouei), Sawara (Hasegawa, Yamada), Narita (Kawatoyo,
+  Surugaya, Kikuya).
+- Figures like "No.1 on Tabelog's Kichijoji popular ranking" are as displayed on the
+  Dec 2026 ranking pages; rankings rotate monthly, so treat the ordering as a snapshot.
+
 ## Verification done
 
 - `node --check` on the extracted script block.
@@ -102,6 +135,12 @@ map was removed.
   `preview/live_map_desktop.png`, `live_map_mobile.png`, `live_map_mobile_day8.png`.
 - Photos: Plan 23/59 cards and Places 24/32 carry a photo; lazy images load when scrolled
   in; Food cards have none (restaurants have no sourced photos).
+- Alternatives coverage (headless Chrome, every tab, every card with a Maps button):
+  Plan 45/45, Kids 23/23, Places 32/32, Food 21/21 = 121/121, min 3 and max 8 swaps each;
+  alt modal opens from a venue-type swap ("Tama Zoological Park") with reason, address and
+  two Maps links. Eat/Snacks/Drive/Money/Book show 0 Maps buttons; Popular shows 42 map
+  cards and no alternative button.
+- Popular tab renders 42 cards; workbook is 10 sheets / 270 rows.
 - Nav paddles hidden on desktop (>820px) because the fixed bar covered card text
   there; arrow keys still step. On mobile the paddles remain, over a 100px pad.
 

@@ -1655,6 +1655,398 @@
    }
   ]
  },
+ "Most Popular Eats": {
+  "title": "Most Popular Eats",
+  "headers": [
+   "Area",
+   "Place",
+   "Japanese name",
+   "Why it is well known",
+   "What to order",
+   "In Itinerary?",
+   "Notes / queue strategy"
+  ],
+  "rows": [
+   {
+    "Area": "Kichijoji",
+    "Place": "a tes souhaits!",
+    "Japanese name": "アテスウェイ",
+    "Why it is well known": "No.1 on Tabelog's Kichijoji popular ranking and a long-time top Tokyo patisserie",
+    "What to order": "Mont Blanc (¥1,166), takeaway cakes",
+    "In Itinerary?": "Yes — Day 5 tea",
+    "Notes / queue strategy": "Takeaway only; go before noon on a weekday. 18 min walk from the station."
+   },
+   {
+    "Area": "Kichijoji",
+    "Place": "Dans Dix ans",
+    "Japanese name": "ダンディゾン",
+    "Why it is well known": "Tabelog Bread Tokyo top-100; Kichijoji bakery since 2003",
+    "What to order": "BE20 loaf, anpan, seasonal bread",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "Basement shop 5-6 min from the station. Join the queue, tell staff what you want. Sells out by afternoon."
+   },
+   {
+    "Area": "Kichijoji",
+    "Place": "Ozasa",
+    "Japanese name": "小ざさ",
+    "Why it is well known": "Founded 1951; only two items and a famous dawn queue for its yōkan",
+    "What to order": "Monaka ¥67 each, yōkan (limited daily)",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "In Sun Road arcade. Yōkan sells out early morning; monaka is easy to buy any time."
+   },
+   {
+    "Area": "Kichijoji",
+    "Place": "Mamezo",
+    "Japanese name": "まめ蔵",
+    "Why it is well known": "Kichijoji curry since 1978; one of the town's 'three great curries'",
+    "What to order": "Chicken curry, vegetable curry",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "North exit 6 min, open daily 11:00-21:00 (LO 20:30); 24 seats, wait at peak."
+   },
+   {
+    "Area": "Kichijoji",
+    "Place": "Chai Break",
+    "Japanese name": "チャイブレイク",
+    "Why it is well known": "Chai and Indian snacks on the edge of Inokashira Park, in Tabelog's Kichijoji lunch ranking",
+    "What to order": "Spiced chai, samosa, paratha",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "Gotenyama 1-3-2; 9:00-19:00 (weekends from 8:00), closed Tue. Child-friendly."
+   },
+   {
+    "Area": "Kichijoji",
+    "Place": "Tombo",
+    "Japanese name": "とんぼ",
+    "Why it is well known": "TRY (Tokyo Ramen of the Year) shoyu ramen prize winner; Tabelog's top ramen in Kichijoji",
+    "What to order": "Shoyu soba, tsukemen",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "Kichijoji Minamicho 4-16-12, 13 min walk from the south exit; closed Fri."
+   },
+   {
+    "Area": "Kichijoji",
+    "Place": "Sakita",
+    "Japanese name": "さき田",
+    "Why it is well known": "Ginza Kyubey-trained sushi counter; No.3 on Tabelog's Kichijoji popular ranking",
+    "What to order": "Omakase sushi",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "Reservation-only and a 25 min walk past the park — adults' dinner, not a drop-in."
+   },
+   {
+    "Area": "Kichijoji",
+    "Place": "Kuguruso",
+    "Japanese name": "COFFEE HALL くぐつ草",
+    "Why it is well known": "Old-school coffee hall on Tabelog's Kichijoji lunch ranking",
+    "What to order": "Curry lunch, siphon coffee",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "Kichijoji Honcho; small room in a basement, no reservations."
+   },
+   {
+    "Area": "Koenji",
+    "Place": "Kitchen Nankai",
+    "Japanese name": "キッチン 南海 高円寺店",
+    "Why it is well known": "Koenji's neighbourhood diner; 4,400+ Tabelog reviews",
+    "What to order": "Croquette, curry, fried cutlet set",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "South exit; counter seats, fast service, cheap."
+   },
+   {
+    "Area": "Koenji",
+    "Place": "Agemonya",
+    "Japanese name": "あげもんや",
+    "Why it is well known": "Tabelog Teishoku Hyakumeiten (2021); fried-food specialist",
+    "What to order": "Katsudon, fried chicken set, scallop fly",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "2 min from Koenji south exit, basement; big portions."
+   },
+   {
+    "Area": "Koenji",
+    "Place": "Shichimencho",
+    "Japanese name": "中華料理 七面鳥",
+    "Why it is well known": "No.1 on Tabelog's Koenji lunch ranking",
+    "What to order": "Chinese set plates, gyoza",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "Near Koenji Station; lunch queue."
+   },
+   {
+    "Area": "Nakano",
+    "Place": "Menya Hashimoto",
+    "Japanese name": "麺屋 はし本",
+    "Why it is well known": "No.1 on Tabelog's Nakano popular ranking",
+    "What to order": "Ramen, tsukemen",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "Nakano / Araiyakushi-mae; expect a queue at lunch."
+   },
+   {
+    "Area": "Nakano",
+    "Place": "Daily Chico",
+    "Japanese name": "デイリーチコ",
+    "Why it is well known": "Nakano Broadway basement institution famous for its 8-tier soft serve",
+    "What to order": "Giant soft serve (milk, matcha, mix)",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "Nakano Broadway B1F, 10:00-20:30. One cup is enough for four kids — share."
+   },
+   {
+    "Area": "Nakano",
+    "Place": "Fukuro Chashu",
+    "Japanese name": "福籠叉焼",
+    "Why it is well known": "Popular Nakano char-siu specialist on Tabelog's lunch ranking",
+    "What to order": "Char siu bowl, wonton",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "Nakano; quick lunch before Broadway."
+   },
+   {
+    "Area": "Shimokitazawa",
+    "Place": "Curry Spice Gelateria KALPASI",
+    "Japanese name": "カリースパイスジェラテリア カルパシ",
+    "Why it is well known": "Tabelog Curry Tokyo Hyakumeiten (2024, 2025, 2026); No.1 in Shimokitazawa curry ranking",
+    "What to order": "Spice curry plate + house gelato",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "105 m from Shimokitazawa Station; queue before opening."
+   },
+   {
+    "Area": "Shimokitazawa",
+    "Place": "Kyu Yamutei Shimokita-so",
+    "Japanese name": "旧ヤム邸 シモキタ荘",
+    "Why it is well known": "Tabelog Curry Hyakumeiten regular; No.2 in Shimokitazawa",
+    "What to order": "Aigake curry (two curries on one plate)",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "Close to the station; buy the ticket at the door."
+   },
+   {
+    "Area": "Shimokitazawa",
+    "Place": "Hachigatsu",
+    "Japanese name": "カレーの店 八月",
+    "Why it is well known": "Shimokitazawa curry institution, No.4 on Tabelog's local curry ranking",
+    "What to order": "Keema curry, chicken curry",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "228 m from the station; small, counter-heavy."
+   },
+   {
+    "Area": "Kiyosumi-Shirakawa",
+    "Place": "Fukagawa Kamasho",
+    "Japanese name": "深川釜匠",
+    "Why it is well known": "The reference shop for Fukagawa-meshi; in Tabelog's Kiyosumi lunch lists",
+    "What to order": "Fukagawa-meshi set",
+    "In Itinerary?": "Yes — Day 3 lunch",
+    "Notes / queue strategy": "Closed Mon; Tue & Thu 11:00-15:00 only."
+   },
+   {
+    "Area": "Kiyosumi-Shirakawa",
+    "Place": "il tram",
+    "Japanese name": "イルトラム",
+    "Why it is well known": "Kiyosumi-Shirakawa Italian lunch on Tabelog's local list",
+    "What to order": "Seasonal lunch course",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "Between Kiyosumi and Monzen-nakacho; 1-2 diners sit at the counter."
+   },
+   {
+    "Area": "Kiyosumi-Shirakawa",
+    "Place": "Fujimaru Brewery",
+    "Japanese name": "清澄白河 フジマル醸造所",
+    "Why it is well known": "Urban winery and restaurant in Kiyosumi-Shirakawa",
+    "What to order": "Winery pasta lunch, house wine",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "Closed Mon; book or queue — popular weekend lunch."
+   },
+   {
+    "Area": "Yanaka / Ueno",
+    "Place": "Niku no Suzuki",
+    "Japanese name": "肉のすずき",
+    "Why it is well known": "Yanaka Ginza butcher counter, long queues for menchi-katsu and croquettes",
+    "What to order": "Menchi-katsu, croquette",
+    "In Itinerary?": "Yes — Day 4",
+    "Notes / queue strategy": "Cash; eat while walking. Shops 10:00-18:00."
+   },
+   {
+    "Area": "Yanaka / Ueno",
+    "Place": "Izuei Honten",
+    "Japanese name": "鰻割烹 伊豆栄 本店",
+    "Why it is well known": "Edo-period unagi house by Shinobazu Pond (Kyobashi-Ueno area)",
+    "What to order": "Unaju, umaki, unagi course",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "Near Keisei-Ueno; reservation possible — the east-Tokyo unagi alternative."
+   },
+   {
+    "Area": "Ebisu",
+    "Place": "Ebisu Yokocho",
+    "Japanese name": "恵比寿横丁",
+    "Why it is well known": "About 20 tiny stalls under one roof; local favourite rather than a coach stop",
+    "What to order": "Oden, yakisoba, sashimi, horse-meat nigiri",
+    "In Itinerary?": "Yes — Day 5 dinner",
+    "Notes / queue strategy": "Easy with kids at 19:00; fills after 20:00."
+   },
+   {
+    "Area": "Kawagoe",
+    "Place": "Ogakiku",
+    "Japanese name": "小川菊",
+    "Why it is well known": "Kawagoe unagi house since 1807; 200+ years of tare",
+    "What to order": "Unaju, umaki (eel omelette)",
+    "In Itinerary?": "Yes — Day 6 lunch",
+    "Notes / queue strategy": "Closed Thu; queue before 11:30 or arrive after 14:00."
+   },
+   {
+    "Area": "Kawagoe",
+    "Place": "Ichinoya",
+    "Japanese name": "いちのや",
+    "Why it is well known": "Large historic Kawagoe unagi house; several dining rooms",
+    "What to order": "Unaju, unagi course",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "Matstucho, 8 min walk from Hon-Kawagoe Station; online booking possible."
+   },
+   {
+    "Area": "Chichibu",
+    "Place": "Yamaju",
+    "Japanese name": "元祖 秩父肉汁そば 山寿",
+    "Why it is well known": "Home of Chichibu's nikujiru soba and a local veteran",
+    "What to order": "Nikujiru soba (pork-dipping), tororo soba",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "Kumaki-chō 14-11 near Chichibu Station; 10:30-16:00."
+   },
+   {
+    "Area": "Chichibu",
+    "Place": "Honke Hara",
+    "Japanese name": "本格手打そば 本家 原",
+    "Why it is well known": "Hand-cut Chichibu soba in a 150-year-old farmhouse",
+    "What to order": "Soba set",
+    "In Itinerary?": "Yes — Day 7 lunch",
+    "Notes / queue strategy": "Closed Tue; arrive by 11:30."
+   },
+   {
+    "Area": "Chichibu",
+    "Place": "Irifune",
+    "Japanese name": "そば処 入船",
+    "Why it is well known": "Old-house soba near Chichibu Shrine known for walnut dipping sauce",
+    "What to order": "Kurumi-tsuyu soba",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "371 m from Chichibu Shrine; evening izakaya too."
+   },
+   {
+    "Area": "Shuzenji",
+    "Place": "Zenpuutei Nanaban",
+    "Japanese name": "善風亭 なゝ番",
+    "Why it is well known": "Shuzenji's best-known soba shop; fresh wasabi on the tray",
+    "What to order": "Zenji soba, wasabi",
+    "In Itinerary?": "Yes — Day 9 lunch",
+    "Notes / queue strategy": "Queue by 11:00; cash."
+   },
+   {
+    "Area": "Shuzenji",
+    "Place": "Gomiya",
+    "Japanese name": "味の店 五味屋",
+    "Why it is well known": "Shuzenji seafood and wasabi dishes; local lunch favourite",
+    "What to order": "Wasabi-don, sashimi set, kinmedai",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "Lunch 11:30-14:00, dinner 18:00-21:30; closed 3rd Wed."
+   },
+   {
+    "Area": "Shuzenji",
+    "Place": "Tokujosoba Oto",
+    "Japanese name": "独鈷そば大戸",
+    "Why it is well known": "Soba shop on the stone steps beside Shuzenji Temple",
+    "What to order": "Tokujo soba, mushroom soba",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "Right by the temple; pairs with the Day 9 afternoon."
+   },
+   {
+    "Area": "Ito",
+    "Place": "Marugen",
+    "Japanese name": "楽味家まるげん",
+    "Why it is well known": "Ito Station seafood izakaya with 840 Tabelog reviews",
+    "What to order": "Sashimi, namero, fried fish",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "5 min from Ito Station; no reservations — arrive at opening."
+   },
+   {
+    "Area": "Ito",
+    "Place": "Gyorakutei",
+    "Japanese name": "魚楽亭",
+    "Why it is well known": "No.1 seafood lunch on Tabelog's Ito ranking",
+    "What to order": "Seafood teishoku, sashimi",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "Ito town; lunch only, closes when fish runs out."
+   },
+   {
+    "Area": "Misaki",
+    "Place": "Kurobatei",
+    "Japanese name": "くろば亭",
+    "Why it is well known": "Misaki's best-known tuna specialist; 1,095 Tabelog reviews, 47,000+ saves",
+    "What to order": "Rare tuna cuts, sashimi platter, maguro kama",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "Misaki 1-9-11; queue at lunch, closed Wed."
+   },
+   {
+    "Area": "Misaki",
+    "Place": "Shichibeimaru",
+    "Japanese name": "まぐろ食堂 七兵衛丸",
+    "Why it is well known": "Runs on a 90-year-old Misaki fish shop; top-ranked local maguro canteen",
+    "What to order": "Maguro donburi, sashimi, kama",
+    "In Itinerary?": "Yes — Day 10 lunch",
+    "Notes / queue strategy": "9:00-17:00; arrive before noon."
+   },
+   {
+    "Area": "Kujukuri",
+    "Place": "Hamachaya Mukoujima",
+    "Japanese name": "浜茶屋 向島",
+    "Why it is well known": "Said to be the originator of grilled hamaguri on Kujukuri beach",
+    "What to order": "Grilled clams, iwashi, hamayaki",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "On Kujukuri beach; seasonal hours — check before driving."
+   },
+   {
+    "Area": "Kujukuri",
+    "Place": "Hamachaya Kyouei",
+    "Japanese name": "浜茶屋 協栄",
+    "Why it is well known": "Seaside hamaguri and net-grilled seafood on Kujukuri",
+    "What to order": "Grilled hamaguri, seafood nets",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "Shirako coast; open seasonally, book ahead on weekends."
+   },
+   {
+    "Area": "Sawara",
+    "Place": "Hasegawa",
+    "Japanese name": "長谷川",
+    "Why it is well known": "One of Sawara's two unagi houses; queues and TV features",
+    "What to order": "Unaju, eel liver soup",
+    "In Itinerary?": "Yes — Day 12 lunch",
+    "Notes / queue strategy": "Go before noon; closed in the evening."
+   },
+   {
+    "Area": "Sawara",
+    "Place": "Yamada",
+    "Japanese name": "うなぎ割烹 山田",
+    "Why it is well known": "300-year-old Sawara unagi house on the main street",
+    "What to order": "Unaju",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "Main street; shorter queue than Hasegawa."
+   },
+   {
+    "Area": "Narita",
+    "Place": "Kawatoyo",
+    "Japanese name": "川豊",
+    "Why it is well known": "Narita's most famous eel house, grilling at the frontage",
+    "What to order": "Unaju, eel liver soup",
+    "In Itinerary?": "Yes — Day 12 dinner",
+    "Notes / queue strategy": "Eel sells out; 10:00-17:00."
+   },
+   {
+    "Area": "Narita",
+    "Place": "Surugaya",
+    "Japanese name": "駿河屋",
+    "Why it is well known": "Narita unagi house often named alongside Kawatoyo",
+    "What to order": "Unaju (special grade), bun-jū",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "Temple approach; queue at midday."
+   },
+   {
+    "Area": "Narita",
+    "Place": "Kikuya",
+    "Japanese name": "菊屋",
+    "Why it is well known": "Long-standing Narita unagi house on the shopping street",
+    "What to order": "Unaju",
+    "In Itinerary?": "No — swap-in",
+    "Notes / queue strategy": "200 m from the temple gate; open earlier than Kawatoyo."
+   }
+  ]
+ },
  "Eat Local": {
   "title": "Eat Local",
   "headers": [

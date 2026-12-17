@@ -66,6 +66,22 @@ Japan_Trip_Map.html + xlsx ── deploy.sh ── funnel-ttpl/japan-trip/index.
 - Leaflet + markercluster are read from `vendor/` and inlined into the HTML; no CDN and no
   API key. Tiles are the only network request and they are first-party.
 
+## Alternatives engine and Popular sheet
+
+- `venues.json.altVenues` holds 77 alternative records (aid `aN`); main venues carry
+  `aid` `vN` as well, so `openAlt()` can show either.
+- `venues.json.altRules` = `[{k:[keywords], a:[place names]}]` (56 rules from
+  `extras_content.ALT_RULES`). In JS, `ruleAlts(name)` matches card titles against `k` and
+  resolves each `a` entry through `findAnyPlace()` (exact alt name → alt containment →
+  exact venue name → venue containment). `altsFor()` unions rule hits with the Food-sheet
+  alternative column and category backups, dedupes by `aid`, caps at 14.
+- Reference sheets suppress map links (`noMap` for Eat/Snacks/Drive/Money/Book);
+  `Most Popular Eats` suppresses alternatives (`noAlts`); logistics rows return an empty
+  Maps query in `gmapQuery()` before any name matching.
+- New sheet `Most Popular Eats` (tab "Popular", 42 rows) is static data in
+  `extras_content.py`, built from Dec 2026 Tabelog area rankings and review counts; it is
+  ordered by area along the route.
+
 ## Photos
 
 - 26 photos in `photos/`, 760px JPEG q62, embedded as data URIs in `payload.images`.

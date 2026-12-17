@@ -21,6 +21,7 @@ sheets = json.load(open(HERE / "trip_data.json", encoding="utf-8"))
 ALT_VENUES = list(vd.get("altVenues") or [])
 for n, v in enumerate(venues):
     v["id"] = n
+    v["aid"] = "v" + str(n)
 for n, v in enumerate(ALT_VENUES):
     v["aid"] = "a" + str(n)
 
@@ -114,9 +115,9 @@ for rec in (sheets.get("Must-See Attractions", {}).get("rows") or []):
             (str(rec.get("Venue") or "").strip(), str(rec.get("Practical notes") or "").strip()))
 
 ORDER = ["Itinerary", "Map", "Kid-Friendly Guide", "Must-See Attractions", "Food & Restaurants",
-         "Eat Local", "Snacks & Street Food", "Drive & Park Guide", "Money & Cards", "Booking Checklist"]
+         "Most Popular Eats", "Eat Local", "Snacks & Street Food", "Drive & Park Guide", "Money & Cards", "Booking Checklist"]
 LABELS = {"Itinerary": "Plan", "Map": "Map", "Kid-Friendly Guide": "Kids", "Must-See Attractions": "Places",
-          "Food & Restaurants": "Food", "Eat Local": "Eat", "Snacks & Street Food": "Snacks",
+          "Food & Restaurants": "Food", "Most Popular Eats": "Popular", "Eat Local": "Eat", "Snacks & Street Food": "Snacks",
           "Drive & Park Guide": "Drive", "Money & Cards": "Money", "Booking Checklist": "Book"}
 
 payload = {
@@ -126,6 +127,7 @@ payload = {
     "order": list(ORDER),
     "labels": LABELS,
     "alts": ALTS,
+    "altRules": vd.get("altRules") or [],
     "altVenues": ALT_VENUES,
     "backupsByCat": BACKUPS_BY_CAT,
     "images": {k: v["data"] for k, v in PHOTOS.items()},
@@ -492,9 +494,9 @@ function findJp(name, sub){
 }
 function gmapQuery(name, sub, addr){
   const raw = String(name || '').replace(/^ALT:\s*/, '');
+  if (/^(Arrive|Fly home|Check in|Final tank|Drive|Pick up|Dinner at the ryokan|Aqua-Line)/i.test(raw)) return '';
   let jp = findJp(raw, sub);
   if (!jp){
-    if (/^(Arrive|Fly home|Check in|Final tank|Drive|Pick up|Dinner at the ryokan)/i.test(raw)) return '';
     if (/[:\u2192&]/.test(raw) && addr && addr !== '—') return addr;
     jp = raw;
   }
@@ -536,32 +538,72 @@ function dayRouteUrl(day){
 
 /* ---------- alternatives ---------- */
 const ALT_INDEX = {};
-function indexAlt(a){
-  [a.name, a.en, a.jp].forEach(nm => {
+const ALT_BY_NAME = {};
+const VENUE_BY_NAME = {};
+function normKeys(x){
+  const out = [];
+  [x.name, x.en, x.jp].forEach(nm => {
     if (!nm) return;
-    const k = nrm(String(nm).replace('ALT:', ''));
-    if (k && k.length >= 3) ALT_INDEX[k] = a;
-    const lead = nrm(String(nm).replace('ALT:', '').split(/[\u2014\u2013(,、]/)[0]);
-    if (lead && lead.length >= 3) ALT_INDEX[lead] = a;
+    const s = String(nm).replace(/^ALT:\s*/, '');
+    const k = nrm(s);
+    if (k && k.length >= 3) out.push(k);
+    const lead = nrm(s.split(/[\u2014\u2013(,、]/)[0]);
+    if (lead && lead.length >= 3) out.push(lead);
   });
+  return out;
 }
-(DATA.altVenues || []).forEach(indexAlt);
+(DATA.altVenues || []).forEach(a => {
+  normKeys(a).forEach(k => { ALT_INDEX[k] = a; if (!ALT_BY_NAME[k]) ALT_BY_NAME[k] = a; });
+});
+V.forEach(v => {
+  normKeys(v).forEach(k => { if (!VENUE_BY_NAME[k]) VENUE_BY_NAME[k] = v; });
+});
 function findAltVenue(text){
   const t = nrm(text);
   if (!t) return null;
+  if (ALT_BY_NAME[t]) return ALT_BY_NAME[t];
   let best = null, bl = 0;
   Object.keys(ALT_INDEX).forEach(k => {
     if (k.length >= 3 && t.includes(k) && k.length > bl) { best = ALT_INDEX[k]; bl = k.length; }
   });
   return best;
 }
-function altsFor(o){
-  const hay = nrm(o.name) + nrm(o.sub);
+function findAnyPlace(text){
+  const t = nrm(text);
+  if (!t) return null;
+  const a = ALT_BY_NAME[t] || findAltVenue(text);
+  if (a) return a;
+  if (VENUE_BY_NAME[t]) return VENUE_BY_NAME[t];
+  let best = null, bl = 0;
+  Object.keys(VENUE_BY_NAME).forEach(k => {
+    if (k.length >= 4 && (t.includes(k) || k.includes(t)) && k.length > bl) { best = VENUE_BY_NAME[k]; bl = k.length; }
+  });
+  return best;
+}
+function ruleAlts(name){
+  const hay = String(name || '').toLowerCase();
   const out = [];
+  (DATA.altRules || []).forEach(rule => {
+    if (!(rule.k || []).some(k => hay.includes(String(k).toLowerCase()))) return;
+    (rule.a || []).forEach(n => { const rec = findAnyPlace(n); if (rec) out.push(rec); });
+  });
+  return out;
+}
+function altReasonOf(a){
+  if (a.altReason) return a.altReason;
+  if (a.aid && String(a.aid).charAt(0) === 'v') return 'Already in the plan — use it as the swap for this slot';
+  return '';
+}
+function altsFor(o){
+  // 1) explicit per-card rules — cover every place, attraction and kid card
+  const recs = ruleAlts(o.name);
+  // 2) legacy text-based matching (Food sheet alternative column, category backups)
+  const hay = nrm(o.name) + nrm(o.sub);
+  const texts = [];
   Object.keys(DATA.alts || {}).forEach(k => {
     const nk = nrm(k);
     if (nk.length > 3 && (hay.includes(nk) || nk.includes(nrm(o.name)))) {
-      (DATA.alts[k] || []).forEach(t => out.push({text: t}));
+      (DATA.alts[k] || []).forEach(t => texts.push(t));
     }
   });
   const cat = (o.fields || []).find(f => /categor/i.test(f[0]));
@@ -569,16 +611,14 @@ function altsFor(o){
   if (catVal && DATA.backupsByCat) {
     Object.keys(DATA.backupsByCat).forEach(c => {
       if (c.toLowerCase() === catVal.toLowerCase()) {
-        (DATA.backupsByCat[c] || []).forEach(([nm, note]) => out.push({name: nm, text: note}));
+        (DATA.backupsByCat[c] || []).forEach(([nm]) => texts.push(nm));
       }
     });
   }
+  texts.forEach(t => { const av = findAltVenue(t); if (av) recs.push(av); });
   const seen = new Set(), fin = [];
-  out.forEach(a => {
-    const raw = a.name || a.text || '';
-    const av = findAltVenue(raw);
-    if (!av) return;
-    if (seen.has(av.aid)) return;
+  recs.forEach(av => {
+    if (!av || seen.has(av.aid)) return;
     seen.add(av.aid);
     fin.push({rec: av});
   });
@@ -591,7 +631,7 @@ function altRecordHTML(a){
   return `<div class="altitem go" onclick="openAlt('${av.aid}')">
     <span class="nm">${esc(title)} &#128205;</span>
     ${av.jp ? `<span class="cnline">${esc(av.jp)}</span>` : ''}
-    ${av.altReason ? `<span class="rsn">${esc(av.altReason)}</span>` : ''}
+    ${altReasonOf(av) ? `<span class="rsn">${esc(altReasonOf(av))}</span>` : ''}
     ${av.hours ? `<span class="mo">${esc(av.hours)}</span>` : ''}
   </div>`;
 }
@@ -614,7 +654,7 @@ function toggleAlts(uid, btn){
   if (lbl) lbl.textContent = el.classList.contains('open') ? ' Hide alternatives' : ' Suggest alternatives';
 }
 function openAlt(aid){
-  const a = (DATA.altVenues || []).find(x => x.aid === aid);
+  const a = (DATA.altVenues || []).concat(DATA.venues || []).find(x => x.aid === aid);
   if (!a) return;
   let host = document.getElementById('altmodal');
   if (!host){
@@ -637,7 +677,7 @@ function openAlt(aid){
       </div>
       <h3>${esc(en)}</h3>
       ${a.jp ? `<div class="am-cn">${esc(a.jp)}</div>` : ''}
-      ${a.altReason ? `<div class="am-sub">${esc(a.altReason)}</div>` : ''}
+      ${altReasonOf(a) ? `<div class="am-sub">${esc(altReasonOf(a))}</div>` : ''}
       ${a.note ? `<div class="am-desc" style="color:var(--sub)">${esc(a.note)}</div>` : ''}
       <div class="fields">${rows.map(([k, v]) => `<div class="f"><span class="k">${esc(k)}</span><span class="v">${esc(v)}</span></div>`).join('')}</div>
       ${gmapButtons(en, a.jp, a.addr)}
@@ -695,7 +735,7 @@ function card(o){
       ${o.desc && !isJunk(o.desc) ? `<div class="cdesc">${esc(o.desc)}</div>` : ''}
       ${f ? `<div class="fields">${f}</div>` : ''}
     </div>
-    <div style="padding:0 13px 12px">${altsHTML(o)}${gmapButtons(o.name, o.sub, o.addr)}</div>
+    <div style="padding:0 13px 12px">${o.noAlts ? '' : altsHTML(o)}${o.noMap ? '' : gmapButtons(o.name, o.sub, o.addr)}</div>
   </div>`;
 }
 
@@ -813,6 +853,8 @@ const SHEET_SPEC = {
     fields: ['Category', 'Must-see highlights', 'Practical notes', 'In Itinerary?', 'Opening hours'], addr: ''},
   'Food & Restaurants': {name: 'Restaurant', sub: 'Japanese name', desc: 'Description',
     fields: ['Meal', 'Must-eat', 'Booking / Notes', 'Address', 'In Itinerary?', 'Opening hours'], addr: 'Address'},
+  'Most Popular Eats': {name: 'Place', sub: 'Japanese name', desc: 'Why it is well known',
+    fields: ['Area', 'What to order', 'In Itinerary?', 'Notes / queue strategy'], addr: ''},
   'Eat Local': {name: 'Dish / Cuisine', sub: 'Japanese', desc: 'What it is',
     fields: ['Where to eat it', 'In Plan?', 'Day', 'Notes'], addr: ''},
   'Snacks & Street Food': {name: 'Item', sub: 'Japanese', desc: 'Description',
@@ -833,6 +875,8 @@ function renderSheet(P, key){
     if (activeQuery && !Object.values(r).join(' ').toLowerCase().includes(activeQuery.toLowerCase())) return false;
     return true;
   });
+  const NO_MAP = ['Eat Local', 'Snacks & Street Food', 'Drive & Park Guide', 'Money & Cards', 'Booking Checklist'];
+  const NO_ALT = ['Most Popular Eats'];
   let out = '';
   rows.forEach(r => {
     out += card({
@@ -843,6 +887,8 @@ function renderSheet(P, key){
       desc: spec.desc ? (r[spec.desc] || '') : '',
       addr: spec.addr ? (r[spec.addr] || '') : '',
       fields: (spec.fields || []).map(f => [f, r[f]]),
+      noMap: NO_MAP.includes(key),
+      noAlts: NO_ALT.includes(key),
     });
   });
   P.innerHTML = ((badgeLegend(key) + out) || empty('Nothing here.')) + legendHTML();
@@ -852,6 +898,8 @@ function badgeLegend(key){
     return `<div class="sec-title">Every restaurant with a bookable or walk-in alternative shown inline</div>`;
   if (key === 'Kid-Friendly Guide')
     return `<div class="sec-title">Every kid stop in the order you will reach it, plus rainy-day backups</div>`;
+  if (key === 'Most Popular Eats')
+    return `<div class="sec-title">Tabelog area-ranking and review-count leaders along the route — use them as swap-ins for the planned meals</div>`;
   if (key === 'Drive & Park Guide')
     return `<div class="sec-title">Licences, ETC, tolls, parking and winter rules for the road loop</div>`;
   if (key === 'Booking Checklist')
@@ -870,7 +918,7 @@ function legendHTML(){
     &bull; Each card is tagged with the day it belongs to; the chips at the top filter to one day.<br>
     &bull; <b>Google Maps</b> opens the place; <b>Directions</b> opens driving navigation to it.<br>
     &bull; <b>Open the day in Google Maps</b> under each day heading loads the whole day as a driving route.<br>
-    &bull; <b>Suggest alternatives</b> lists swap-ins for that meal or stop; tap one for details.<br>
+    &bull; <b>Suggest alternatives</b> lists swap-ins for that meal, stop or kid activity (every place card has at least one); tap one for details.<br>
     &bull; Use the <b>&#8249; &#8250;</b> arrows (or left/right arrow keys) to step through the plan.
   </div>`;
 }
