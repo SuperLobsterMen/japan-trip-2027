@@ -19,7 +19,9 @@ Sawara (1 night) → Boso no Mura → Narita (1 night)**.
 | `build_data.py` | Writes `trip_data.json`, `venues.json` and the workbook |
 | `build_map.py` | Writes the HTML page |
 | `deploy.sh` | Atomic copy to the personal Funnel host (`funnel-ttpl`) |
-| `photos/` | Wikimedia Commons photos, resized to 1000px JPEG, embedded as data URIs |
+| `photos/` | 26 verified photos (Wikimedia Commons / Wikipedia, © their authors), resized to 760px JPEG q62, embedded as data URIs |
+| `vendor/` | Leaflet 1.9.4 + Leaflet.markercluster (inlined into the HTML) |
+| `geocode_final.json` | Venue coordinates used by the Map tab (Photon geocoder + manual fixes) |
 | `preview/` | Desktop + mobile screenshots used for layout checks |
 
 ### Workbook sheets
@@ -60,6 +62,31 @@ map was removed.
 - Rows that are not places (arrive / fly / check-in / drive legs) get no buttons;
   sentence-like titles fall back to the address only.
 
+## Map tab and photos
+
+- **Tab order**: Plan, Map, Kids, Places, Food, Eat, Snacks, Drive, Money, Book. The Map
+  tab renders Leaflet inline (`vendor/leaflet.js` + `markercluster.js`, no CDN), tiles from
+  `/tiles/{z}/{x}/{y}.png` (Caddy already proxies OSM on the ttpl-1 host), and one pin per
+  venue in `venues.json` with `lat`/`lng` from `geocode_final.json`.
+- **Pins** are day-coloured teardrops numbered with the day. Popups carry name, Japanese
+  name, address, Google Maps + Directions. `markercluster` groups them at low zoom (clusters
+  take the day colour when a single-day chip is active). The day chips filter the map too.
+- **No arrows on the map**: `body.tab-map #navrail{display:none}` — the prev/next paddles
+  have no meaning there and covered the map.
+- **Geocoding**: Nominatim returns 403 from this host. Photon (`photon.komoot.io`) works,
+  but its hit must be validated against a city anchor parsed from the address (≤12 km) or
+  it silently returns a same-named shop in another prefecture (Iseya → Fukuoka, Hasegawa →
+  Kyoto). A dozen venues were fixed by hand and recorded in `geocode_final.json`.
+- **Photos**: sourced via the English or Japanese Wikipedia pageimage API (lead image of
+  the article), not free-text Commons search, which returns nothing for many Japanese
+  POIs. Every new photo was checked on a contact sheet with vision: rejected the Kujukuri
+  sea-only shot, the Kita-in statue close-up, the Misaki office block and a generic
+  Shimokitazawa lane, and replaced them from the Japanese Wikipedia lead images.
+  `PHOTO_MAP` fragments map photo → venue/card name; alt venues (`Mother Farm`,
+  `Cup Noodles Museum`) carry `imageKey` too, so backup cards show their photo.
+- Page weight: ~2.6 MB with 26 photos inlined. Tile requests go through the portal
+  password (same origin), so nothing third-party is fetched from the user's browser.
+
 ## Verification done
 
 - `node --check` on the extracted script block.
@@ -68,6 +95,13 @@ map was removed.
   Bansan); alt modal opens and carries a Maps link; search filter works.
 - Mobile 390×844: `documentElement.scrollWidth === innerWidth` (390), paddles at
   bottom 826 ≤ 844; screenshots in `preview/`.
+- Map tab (live, behind auth): 18/18 tiles load from `/tiles/`, 45 pins in clusters whose
+  numbers sum to 45 (6 clusters + 3 pins on desktop; 42 + 3 on mobile), a cluster tap zooms
+  in, Day 8 chip gives exactly 4 pins with the day-teal cluster colour, popup shows the
+  Japanese-name Google Maps link, arrows hidden on the tab. Screenshots:
+  `preview/live_map_desktop.png`, `live_map_mobile.png`, `live_map_mobile_day8.png`.
+- Photos: Plan 23/59 cards and Places 24/32 carry a photo; lazy images load when scrolled
+  in; Food cards have none (restaurants have no sourced photos).
 - Nav paddles hidden on desktop (>820px) because the fixed bar covered card text
   there; arrow keys still step. On mobile the paddles remain, over a 100px pad.
 

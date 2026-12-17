@@ -39,6 +39,7 @@ DAYS = {
 # venue records used for map-link name resolution, photos, and alternatives
 VENUES = [
     {"name": "Inokashira Park & Zoo", "jp": "井の頭恩賜公園 井の頭自然文化園", "addr": "1-17-6 Gotenyama, Musashino, Tokyo", "day": "1", "imageKey": "inokashira"},
+    {"name": "Kichijoji", "jp": "吉祥寺", "addr": "Kichijoji Station, Musashino, Tokyo", "day": "1"},
     {"name": "Harmonica Yokocho", "jp": "ハモニカ横丁", "addr": "Kichijoji Honcho 1-chome, Musashino, Tokyo", "day": "1"},
     {"name": "Iseya Sohonten", "jp": "いせや 総本店", "addr": "Kichijoji Minamicho, Musashino, Tokyo", "day": "1", "food": True},
     {"name": "Little Spice", "jp": "カレー食堂 リトルスパイス", "addr": "Kichijoji Honcho, Musashino, Tokyo", "day": "1", "food": True},

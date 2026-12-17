@@ -23,6 +23,11 @@ def main():
     ordered = {k: sheets[k] for k in SHEET_ORDER if k in sheets}
     (HERE / "trip_data.json").write_text(json.dumps(ordered, ensure_ascii=False, indent=1), encoding="utf-8")
     venues = {"venues": tc.VENUES, "altVenues": tc.ALT_VENUES, "days": tc.DAYS, "aliases": {}, "locate": [], "tabDefaults": {}}
+    geo = json.loads((HERE / "geocode_final.json").read_text(encoding="utf-8"))
+    for v in venues["venues"] + venues["altVenues"]:
+        g = geo.get(v["name"])
+        if g and g.get("lat") is not None:
+            v["lat"], v["lng"] = g["lat"], g["lng"]
     (HERE / "venues.json").write_text(json.dumps(venues, ensure_ascii=False, indent=1), encoding="utf-8")
 
     # ---------- workbook ----------

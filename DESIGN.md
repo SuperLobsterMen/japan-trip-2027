@@ -51,6 +51,31 @@ Japan_Trip_Map.html + xlsx ── deploy.sh ── funnel-ttpl/japan-trip/index.
   specific to that card list; here `Money & Cards` is a static sheet, so the page
   has no API dependency.
 
+## Map tab
+
+- `renderMap()` builds a Leaflet map in `#mapwrap` (height `clamp(340px, 64dvh, 600px)`),
+  tiles from `/tiles/{z}/{x}/{y}.png` (same origin, behind the portal password), pins from
+  `venues.json` records that carry `lat`/`lng`.
+- Pins: `L.divIcon` teardrop `.mkpin` coloured by `COLORS[day]` and numbered with the day;
+  popup = day pill, English name, Japanese name, address, Google Maps + Directions.
+- Overlap: `L.markerClusterGroup` with `maxClusterRadius: 44` and a custom
+  `iconCreateFunction` (`.clwrap2` bubble, 34/40/46px by count; day colour when a single-day
+  chip is active, dark blue for "all").
+- Day chips reuse `activeDay`, so the map is filtered to one day by the same control as
+  the lists. `renderPanel()` toggles `body.tab-map`, which hides `#navrail` on the map.
+- Leaflet + markercluster are read from `vendor/` and inlined into the HTML; no CDN and no
+  API key. Tiles are the only network request and they are first-party.
+
+## Photos
+
+- 26 photos in `photos/`, 760px JPEG q62, embedded as data URIs in `payload.images`.
+- `PHOTO_MAP` maps a slug to name fragments; `photo_slug_for()` assigns `imageKey` to
+  matching venues and alt venues; `photoFor()` picks the longest matching venue name in a
+  card title.
+- Sourcing rule: Wikipedia pageimage API (en, then ja) beat Commons free-text search, which
+  returned nothing for most Japanese POIs. Each photo was checked on a contact sheet.
+- Geocoding: Photon + city-anchor validation, hand-fixed values in `geocode_final.json`.
+
 ## Known constraints
 
 - `#navrail` (prev/next paddles) is hidden above 820px because the fixed bottom bar

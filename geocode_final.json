@@ -1,0 +1,544 @@
+{
+ "Inokashira Park & Zoo": {
+  "lat": 35.7007,
+  "lng": 139.57119,
+  "src": "photon",
+  "label": "Inokashira Park Zoo",
+  "city": "Musashino",
+  "d": 1.95
+ },
+ "Harmonica Yokocho": {
+  "lat": 35.7038,
+  "lng": 139.5793,
+  "src": "manual",
+  "label": "Harmonica Yokocho"
+ },
+ "Iseya Sohonten": {
+  "lat": 35.7025,
+  "lng": 139.5769,
+  "src": "manual",
+  "label": "Iseya Sohonten"
+ },
+ "Little Spice": {
+  "lat": 35.70577,
+  "lng": 139.57728,
+  "src": "photon",
+  "label": "Little Spice",
+  "city": "Musashino",
+  "d": 1.67
+ },
+ "Koenji": {
+  "lat": 35.70494,
+  "lng": 139.64991,
+  "src": "photon",
+  "label": "Kōenji",
+  "city": "Suginami",
+  "d": 1.37
+ },
+ "Nakano Broadway": {
+  "lat": 35.70924,
+  "lng": 139.66569,
+  "src": "photon",
+  "label": "Nakano Broadway",
+  "city": "Nakano",
+  "d": 0.26
+ },
+ "Maguro Mart": {
+  "lat": 35.70862,
+  "lng": 139.66294,
+  "src": "photon",
+  "label": "Nakano",
+  "city": "Nakano",
+  "d": 0.0
+ },
+ "Kiyosumi Gardens": {
+  "lat": 35.67998,
+  "lng": 139.79779,
+  "src": "photon",
+  "label": "Kiyosumi Gardens",
+  "city": "Koto",
+  "d": 1.91
+ },
+ "Blue Bottle Coffee Kiyosumi-Shirakawa": {
+  "lat": 35.6818,
+  "lng": 139.7997,
+  "src": "manual",
+  "label": "Blue Bottle Coffee Kiyosumi-Shirakawa"
+ },
+ "Fukagawa Edo Museum": {
+  "lat": 35.68109,
+  "lng": 139.80078,
+  "src": "photon",
+  "label": "Docomo Bike Share",
+  "city": "Koto",
+  "d": 1.73
+ },
+ "Fukagawa Kamasho": {
+  "lat": 35.6795,
+  "lng": 139.8012,
+  "src": "manual",
+  "label": "Fukagawa Kamasho"
+ },
+ "Monzen-nakacho": {
+  "lat": 35.67228,
+  "lng": 139.79506,
+  "src": "photon",
+  "label": "Monzen-nakacho",
+  "city": "Koto",
+  "d": 1.98
+ },
+ "Sunamachi Ginza": {
+  "lat": 35.6797,
+  "lng": 139.8312,
+  "src": "manual",
+  "label": "Sunamachi Ginza"
+ },
+ "Yanaka Ginza": {
+  "lat": 35.7277,
+  "lng": 139.7662,
+  "src": "manual",
+  "label": "Yanaka Ginza"
+ },
+ "Shimokitazawa": {
+  "lat": 35.66168,
+  "lng": 139.66633,
+  "src": "photon",
+  "label": "Shimokitazawa",
+  "city": "Setagaya",
+  "d": 2.06
+ },
+ "Magic Spice": {
+  "lat": 35.66226,
+  "lng": 139.67068,
+  "src": "photon",
+  "label": "Magic Spice",
+  "city": "Setagaya",
+  "d": 2.36
+ },
+ "Edo-Tokyo Open Air Architectural Museum": {
+  "lat": 35.71637,
+  "lng": 139.51274,
+  "src": "photon",
+  "label": "Edo-Tokyo Open Air Architectural Museum",
+  "city": "Koganei",
+  "d": 1.37
+ },
+ "a tes souhaits!": {
+  "lat": 35.70905,
+  "lng": 139.59068,
+  "src": "photon",
+  "label": "アテスウエイ",
+  "city": "Musashino",
+  "d": 2.43
+ },
+ "Ebisu Garden Place": {
+  "lat": 35.64204,
+  "lng": 139.71356,
+  "src": "photon",
+  "label": "Ebisu Garden Place",
+  "city": "Shibuya",
+  "d": 2.82
+ },
+ "Ebisu Yokocho": {
+  "lat": 35.6471,
+  "lng": 139.7143,
+  "src": "manual",
+  "label": "Ebisu Yokocho"
+ },
+ "Kawagoe Kurazukuri & Kashiya Yokocho": {
+  "lat": 35.92509,
+  "lng": 139.4808,
+  "src": "photon",
+  "label": "菓子屋横丁",
+  "city": "Kawagoe",
+  "d": 0.44
+ },
+ "Kita-in": {
+  "lat": 35.91782,
+  "lng": 139.48891,
+  "src": "photon",
+  "label": "Kita-in Temple",
+  "city": "Kawagoe",
+  "d": 0.86
+ },
+ "Ogakiku": {
+  "lat": 35.92066,
+  "lng": 139.48326,
+  "src": "photon",
+  "label": "Ogakiku",
+  "city": "Kawagoe",
+  "d": 0.54
+ },
+ "Chichibu Shrine": {
+  "lat": 35.99758,
+  "lng": 139.08424,
+  "src": "photon",
+  "label": "Chichibu Shrine",
+  "city": "Chichibu",
+  "d": 0.69
+ },
+ "Chichibu Nishiki Sake-zukuri no Mori": {
+  "lat": 35.9915,
+  "lng": 139.0858,
+  "src": "manual",
+  "label": "Chichibu Nishiki Sake-zukuri no Mori"
+ },
+ "Honke Hara": {
+  "lat": 35.9915,
+  "lng": 139.0858,
+  "src": "manual",
+  "label": "Honke Hara"
+ },
+ "Izu Fruit Park": {
+  "lat": 35.13073,
+  "lng": 138.94515,
+  "src": "photon",
+  "label": "Izu Fruit Park",
+  "city": "Mishima",
+  "d": 2.78
+ },
+ "Izu Shaboten Zoo": {
+  "lat": 34.9072,
+  "lng": 139.10086,
+  "src": "photon",
+  "label": "Izu Chaboten Animal Park",
+  "city": "Ito",
+  "d": 6.49
+ },
+ "Honke Maguroya Izu Kogen": {
+  "lat": 34.86621,
+  "lng": 139.09529,
+  "src": "photon",
+  "label": "Happy Acb Izukogen",
+  "city": "Ito",
+  "d": 11.06
+ },
+ "Jogasaki Coast & Kadowaki Suspension Bridge": {
+  "lat": 34.88954,
+  "lng": 139.12148,
+  "src": "photon",
+  "label": "Jogasakikaigan",
+  "city": "Ito",
+  "d": 8.64
+ },
+ "Takamaru Shokudo": {
+  "lat": 34.9683,
+  "lng": 139.1086,
+  "src": "manual",
+  "label": "Takamaru Shokudo"
+ },
+ "Shuzenji Temple": {
+  "lat": 34.97153,
+  "lng": 138.92757,
+  "src": "photon",
+  "label": "Shuzenji Temple",
+  "city": "Izu",
+  "d": 1.82
+ },
+ "Zenpuutei Nanaban": {
+  "lat": 34.97152,
+  "lng": 138.93092,
+  "src": "photon",
+  "label": "ZenFuTei Nanaban",
+  "city": "Izu",
+  "d": 1.54
+ },
+ "Kawazu Seven Waterfalls": {
+  "lat": 34.79827,
+  "lng": 138.93229,
+  "src": "photon",
+  "label": "Syokeidaru Waterfall",
+  "city": "Kamo",
+  "d": 6.98
+ },
+ "Maguro Shokudo Shichibeimaru": {
+  "lat": 35.14127,
+  "lng": 139.61616,
+  "src": "photon",
+  "label": "shichibeimaru",
+  "city": "Miura",
+  "d": 0.53
+ },
+ "Urari Marche": {
+  "lat": 35.14093,
+  "lng": 139.61638,
+  "src": "photon",
+  "label": "うらりマルシェ さかな館",
+  "city": "Miura",
+  "d": 0.54
+ },
+ "Jogashima Island": {
+  "lat": 35.13332,
+  "lng": 139.61825,
+  "src": "photon",
+  "label": "城ヶ島",
+  "city": "Miura",
+  "d": 1.23
+ },
+ "Kujukuri Beach": {
+  "lat": 35.2805,
+  "lng": 140.2943,
+  "src": "manual",
+  "label": "Kujukuri Beach"
+ },
+ "Kamogawa Sea World": {
+  "lat": 35.11605,
+  "lng": 140.12054,
+  "src": "photon",
+  "label": "Kamogawa Sea World",
+  "city": "Kamogawa",
+  "d": 2.0
+ },
+ "Sawara Old Town": {
+  "lat": 35.88843,
+  "lng": 140.49808,
+  "src": "photon",
+  "label": "小野川",
+  "city": "Katori",
+  "d": 1.05
+ },
+ "Hasegawa": {
+  "lat": 35.8884,
+  "lng": 140.4981,
+  "src": "manual",
+  "label": "Hasegawa"
+ },
+ "Boso no Mura": {
+  "lat": 35.82538,
+  "lng": 140.27315,
+  "src": "photon",
+  "label": "Boso-no-Mura",
+  "city": "Inba",
+  "d": 1.94
+ },
+ "Naritasan Shinshoji": {
+  "lat": 35.78633,
+  "lng": 140.31722,
+  "src": "photon",
+  "label": "Naritasan Shinshoji Temple",
+  "city": "Narita",
+  "d": 1.07
+ },
+ "Kawatoyo": {
+  "lat": 35.78343,
+  "lng": 140.3167,
+  "src": "photon",
+  "label": "Kawatoyo",
+  "city": "Narita",
+  "d": 0.75
+ },
+ "ALT: Rojiura Curry SAMURAI": {
+  "lat": 35.66468,
+  "lng": 139.66702,
+  "src": "photon",
+  "label": "Rojiura Curry Samurai",
+  "city": "Setagaya",
+  "d": 2.37
+ },
+ "ALT: Chuka Soba Aoba Nakano": {
+  "lat": 35.7038,
+  "lng": 139.66536,
+  "src": "photon",
+  "label": "Kamodashi Chuka Soba Kawana",
+  "city": "Nakano",
+  "d": 0.58
+ },
+ "ALT: Harmonica Yokocho stalls": {
+  "lat": 35.70396,
+  "lng": 139.55996,
+  "src": "photon",
+  "label": "ハモニカ横町 ミタカ",
+  "city": "Musashino",
+  "d": 1.62
+ },
+ "ALT: Saigyo no Bansan": {
+  "lat": 35.70862,
+  "lng": 139.66294,
+  "src": "photon",
+  "label": "Nakano",
+  "city": "Nakano",
+  "d": 0.0
+ },
+ "ALT: Shimonya Honten": {
+  "lat": 35.70862,
+  "lng": 139.66294,
+  "src": "photon",
+  "label": "Nakano",
+  "city": "Nakano",
+  "d": 0.0
+ },
+ "ALT: Gyokai Nonobu": {
+  "lat": 35.70325,
+  "lng": 139.6501,
+  "src": "photon",
+  "label": "ののぶ",
+  "city": "Suginami",
+  "d": 1.31
+ },
+ "ALT: Unatoto Nakano": {
+  "lat": 35.67474,
+  "lng": 139.77606,
+  "src": "photon",
+  "label": "名代 宇奈とと",
+  "city": "Nakano",
+  "d": 10.87
+ },
+ "ALT: Kadouchi Kappo Sanzai": {
+  "lat": 35.71424,
+  "lng": 139.65859,
+  "src": "anchor",
+  "label": "~Nakano",
+  "city": "Nakano",
+  "d": null
+ },
+ "ALT: ARiSE Coffee Roasters": {
+  "lat": 35.6763,
+  "lng": 139.78895,
+  "src": "photon",
+  "label": "Vinomondo Coffee Roasters",
+  "city": "Koto",
+  "d": 2.56
+ },
+ "ALT: iki ESPRESSO": {
+  "lat": 35.68441,
+  "lng": 139.79664,
+  "src": "photon",
+  "label": "iki Espresso",
+  "city": "Koto",
+  "d": 2.24
+ },
+ "ALT: Goto Kamaboko": {
+  "lat": 35.61444,
+  "lng": 139.72087,
+  "src": "photon",
+  "label": "Goto Kamaboko Shop",
+  "city": "Shinagawa",
+  "d": 1.02
+ },
+ "ALT: Coffee Zingaro": {
+  "lat": 35.70599,
+  "lng": 139.6657,
+  "src": "photon",
+  "label": "BECK'S COFFEE SHOP",
+  "city": "Nakano",
+  "d": 0.38
+ },
+ "ALT: Oyakidokoro Refutei": {
+  "lat": 35.70649,
+  "lng": 139.66583,
+  "src": "photon",
+  "label": "おやき処 れふ亭",
+  "city": "Nakano",
+  "d": 0.35
+ },
+ "ALT: Kohinata": {
+  "lat": 35.91979,
+  "lng": 139.48268,
+  "src": "photon",
+  "label": "小日向",
+  "city": "Kawagoe",
+  "d": 0.65
+ },
+ "ALT: Unagi Kappo Yamada": {
+  "lat": 35.89236,
+  "lng": 140.49733,
+  "src": "photon",
+  "label": "Eel Yamada",
+  "city": "Katori",
+  "d": 0.63
+ },
+ "ALT: Arakawatei": {
+  "lat": 35.99145,
+  "lng": 139.08576,
+  "src": "photon",
+  "label": "Chichibu",
+  "city": "Chichibu",
+  "d": 0.0
+ },
+ "ALT: Marutaka Seafood": {
+  "lat": 34.87582,
+  "lng": 139.10213,
+  "src": "photon",
+  "label": "Tokuzomaru Seafood Restaurant Direct Sal",
+  "city": "Ito",
+  "d": 9.97
+ },
+ "ALT: Bora Naya": {
+  "lat": 34.96566,
+  "lng": 139.10173,
+  "src": "photon",
+  "label": "Ito",
+  "city": "Ito",
+  "d": 0.0
+ },
+ "ALT: Soba and Fish Hiroshige": {
+  "lat": 34.97893,
+  "lng": 138.94315,
+  "src": "anchor",
+  "label": "~Izu",
+  "city": "Izu",
+  "d": null
+ },
+ "ALT: Watatsumi": {
+  "lat": 35.14733,
+  "lng": 139.61754,
+  "src": "anchor",
+  "label": "~Miura",
+  "city": "Miura",
+  "d": null
+ },
+ "ALT: Kawatoyo Nishiguchi-kan": {
+  "lat": 35.78343,
+  "lng": 140.3167,
+  "src": "photon",
+  "label": "Kawatoyo",
+  "city": "Narita",
+  "d": 0.75
+ },
+ "ALT: Mother Farm": {
+  "lat": 35.24834,
+  "lng": 139.94148,
+  "src": "photon",
+  "label": "マザー牧場",
+  "city": "Futtsu",
+  "d": 9.83
+ },
+ "ALT: Mt Nokogiri Ropeway & Nihonji": {
+  "lat": 35.16032,
+  "lng": 139.82605,
+  "src": "photon",
+  "label": "Nokogiriyama Ropeway",
+  "city": "Awa",
+  "d": 5.1
+ },
+ "ALT: Hota Elementary School roadside station": {
+  "lat": 35.14315,
+  "lng": 139.8438,
+  "src": "photon",
+  "label": "道の駅 保田小学校",
+  "city": "Awa",
+  "d": 3.23
+ },
+ "ALT: Cup Noodles Museum Yokohama": {
+  "lat": 35.4555,
+  "lng": 139.63889,
+  "src": "photon",
+  "label": "Cupnoodles Museum",
+  "city": "Yokohama",
+  "d": 0.7
+ },
+ "ALT: Tokyo Toy Museum": {
+  "lat": 35.69376,
+  "lng": 139.70363,
+  "src": "photon",
+  "label": "Shinjuku",
+  "city": "Shinjuku",
+  "d": 0.0
+ },
+ "Kichijoji": {
+  "lat": 35.7031,
+  "lng": 139.5798,
+  "src": "manual",
+  "label": "Kichijoji"
+ }
+}

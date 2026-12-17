@@ -1,0 +1,227 @@
+{
+ "Awa": {
+  "lat": 34.1021279,
+  "lng": 134.2976029,
+  "name": "Awa",
+  "city": null,
+  "district": null,
+  "state": "Tokushima Prefecture",
+  "country": "Japan"
+ },
+ "Chichibu": {
+  "lat": 35.9914509,
+  "lng": 139.0857612,
+  "name": "Chichibu",
+  "city": null,
+  "district": null,
+  "state": "Saitama Prefecture",
+  "country": "Japan"
+ },
+ "Futtsu": {
+  "lat": 35.3039146,
+  "lng": 139.8570499,
+  "name": "Futtsu",
+  "city": null,
+  "district": null,
+  "state": "Chiba Prefecture",
+  "country": "Japan"
+ },
+ "Inba": {
+  "lat": 35.837245,
+  "lng": 140.257113,
+  "name": "Inba",
+  "city": null,
+  "district": null,
+  "state": "Chiba Prefecture",
+  "country": "Japan"
+ },
+ "Ito": {
+  "lat": 34.9656621,
+  "lng": 139.101729,
+  "name": "Ito",
+  "city": null,
+  "district": null,
+  "state": "Shizuoka Prefecture",
+  "country": "Japan"
+ },
+ "Izu": {
+  "lat": 34.9764551,
+  "lng": 138.9467078,
+  "name": "Izu",
+  "city": null,
+  "district": null,
+  "state": "Shizuoka Prefecture",
+  "country": "Japan"
+ },
+ "Kamo": {
+  "lat": 37.6661851,
+  "lng": 139.04018,
+  "name": "Kamo",
+  "city": null,
+  "district": null,
+  "state": "Niigata Prefecture",
+  "country": "Japan"
+ },
+ "Kamogawa": {
+  "lat": 35.1140584,
+  "lng": 140.098692,
+  "name": "Kamogawa",
+  "city": null,
+  "district": null,
+  "state": "Chiba Prefecture",
+  "country": "Japan"
+ },
+ "Katori": {
+  "lat": 35.8978273,
+  "lng": 140.4992787,
+  "name": "Katori",
+  "city": null,
+  "district": null,
+  "state": "Chiba Prefecture",
+  "country": "Japan"
+ },
+ "Kawagoe": {
+  "lat": 35.9251145,
+  "lng": 139.4856927,
+  "name": "Kawagoe",
+  "city": null,
+  "district": null,
+  "state": "Saitama Prefecture",
+  "country": "Japan"
+ },
+ "Koganei": {
+  "lat": 35.7041083,
+  "lng": 139.5106759,
+  "name": "Koganei",
+  "city": "Tokyo",
+  "district": null,
+  "state": null,
+  "country": "Japan"
+ },
+ "Koto": {
+  "lat": 35.6727747,
+  "lng": 139.8169621,
+  "name": "Koto",
+  "city": "Tokyo",
+  "district": null,
+  "state": null,
+  "country": "Japan"
+ },
+ "Mishima": {
+  "lat": 35.1185376,
+  "lng": 138.9184438,
+  "name": "Mishima",
+  "city": null,
+  "district": null,
+  "state": "Shizuoka Prefecture",
+  "country": "Japan"
+ },
+ "Miura": {
+  "lat": 35.1441984,
+  "lng": 139.6207589,
+  "name": "Miura",
+  "city": null,
+  "district": null,
+  "state": "Kanagawa Prefecture",
+  "country": "Japan"
+ },
+ "Musashino": {
+  "lat": 35.7177239,
+  "lng": 139.5659802,
+  "name": "Musashino",
+  "city": "Tokyo",
+  "district": null,
+  "state": null,
+  "country": "Japan"
+ },
+ "Nakano": {
+  "lat": 35.7086179,
+  "lng": 139.6629399,
+  "name": "Nakano",
+  "city": "Tokyo",
+  "district": null,
+  "state": null,
+  "country": "Japan"
+ },
+ "Narita": {
+  "lat": 35.7767683,
+  "lng": 140.3183376,
+  "name": "Narita",
+  "city": null,
+  "district": null,
+  "state": "Chiba Prefecture",
+  "country": "Japan"
+ },
+ "Sanbu": {
+  "lat": 35.3176755,
+  "lng": 133.4190712,
+  "name": "Sanbu",
+  "city": "Houki",
+  "district": null,
+  "state": "Tottori Prefecture",
+  "country": "Japan"
+ },
+ "Setagaya": {
+  "lat": 35.6469025,
+  "lng": 139.652531,
+  "name": "Setagaya",
+  "city": "Tokyo",
+  "district": null,
+  "state": null,
+  "country": "Japan"
+ },
+ "Shibuya": {
+  "lat": 35.6633709,
+  "lng": 139.6964952,
+  "name": "Shibuya",
+  "city": "Tokyo",
+  "district": null,
+  "state": null,
+  "country": "Japan"
+ },
+ "Shinagawa": {
+  "lat": 35.6092008,
+  "lng": 139.7301982,
+  "name": "Shinagawa",
+  "city": "Tokyo",
+  "district": null,
+  "state": null,
+  "country": "Japan"
+ },
+ "Shinjuku": {
+  "lat": 35.6937632,
+  "lng": 139.7036319,
+  "name": "Shinjuku",
+  "city": "Tokyo",
+  "district": null,
+  "state": null,
+  "country": "Japan"
+ },
+ "Suginami": {
+  "lat": 35.6994929,
+  "lng": 139.6362876,
+  "name": "Suginami",
+  "city": "Tokyo",
+  "district": null,
+  "state": null,
+  "country": "Japan"
+ },
+ "Taito": {
+  "lat": 35.7125805,
+  "lng": 139.7800712,
+  "name": "Taito",
+  "city": "Tokyo",
+  "district": null,
+  "state": null,
+  "country": "Japan"
+ },
+ "Yokohama": {
+  "lat": 35.4503381,
+  "lng": 139.6343802,
+  "name": "Yokohama",
+  "city": null,
+  "district": null,
+  "state": "Kanagawa Prefecture",
+  "country": "Japan"
+ }
+}

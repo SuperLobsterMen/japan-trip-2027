@@ -7,6 +7,12 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "Japan_Trip_Map.html"
+VENDOR = HERE / "vendor"
+LEAFLET_CSS = ((VENDOR / "leaflet.css").read_text(encoding="utf-8")
+               + "\n" + (VENDOR / "MarkerCluster.css").read_text(encoding="utf-8")
+               + "\n" + (VENDOR / "MarkerCluster.Default.css").read_text(encoding="utf-8"))
+LEAFLET_JS = ((VENDOR / "leaflet.js").read_text(encoding="utf-8")
+              + "\n" + (VENDOR / "markercluster.js").read_text(encoding="utf-8"))
 
 vd = json.load(open(HERE / "venues.json", encoding="utf-8"))
 venues = list(vd["venues"])
@@ -28,6 +34,23 @@ PHOTO_MAP = [
     ("jogashima", ["Jogashima"]),
     ("kamogawa-seaworld", ["Kamogawa Sea World"]),
     ("naritasan", ["Naritasan"]),
+    ("harmonica-yokocho", ["Harmonica Yokocho"]),
+    ("shimokitazawa", ["Shimokitazawa"]),
+    ("edo-tatemonoen", ["Edo-Tokyo Open Air"]),
+    ("ebisu-garden-place", ["Ebisu Garden Place"]),
+    ("jogasaki-coast", ["Jogasaki"]),
+    ("izu-shaboten", ["Izu Shaboten Zoo"]),
+    ("kawazu-falls", ["Kawazu Seven Waterfalls"]),
+    ("sawara", ["Sawara"]),
+    ("boso-no-mura", ["Boso no Mura"]),
+    ("koenji", ["Koenji"]),
+    ("monzen-nakacho", ["Monzen-nakacho", "Tomioka"]),
+    ("fukagawa-edo-museum", ["Fukagawa Edo Museum"]),
+    ("kita-in", ["Kita-in"]),
+    ("mother-farm", ["Mother Farm"]),
+    ("cupnoodles-museum", ["Cup Noodles Museum", "Cupnoodles"]),
+    ("nakano-broadway", ["Nakano Broadway"]),
+    ("kichijoji-sunroad", ["Kichijoji"]),
 ]
 IMGDIR = HERE / "photos"
 PHOTOS = {}
@@ -49,6 +72,11 @@ def photo_slug_for(name):
 for v in venues:
     if not v.get("imageKey"):
         sl = photo_slug_for(v.get("name"))
+        if sl:
+            v["imageKey"] = sl
+for v in ALT_VENUES:
+    if not v.get("imageKey"):
+        sl = photo_slug_for(v.get("en") or v.get("name"))
         if sl:
             v["imageKey"] = sl
 
@@ -85,9 +113,9 @@ for rec in (sheets.get("Must-See Attractions", {}).get("rows") or []):
         BACKUPS_BY_CAT.setdefault(cat, []).append(
             (str(rec.get("Venue") or "").strip(), str(rec.get("Practical notes") or "").strip()))
 
-ORDER = ["Itinerary", "Kid-Friendly Guide", "Must-See Attractions", "Food & Restaurants",
+ORDER = ["Itinerary", "Map", "Kid-Friendly Guide", "Must-See Attractions", "Food & Restaurants",
          "Eat Local", "Snacks & Street Food", "Drive & Park Guide", "Money & Cards", "Booking Checklist"]
-LABELS = {"Itinerary": "Plan", "Kid-Friendly Guide": "Kids", "Must-See Attractions": "Places",
+LABELS = {"Itinerary": "Plan", "Map": "Map", "Kid-Friendly Guide": "Kids", "Must-See Attractions": "Places",
           "Food & Restaurants": "Food", "Eat Local": "Eat", "Snacks & Street Food": "Snacks",
           "Drive & Park Guide": "Drive", "Money & Cards": "Money", "Booking Checklist": "Book"}
 
@@ -95,7 +123,7 @@ payload = {
     "venues": venues,
     "days": days,
     "sheets": {k: sheets[k] for k in ORDER if k in sheets},
-    "order": [k for k in ORDER if k in sheets],
+    "order": list(ORDER),
     "labels": LABELS,
     "alts": ALTS,
     "altVenues": ALT_VENUES,
@@ -112,6 +140,7 @@ html = r"""<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1a73e8">
 <title>Japan Family Trip — 5-17 Dec 2027</title>
+<style>__LEAFLET_CSS__</style>
 <style>
 :root{
   --blue:#1a73e8; --text:#202124; --sub:#5f6368; --line:#dadce0;
@@ -262,6 +291,27 @@ a.amapbtn.alt:visited{color:#0b57d0 !important}
 .legend{font-size:12px;color:var(--sub);line-height:1.6;padding:10px 2px 2px;border-top:1px solid var(--line);margin-top:12px}
 .legend .sw{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px}
 
+/* ---------------- map tab ---------------- */
+#mapwrap{position:relative;height:clamp(340px,64dvh,600px);border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#e8eaed}
+body.tab-map #navrail{display:none}
+.clwrap2{background:transparent;border:0}
+.marker-cluster-small,.marker-cluster-medium,.marker-cluster-large{background:rgba(26,115,232,.25)!important}
+.marker-cluster-small div,.marker-cluster-medium div,.marker-cluster-large div{
+  background:#1a73e8!important;color:#fff!important;font-weight:800;font-size:12px;
+  display:flex;align-items:center;justify-content:center;width:100%;height:100%;border-radius:50%}
+#map{position:absolute;inset:0;background:#e8eaed}
+.mkpin{display:flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50% 50% 50% 6px;
+  transform:rotate(-45deg);border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4);
+  font:800 11px/1 Roboto,Arial,sans-serif;color:#fff}
+.mkpin span{transform:rotate(45deg);display:block}
+.leaflet-popup-content{width:250px!important;margin:12px 14px;font-size:12.5px;line-height:1.45}
+.mappop b{font-size:14px;line-height:1.25}
+.mappop .mj{color:var(--sub);font-size:11.5px;margin:2px 0 3px}
+.mappop .ma{color:#3c4043;font-size:12px;margin-top:3px}
+.mappop .amaprow{margin-top:8px}
+.mappop a.amapbtn{font-size:12.5px;padding:8px 12px;min-height:0}
+.mapnote{font-size:12px;color:var(--sub);line-height:1.55;margin:9px 2px 0}
+
 @media (max-width:820px){
   .only-d{display:none!important}
   #appbar{padding:8px 10px;gap:7px}
@@ -311,6 +361,7 @@ a.amapbtn.alt:visited{color:#0b57d0 !important}
   </div>
 </div>
 
+<script>__LEAFLET_JS__</script>
 <script>
 const DATA = __DATA__;
 __APP__
@@ -601,9 +652,9 @@ function closeAlt(e){
 
 /* ---------- photo lookup ---------- */
 const PHOTO_INDEX = [];
-V.forEach(v => {
+V.concat(DATA.altVenues || []).forEach(v => {
   if (v.imageKey && DATA.images[v.imageKey]) {
-    PHOTO_INDEX.push({name: (v.name || '').toLowerCase(), key: v.imageKey});
+    PHOTO_INDEX.push({name: (v.name || v.en || '').toLowerCase(), key: v.imageKey});
   }
 });
 function photoFor(name, sub){
@@ -650,9 +701,77 @@ function card(o){
 
 function renderPanel(){
   const P = document.getElementById('panel');
+  document.body.classList.toggle('tab-map', activeTab === 'Map');
   if (activeTab === 'Itinerary') return renderItinerary(P);
+  if (activeTab === 'Map') return renderMap(P);
   return renderSheet(P, activeTab);
 }
+
+/* ---------- Map tab: all stops pinned, coloured by day ---------- */
+let JP_MAP = null;
+function renderMap(P){
+  const vs = V.filter(v => v.lat != null && v.lng != null &&
+    (activeDay === 'all' || String(v.day) === String(activeDay)));
+  const dayName = activeDay === 'all' ? 'all 13 days' : ((D[activeDay] && D[activeDay].name) || ('Day ' + activeDay));
+  P.innerHTML = `
+    <div class="sec-title">Map — ${vs.length} stops, ${esc(dayName)}</div>
+    <div id="mapwrap"><div id="map"></div></div>
+    <div class="mapnote">Pins are coloured and numbered by day. Tap a pin for its name, address, Google Maps and Directions. Numbered circles are clusters of stops — tap to zoom in. The day chips above filter the map to one day.</div>
+    ${legendHTML()}`;
+  if (typeof L === 'undefined'){
+    document.getElementById('mapwrap').innerHTML = '<div style="padding:24px;font-size:13px;color:#5f6368">Map library did not load.</div>';
+    return;
+  }
+  setTimeout(() => {
+    const el = document.getElementById('map');
+    if (!el) return;
+    if (JP_MAP){ try { JP_MAP.remove(); } catch(e){} JP_MAP = null; }
+    const map = L.map('map', { scrollWheelZoom: true });
+    L.tileLayer('/tiles/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors' }).addTo(map);
+    const pts = [];
+    const clCol = activeDay !== 'all' ? (COLORS[activeDay] || '#1a73e8') : '#3557b7';
+    const grouped = (typeof L.markerClusterGroup === 'function')
+      ? L.markerClusterGroup({
+          showCoverageOnHover: false, maxClusterRadius: 44, spiderfyOnMaxZoom: true, zoomToBoundsOnClick: true,
+          iconCreateFunction: (cluster) => {
+            const n = cluster.getChildCount();
+            const sz = n < 10 ? 34 : (n < 25 ? 40 : 46);
+            return L.divIcon({
+              className: 'clwrap2',
+              html: `<div style="background:${clCol};color:#fff;border:3px solid rgba(255,255,255,.92);border-radius:50%;width:100%;height:100%;display:flex;align-items:center;justify-content:center;font:800 13px/1 Roboto,Arial,sans-serif;box-shadow:0 2px 7px rgba(0,0,0,.35)">${n}</div>`,
+              iconSize: [sz, sz]
+            });
+          }
+        })
+      : null;
+    vs.forEach(v => {
+      const color = COLORS[v.day] || '#1a73e8';
+      const dayNum = String(v.day).split(',')[0].trim();
+      const icon = L.divIcon({
+        className: '',
+        html: `<div class="mkpin" style="background:${color}"><span>${esc(dayNum)}</span></div>`,
+        iconSize: [26, 26], iconAnchor: [13, 26], popupAnchor: [0, -24]
+      });
+      const m = L.marker([v.lat, v.lng], { icon, title: v.name });
+      m.bindPopup(`<div class="mappop">
+        <span class="daytag" style="background:${color}">Day ${esc(dayNum)}</span>
+        <b style="display:block;margin-top:5px">${esc(v.name)}</b>
+        ${v.jp ? `<div class="mj">${esc(v.jp)}</div>` : ''}
+        ${v.addr ? `<div class="ma">${esc(v.addr)}</div>` : ''}
+        ${gmapButtons(v.name, v.jp, v.addr)}
+      </div>`, { maxWidth: 280 });
+      if (grouped) grouped.addLayer(m); else m.addTo(map);
+      pts.push([v.lat, v.lng]);
+    });
+    if (grouped) map.addLayer(grouped);
+    if (pts.length === 1) map.setView(pts[0], 13);
+    else if (pts.length > 1) map.fitBounds(pts, { padding: [30, 30], maxZoom: 12 });
+    else map.setView([35.68, 139.76], 10);
+    JP_MAP = map;
+    setTimeout(() => { try { map.invalidateSize(); } catch(e){} }, 160);
+  }, 0);
+}
+window.addEventListener('resize', () => { if (JP_MAP){ try { JP_MAP.invalidateSize(); } catch(e){} } });
 
 function renderItinerary(P){
   const rows = S['Itinerary'].rows.filter(r => activeDay === 'all' || String(r['Day']) === String(activeDay));
@@ -773,8 +892,9 @@ buildChips(); buildTabs(); renderAll();
 navInit();
 """
 
-html = html.replace("__DATA__", DATA_JS).replace("__APP__", APP_JS)
+html = (html.replace("__LEAFLET_CSS__", LEAFLET_CSS).replace("__LEAFLET_JS__", LEAFLET_JS)
+            .replace("__DATA__", DATA_JS).replace("__APP__", APP_JS))
 OUT.write_text(html, encoding="utf-8")
 print("wrote", OUT.name, "| size KB:", round(len(html) / 1024, 1))
-for tok in ("__DATA__", "__APP__"):
+for tok in ("__LEAFLET_CSS__", "__LEAFLET_JS__", "__DATA__", "__APP__"):
     print("  unresolved", tok, ":", tok in html)
